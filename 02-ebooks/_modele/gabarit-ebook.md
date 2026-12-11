@@ -67,6 +67,12 @@ MODE D'EMPLOI DU GABARIT
 2. <Phrase 2 : ce que ça implique concrètement.>
 3. <Phrase 3 : la conséquence ou la limite.>
 
+## Pourquoi c'est important
+
+<2 à 4 phrases : le sens de la règle. Quel risque elle évite (pour le client, le salarié ou toi) ? Pas de chiffre ici sauf s'il est sourcé ✅.>
+
+![<Légende courte du schéma>](../<metier>/images/<nom-du-schema>.svg)
+
 ## Pour ton <commerce>
 
 <Un exemple concret du métier, 1 ou 2 paragraphes courts, ou un tableau adapté au métier.>

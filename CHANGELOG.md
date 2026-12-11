@@ -2,6 +2,18 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.6.0] — 11/12/2026 — Schémas, version PowerPoint, plan des Excel
+
+### Ajouté
+- 3 schémas SVG dans `02-ebooks/snack/images/` : températures maximales, les 3 gestes du froid, calendrier de l'embauche.
+- Partie « Pourquoi c'est important » dans le gabarit, le guide de style et la page test.
+- `02-ebooks/_modele/page-test.pptx` : version diapos de la page test (11 diapos, notes de l'orateur = script de voix off), et son script `powerpoint/generer-page-test-pptx.js`.
+- `03-excel/plan-fichiers-excel.md` : les 8 fichiers, leurs automatismes, le lien vers l'outil officiel OiRA pour le DUERP, et le lien Orion.
+
+### Modifié
+- `page-test.pdf` régénéré avec les schémas (10 pages).
+- `lien-orion.md` : liens suivis pour les Excel et le PowerPoint.
+
 ## [0.5.0] — 11/12/2026 — Phase 3 : gabarit
 
 ### Ajouté

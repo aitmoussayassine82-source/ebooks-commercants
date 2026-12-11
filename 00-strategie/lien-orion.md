@@ -35,6 +35,8 @@ https://orionfrance.eu/offre?utm_source=<support>&utm_medium=<format>&utm_campai
 | Ebook 2, chapitre 11 (paie, DSN) | `https://orionfrance.eu/offre?utm_source=ebook&utm_medium=pdf&utm_campaign=snack&utm_content=e2-ch11` |
 | Page de fin de chaque ebook | `…&utm_content=e1-fin` / `e2-fin` / `e3-fin` |
 | Check-list « PAPIERS » (gratuite) | `https://orionfrance.eu/offre?utm_source=gratuit&utm_medium=pdf&utm_campaign=snack&utm_content=checklist-papiers` |
+| Fichiers Excel (onglet « Mode d'emploi ») | `https://orionfrance.eu/offre?utm_source=pack&utm_medium=xlsx&utm_campaign=snack&utm_content=05-planning` (adapter au fichier) |
+| Version PowerPoint | `https://orionfrance.eu/offre?utm_source=ebook&utm_medium=pptx&utm_campaign=snack&utm_content=diapo-dpae` |
 | Emails | `utm_source=email&utm_medium=email&utm_campaign=snack&utm_content=j10` |
 | Posts réseaux | `utm_source=facebook` ou `instagram`, `utm_medium=social` |
 

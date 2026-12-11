@@ -60,6 +60,15 @@ C'est **très important** pour la fiabilité.
 - **Conseil** (notre recommandation pratique) : « On te **conseille** de… », « **Bonne pratique** : … »
 - Ne jamais transformer un conseil en obligation. Exemple : la loi n'impose pas une heure précise pour relever les températures. On écrit donc : « Choisis un moment fixe (par exemple à l'ouverture et à la fermeture) et tiens-le. »
 
+## 5 bis. Donner du sens et montrer en image
+
+- Chaque chapitre a une partie **« Pourquoi c'est important »** juste après la règle : 2 à 4 phrases qui expliquent **à quoi sert** la règle (le risque qu'elle évite). Un commerçant applique mieux une règle qu'il comprend.
+- Au moins **un schéma par chapitre** quand le sujet s'y prête : échelle de températures, étapes, calendrier, avant/après.
+- Les schémas sont en **SVG** (net à toutes les tailles), rangés dans `02-ebooks/<metier>/images/`, noms en minuscules avec tirets.
+- Un schéma ne contient **que des chiffres ✅** déjà présents dans le texte, avec la source en petit en bas.
+- Couleurs du schéma = couleurs de la charte (`style.css`). Pas de logo officiel, pas d'image prise sur Internet.
+- Les mêmes schémas servent dans la **version PowerPoint** (convertis en PNG).
+
 ## 6. Les encadrés
 
 | Encadré | Quand l'utiliser | Longueur |
@@ -86,7 +95,7 @@ C'est **très important** pour la fiabilité.
 
 ## 9. Check-list avant de valider un chapitre
 
-- [ ] Structure respectée (règle en 3 phrases → pour ton commerce → ce que tu dois faire → le fichier qui t'aide → erreurs fréquentes → sources).
+- [ ] Structure respectée (règle en 3 phrases → pourquoi c'est important → pour ton commerce → ce que tu dois faire → le fichier qui t'aide → erreurs fréquentes → sources).
 - [ ] Phrases de 20 mots maximum, paragraphes de 4 lignes maximum.
 - [ ] Chaque chiffre réglementaire = une ligne ✅ dans `sources-officielles.md`.
 - [ ] Obligations et conseils clairement distingués.

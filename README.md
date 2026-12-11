@@ -33,10 +33,22 @@ Fichiers à la racine :
 - En attendant, pour regénérer la **page test** (depuis le dossier `02-ebooks/_modele/`) :
 
 ```bash
-pandoc page-test.md -t html5 --template=modele-page.html -o page-test.html && python3 -c "from weasyprint import HTML, CSS; HTML('page-test.html').write_pdf('page-test.pdf', stylesheets=[CSS('style.css')])" && rm page-test.html
+pandoc page-test.md -t html5 --template=modele-page.html -o page-test.html && python3 -c "from weasyprint import HTML, CSS; HTML('page-test.html', base_url='.').write_pdf('page-test.pdf', stylesheets=[CSS('style.css')])" && rm page-test.html
 ```
 
 Outils nécessaires : `pandoc` et `weasyprint` (`pip install weasyprint`).
+
+Pour regénérer la **version PowerPoint** de la page test (depuis `02-ebooks/_modele/powerpoint/`) :
+
+```bash
+npm install pptxgenjs sharp react react-dom react-icons
+```
+
+```bash
+node generer-page-test-pptx.js
+```
+
+(Optionnel : la variable `PPTX_SKILL_DIR` permet d'appliquer les couleurs au thème PowerPoint.)
 
 ## Règle d'or
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 450" font-family="Inter, DejaVu Sans, sans-serif">
+  <!-- Source : tableau DGAL des températures (réf. arrêté du 21/12/2009) — sources-officielles.md -->
+  <rect width="440" height="450" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Au frais : ne jamais dépasser…</text>
+  <!-- tube : y = 330 - t*26 -->
+  <rect x="66" y="58" width="22" height="272" rx="11" fill="#7fb3d5"/>
+  <rect x="66" y="58" width="22" height="90" rx="11" fill="#e8a07a"/>
+  <rect x="66" y="130" width="22" height="20" fill="#e8a07a"/>
+  <rect x="66" y="230" width="22" height="100" fill="#2b6cb0"/>
+  <circle cx="77" cy="340" r="20" fill="#2b6cb0"/>
+  <g font-size="12" fill="#5b6672" text-anchor="end">
+    <text x="56" y="74">+10 °C</text><text x="56" y="334">0 °C</text>
+  </g>
+  <!-- repères -->
+  <g stroke="#1f3a5f" stroke-width="1.5" fill="none">
+    <path d="M88 122 H130 L140 92"/>
+    <path d="M88 226 H110 L140 160"/>
+    <path d="M88 252 H140"/>
+    <path d="M88 278 H110 L140 318"/>
+  </g>
+  <g fill="#fff" stroke="#1f3a5f" stroke-width="3">
+    <circle cx="77" cy="122" r="5"/><circle cx="77" cy="226" r="5"/><circle cx="77" cy="252" r="5"/><circle cx="77" cy="278" r="5"/>
+  </g>
+  <g font-size="13" fill="#1e2329">
+    <text x="146" y="86"><tspan font-weight="700" fill="#c05621">+8 °C</tspan>  autres produits périssables</text>
+    <text x="146" y="104" font-size="12" fill="#5b6672">(qui se gardent au frais)</text>
+    <text x="146" y="152"><tspan font-weight="700" fill="#2b6cb0">+4 °C</tspan>  volaille, préparations de viande</text>
+    <text x="146" y="170">(marinée, assaisonnée), produits avec</text>
+    <text x="146" y="188">une date limite de consommation</text>
+    <text x="146" y="248"><tspan font-weight="700" fill="#2b6cb0">+3 °C</tspan>  préparations faites à l'avance</text>
+    <text x="146" y="266" font-size="12" fill="#5b6672">(sauces maison, crudités préparées…)</text>
+    <text x="146" y="316"><tspan font-weight="700" fill="#2b6cb0">+2 °C</tspan>  viande hachée</text>
+    <text x="146" y="334" font-size="12" fill="#5b6672">(steaks de burger)</text>
+  </g>
+  <rect x="10" y="374" width="420" height="50" rx="8" fill="#ebf4fc"/>
+  <text x="22" y="395" font-size="13" fill="#1e2329"><tspan font-weight="700" fill="#1f3a5f">Congelé :</tspan> −18 °C pour la viande hachée, les préparations</text>
+  <text x="22" y="413" font-size="13" fill="#1e2329">de viande et les glaces · −12 °C pour les autres produits</text>
+  <text x="10" y="443" font-size="9.5" fill="#8a94a0">Source : ministère de l'Agriculture, températures de conservation (arrêté du 21/12/2009)</text>
+</svg>

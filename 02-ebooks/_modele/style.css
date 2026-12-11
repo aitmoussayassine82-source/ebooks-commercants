@@ -143,3 +143,8 @@ nav#TOC ul { list-style: none; padding-left: 0; }
 nav#TOC li a { text-decoration: none; color: var(--couleur-texte); }
 nav#TOC li a::after { content: leader('.') target-counter(attr(href), page); color: var(--couleur-doux); }
 nav#TOC ul ul { display: none; }  /* seulement les chapitres dans le sommaire */
+
+/* ---------- Schémas (images SVG) ---------- */
+figure { margin: 4mm 0 5mm; page-break-inside: avoid; text-align: center; }
+figure img { width: 100%; height: auto; }
+figcaption { font-size: 8.5pt; color: #5b6672; font-style: italic; margin-top: 1.5mm; }

@@ -27,6 +27,14 @@ lang: fr
 2. Tu dois pouvoir **prouver** que tu la respectes : le contrôleur peut te demander tes fiches de relevés.
 3. Un produit décongelé ne doit **jamais être recongelé**.
 
+## Pourquoi c'est important
+
+Le froid **ralentit** la multiplication des microbes. Il ne les **tue pas**. Dès que la température remonte, ils recommencent à se multiplier, sans changer l'odeur ni l'aspect du produit. Voilà pourquoi la règle fixe un maximum par aliment, et pourquoi on te demande des preuves écrites : ton nez ne suffit pas.
+
+C'est aussi pour ça qu'on ne recongèle jamais : pendant la décongélation, les microbes se sont remis à se multiplier. Les recongeler ne les fait pas disparaître.
+
+![Les températures maximales à retenir dans un snack](../snack/images/schema-temperatures.svg)
+
 ## Pour ton snack
 
 Dans un snack, la place est comptée : viande, sauces et fromage partagent parfois le même frigo. Voici les températures maximales qui te concernent le plus :
@@ -52,6 +60,8 @@ Dans un snack, la place est comptée : viande, sauces et fromage partagent parfo
 - **Bonne pratique** : relever à heure fixe, par exemple à l'ouverture et à la fermeture.
 - **Garder tes fiches** <span class="a-verifier">[À VÉRIFIER : durée de conservation]</span>.
 :::
+
+![Mesurer, noter, réagir : les 3 gestes à faire chaque jour](../snack/images/schema-3-gestes-froid.svg)
 
 ## Le fichier qui t'aide
 
@@ -100,6 +110,12 @@ Ouvre tes frigos maintenant. Lis le thermomètre. Note la température, la date 
 1. Avant que ton salarié commence, tu dois faire sa **DPAE** (déclaration préalable à l'embauche).
 2. Tu peux la faire **au plus tôt 8 jours** avant l'embauche, et au plus tard avant sa prise de poste.
 3. Tu dois lui en remettre **une copie** (ou l'accusé de réception).
+
+## Pourquoi c'est important
+
+La DPAE prévient les organismes sociaux que ton salarié travaille chez toi. Elle déclenche aussi la demande de visite à la médecine du travail. Sans elle, ton salarié n'est pas déclaré : il n'est pas protégé, et toi tu risques gros.
+
+![Le calendrier de ton premier salarié, de la DPAE à la visite médicale](../snack/images/frise-embauche.svg)
 
 ::: {.encadre .sanction}
 **⚠️ Attention : sanction possible**

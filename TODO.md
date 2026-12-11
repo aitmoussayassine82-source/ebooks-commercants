@@ -32,7 +32,10 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 ## Phase 3 — Gabarit
 - [x] 🔴 `gabarit-ebook.md`, `guide-de-style.md`, `style.css`, `modele-page.html`
 - [x] 🔴 Page test (`page-test.md` → `page-test.pdf`)
-- [ ] 🔴 Validation de la page test par Yassine (ton, longueur, format A5, couleurs provisoires)
+- [x] 🔴 Schémas SVG + partie « Pourquoi c'est important » (demande du 11/12/2026)
+- [x] 🟠 Exemple de version PowerPoint (`page-test.pptx`)
+- [x] 🟠 Plan des fichiers Excel (`03-excel/plan-fichiers-excel.md`)
+- [ ] 🔴 Validation de la page test par Yassine (PDF + PowerPoint : ton, longueur, schémas, format A5, couleurs provisoires)
 
 ## Phase 4 — Ebooks Snack (un chapitre à la fois)
 - [ ] 🔴 Ebook 1 — Contrôle d'hygiène sans stress (12 chapitres)
@@ -54,6 +57,7 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 ## Phase 8 — Export
 - [ ] 🟠 Script Markdown → PDF (couverture, sommaire cliquable, numéros de page)
 - [ ] 🟠 Dimensions + textes pour les couvertures Canva
+- [ ] 🟠 Version PowerPoint de chaque ebook (script pptxgenjs, schémas en PNG, notes = voix off)
 
 ## Phase 9 — Vente
 - [ ] 🟠 Page de vente, fiche produit, FAQ

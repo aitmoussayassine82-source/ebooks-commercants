@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 400" font-family="Inter, DejaVu Sans, sans-serif">
+  <!-- Sources : F23107 (DPAE, informations au salarié), registre du personnel, visite d'information et de prévention — sources-officielles.md -->
+  <rect width="440" height="400" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Ton premier salarié : le calendrier</text>
+  <line x1="40" y1="60" x2="40" y2="350" stroke="#c9d1da" stroke-width="4"/>
+  <g>
+    <circle cx="40" cy="62" r="9" fill="#fff" stroke="#2b6cb0" stroke-width="4"/>
+    <circle cx="40" cy="130" r="11" fill="#c05621"/>
+    <circle cx="40" cy="210" r="9" fill="#fff" stroke="#2e7d5b" stroke-width="4"/>
+    <circle cx="40" cy="270" r="9" fill="#fff" stroke="#2e7d5b" stroke-width="4"/>
+    <circle cx="40" cy="330" r="9" fill="#fff" stroke="#4a4e8c" stroke-width="4"/>
+  </g>
+  <g font-size="13" fill="#1e2329">
+    <text x="64" y="58" font-weight="700" fill="#2b6cb0">8 jours avant l'embauche</text>
+    <text x="64" y="76">Le plus tôt possible pour faire la DPAE.</text>
+    <text x="64" y="126" font-weight="700" fill="#c05621">Jour J, avant la prise de poste</text>
+    <text x="64" y="144">DPAE faite (copie remise au salarié).</text>
+    <text x="64" y="162">Salarié inscrit au registre du personnel.</text>
+    <text x="64" y="206" font-weight="700" fill="#2e7d5b">J + 7 jours</text>
+    <text x="64" y="224">Infos principales remises : poste, salaire…</text>
+    <text x="64" y="266" font-weight="700" fill="#2e7d5b">J + 1 mois</text>
+    <text x="64" y="284">Autres infos : congés, convention collective…</text>
+    <text x="64" y="326" font-weight="700" fill="#4a4e8c">J + 3 mois</text>
+    <text x="64" y="344">Visite d'information et de prévention faite.</text>
+  </g>
+  <text x="10" y="390" font-size="9.5" fill="#8a94a0">Sources : entreprendre.service-public.gouv.fr (F23107) · code.travail.gouv.fr</text>
+</svg>

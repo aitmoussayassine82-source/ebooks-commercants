@@ -35,7 +35,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 
 - Noms de fichiers : minuscules, tirets, sans accents ni espaces.
 - Versions des packs : v1.0, v1.1… + date de mise à jour visible dans le PDF.
-- Structure d'un chapitre : la règle en 3 phrases → pour ton commerce → ce que tu dois faire (check-list) → le fichier qui t'aide → erreurs fréquentes → source officielle.
+- Structure d'un chapitre : la règle en 3 phrases → pourquoi c'est important (+ schéma) → pour ton commerce → ce que tu dois faire (check-list) → le fichier qui t'aide → erreurs fréquentes → source officielle.
 - Encadrés : 🔍 Ce que regarde le contrôleur · ⚠️ Attention : sanction possible · ✅ En 5 minutes · 💼 Gagne du temps avec Orion.
 
 ## État d'avancement
@@ -43,7 +43,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - Phase 0 — Mise en place : terminée (11/12/2026).
 - Phase 1 — Stratégie : validée (11/12/2026).
 - Phase 2 — Sources : validée (11/12/2026). Points ouverts dans `a-verifier.md`, à régler au fil de la rédaction.
-- **Phase 3 — Gabarit : fait le 11/12/2026 (guide de style, gabarit, style.css, page test PDF), en attente de validation.**
+- **Phase 3 — Gabarit : fait le 11/12/2026 (guide de style, gabarit, style.css, page test PDF + PowerPoint, schémas, plan Excel), en attente de validation.**
 - Prochaine phase : 4 — Ebooks Snack, chapitre par chapitre.
 
 ## Décisions prises
@@ -57,6 +57,8 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 11/12/2026 — Jamais de promesse « 100 % conforme » / « PMS clé en main ». On cite OiRA (INRS).
 - 11/12/2026 — Prix validés : ebook 14 €, pack 39 €, lancement 27 €.
 - 11/12/2026 — Dans les ebooks : uniquement les règles ✅ de `sources-officielles.md`.
+- 11/12/2026 — Chaque chapitre : partie « Pourquoi c'est important » + schéma SVG si utile (demande de Yassine).
+- 11/12/2026 — Livrables en plus : **version PowerPoint** de chaque ebook (proposé). DUERP Excel → lien vers l'outil officiel **OiRA** ; Excel paie/heures/congés → « sinon, Orion » (lien suivi).
 
 ## Questions ouvertes (Partie J)
 
@@ -78,3 +80,5 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 
 - PDF : pandoc + WeasyPrint. Modèle : `02-ebooks/_modele/modele-page.html` + `style.css`. Commande dans `README.md`.
 - Format ebook : A5, police Inter. Couleurs provisoires dans `:root` de `style.css`.
+- Schémas : SVG dans `02-ebooks/<metier>/images/` (pas de dégradés : WeasyPrint 70 ne les affiche pas). Rendu PDF avec `base_url='.'`.
+- PowerPoint : pptxgenjs + sharp + react-icons (installés dans le scratchpad, pas dans le dépôt). Commande dans `README.md`.
