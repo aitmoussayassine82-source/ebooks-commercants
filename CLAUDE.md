@@ -43,8 +43,8 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - Phase 0 — Mise en place : terminée (11/12/2026).
 - Phase 1 — Stratégie : validée (11/12/2026).
 - Phase 2 — Sources : validée (11/12/2026). Points ouverts dans `a-verifier.md`, à régler au fil de la rédaction.
-- **Phase 3 — Gabarit : fait le 11/12/2026 (guide de style, gabarit, style.css, page test PDF + PowerPoint, schémas, plan Excel), en attente de validation.**
-- Prochaine phase : 4 — Ebooks Snack, chapitre par chapitre.
+- Phase 3 — Gabarit : validée (11/12/2026).
+- **Phase 4 — Ebooks Snack : en cours.** Ebook 1, ch. 1 rédigé (11/12/2026), en attente de validation. Chapitres dans `02-ebooks/snack/ebook-1-hygiene/chapitres/`.
 
 ## Décisions prises
 

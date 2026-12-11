@@ -2,6 +2,16 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.7.0] — 11/12/2026 — Phase 4 : ebook 1, chapitre 1
+
+### Ajouté
+- `02-ebooks/snack/ebook-1-hygiene/chapitres/01-qui-controle.md` (+ aperçu PDF) : « Qui contrôle et comment ça se passe ».
+- Schéma `schema-deroule-controle.svg` (avant / pendant / après un contrôle).
+- `02-ebooks/_modele/apercu-chapitre.sh` : aperçu PDF d'un chapitre seul.
+
+### Vérifié
+- Alim'confiance (H4) passe ✅ : F34201 (service-public) et page du ministère de l'Agriculture lues. Point n°18 de `a-verifier.md` réglé.
+
 ## [0.6.0] — 11/12/2026 — Schémas, version PowerPoint, plan des Excel
 
 ### Ajouté

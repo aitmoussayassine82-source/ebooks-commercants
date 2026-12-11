@@ -35,10 +35,12 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [x] 🔴 Schémas SVG + partie « Pourquoi c'est important » (demande du 11/12/2026)
 - [x] 🟠 Exemple de version PowerPoint (`page-test.pptx`)
 - [x] 🟠 Plan des fichiers Excel (`03-excel/plan-fichiers-excel.md`)
-- [ ] 🔴 Validation de la page test par Yassine (PDF + PowerPoint : ton, longueur, schémas, format A5, couleurs provisoires)
+- [x] 🔴 Validation de la page test par Yassine (11/12/2026)
 
 ## Phase 4 — Ebooks Snack (un chapitre à la fois)
 - [ ] 🔴 Ebook 1 — Contrôle d'hygiène sans stress (12 chapitres)
+  - [x] Ch. 1 — Qui contrôle et comment ça se passe (rédigé, **en attente de validation**)
+  - [ ] Ch. 2 — Les niveaux de résultat et ce qu'ils signifient
 - [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 

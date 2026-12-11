@@ -21,7 +21,7 @@ Chaque fois qu'un `[À VÉRIFIER]` apparaît dans un fichier, on ajoute une lign
 | 15 | Prix des applis HACCP | `concurrence.md` | Vérifier les prix sur les sites des éditeurs. | Ouvert |
 | 16 | Assurance pour le service « fait pour vous » | `cibles-et-prix.md` | Faut-il une assurance responsabilité civile pro avant de remplir un DUERP pour un client ? | Ouvert |
 | 17 | Allergènes et vente à emporter | Ebook 1, ch. 9 + Excel allergènes | Service-public dit que l'affichage obligatoire ne vise pas la vente à emporter (seulement sur place). Confirmer sur Légifrance (R412-12 à R412-16 du code de la consommation). En attendant, conseiller l'affichage comme bonne pratique. | Ouvert |
-| 18 | Niveaux Alim'confiance | Ebook 1, ch. 1-2 | Relire la page du ministère en entier (libellés exacts, durée de 1 an, affichage facultatif). | Ouvert |
+| 18 | Niveaux Alim'confiance | Ebook 1, ch. 1-2 | Relire la page du ministère en entier (libellés exacts, durée de 1 an, affichage facultatif). | **Réglé le 11/12/2026** : F34201 + page du ministère lues (voir H4 ✅). |
 | 19 | Contenu du PMS | Ebook 1, ch. 4 | Trouver un texte officiel qui liste le contenu du plan de maîtrise sanitaire (note de service DGAL ou guide de bonnes pratiques d'hygiène de la restauration). | Ouvert |
 | 20 | Durée de conservation traçabilité | Ebook 1, ch. 7 + Excel traçabilité | Combien de temps garder les fiches de réception, de températures, etc. | Ouvert |
 | 21 | Convention 1501 : période d'essai, majorations, temps partiel, planning, nuit, fériés, salaire minimum | Ebook 2 | Lire les articles de la convention sur Légifrance (article 9 pour la période d'essai, article 10 pour le contrat…). Yassine peut les ouvrir dans son navigateur. | Ouvert |

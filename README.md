@@ -38,6 +38,12 @@ pandoc page-test.md -t html5 --template=modele-page.html -o page-test.html && py
 
 Outils nécessaires : `pandoc` et `weasyprint` (`pip install weasyprint`).
 
+Aperçu PDF d'un **chapitre seul** (depuis la racine du projet) :
+
+```bash
+bash 02-ebooks/_modele/apercu-chapitre.sh 02-ebooks/snack/ebook-1-hygiene/chapitres/01-qui-controle.md "Pack Snack · Ebook 1 Hygiène"
+```
+
 Pour regénérer la **version PowerPoint** de la page test (depuis `02-ebooks/_modele/powerpoint/`) :
 
 ```bash
