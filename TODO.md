@@ -39,8 +39,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 
 ## Phase 4 — Ebooks Snack (un chapitre à la fois)
 - [ ] 🔴 Ebook 1 — Contrôle d'hygiène sans stress (12 chapitres)
-  - [x] Ch. 1 — Qui contrôle et comment ça se passe (rédigé, **en attente de validation**)
-  - [ ] Ch. 2 — Les niveaux de résultat et ce qu'ils signifient
+  - [x] Ch. 1 — Qui contrôle et comment ça se passe (validé le 11/12/2026)
+  - [x] Ch. 2 — Les niveaux de résultat et ce qu'ils signifient (rédigé, **en attente de validation**)
+  - [ ] Ch. 3 — La formation hygiène obligatoire
 - [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 

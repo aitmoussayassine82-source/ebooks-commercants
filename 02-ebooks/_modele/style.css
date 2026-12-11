@@ -148,3 +148,6 @@ nav#TOC ul ul { display: none; }  /* seulement les chapitres dans le sommaire */
 figure { margin: 4mm 0 5mm; page-break-inside: avoid; text-align: center; }
 figure img { width: 100%; height: auto; }
 figcaption { font-size: 8.5pt; color: #5b6672; font-style: italic; margin-top: 1.5mm; }
+
+/* Tableaux à 3 colonnes : première colonne plus étroite */
+td:first-child:nth-last-child(3), th:first-child:nth-last-child(3) { width: 30%; }

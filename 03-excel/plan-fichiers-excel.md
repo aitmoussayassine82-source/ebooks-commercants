@@ -33,7 +33,7 @@ Pour les sujets où Orion aide vraiment (paie, contrats, déclarations), le fich
 | 5 | `05-planning-heures.xlsx` | Totaux d'heures par jour et par semaine, heures en plus. Alertes de dépassement **seulement quand les seuils seront vérifiés** (aujourd'hui 🟡, voir `a-verifier.md` #21). | Fiche durée du travail (code.travail.gouv.fr) · convention 1501 | **Oui** : « La paie et les heures sup calculées sans erreur : Orion. » |
 | 6 | `06-suivi-conges.xlsx` | Calcule les jours acquis (2,5 jours ouvrables par mois) et le solde. | Fiche congés payés (service-public) | **Oui** : « Les congés reportés sur la fiche de paie : Orion. » |
 | 7 | `07-duerp-snack.xlsx` | Score de chaque risque (gravité × fréquence), **couleur automatique**, tri par priorité, actions avec échéance. | **OiRA Restauration rapide** (outil officiel gratuit) · F35360 · R4121-1 | Non (Orion ne fait pas le DUERP) |
-| 8 | `08-tableau-de-bord.xlsx` | Résumé des 7 fichiers : contrôles faits, alertes ouvertes, actions DUERP en retard. | — | **Oui** : encadré de fin (version courte). |
+| 8 | `08-tableau-de-bord.xlsx` | Résumé des 7 fichiers : contrôles faits, alertes ouvertes, actions DUERP en retard. + Onglet **« Historique des contrôles »** : date, niveau Alim'confiance, remarques du contrôleur, case « corrigé » (ebook 1, ch. 1-2). | — | **Oui** : encadré de fin (version courte). |
 
 ## Le DUERP : notre fichier ou l'outil officiel ?
 

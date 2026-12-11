@@ -2,6 +2,17 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.8.0] — 11/12/2026 — Ebook 1, chapitre 2
+
+### Ajouté
+- `02-niveaux-de-resultat.md` (+ aperçu PDF) : les 4 niveaux Alim'confiance, ce qu'ils veulent dire, ce qui suit.
+- Schéma `fiche-resultat-client.svg` (ce que voit un client, exemple inventé).
+- Source H22 ✅ (consultation des résultats, affichette, décret 2016-1750).
+- Onglet « Historique des contrôles » prévu dans le tableau de bord Excel.
+
+### Modifié
+- `style.css` : première colonne plus étroite dans les tableaux à 3 colonnes.
+
 ## [0.7.1] — 11/12/2026 — Accroche « Ce qui peut t'arriver »
 
 ### Ajouté
