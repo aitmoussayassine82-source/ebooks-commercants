@@ -1,0 +1,12 @@
+# CHANGELOG
+
+Toutes les évolutions du projet, de la plus récente à la plus ancienne.
+
+## [0.1.0] — 11/12/2026 — Mise en place (Phase 0)
+
+### Ajouté
+- Arborescence complète du projet (dossiers `00-strategie` à `09-suivi`).
+- Cahier des charges copié dans `00-strategie/cahier-des-charges.md`.
+- `CLAUDE.md` (mémoire du projet), `README.md`, `TODO.md`, `CHANGELOG.md`.
+- `00-strategie/decisions.md` (journal des décisions) et `01-sources/a-verifier.md`.
+- Dépôt git initialisé.

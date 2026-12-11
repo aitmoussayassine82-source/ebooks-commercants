@@ -1,0 +1,36 @@
+# Ebooks commerçants — packs pratiques par métier
+
+Des packs (ebooks courts + fichiers Excel + check-lists) pour aider les petits commerçants à :
+passer un contrôle d'hygiène sereinement, embaucher sans galère, être en règle sur la sécurité.
+
+## Comment le projet est rangé
+
+| Dossier | Ce qu'il contient |
+|---|---|
+| `00-strategie/` | Cahier des charges, positionnement, personas, prix, concurrence, lien Orion, journal des décisions |
+| `01-sources/` | Les sources officielles de chaque règle + la liste des points `[À VÉRIFIER]` |
+| `02-ebooks/` | Le texte des ebooks (Markdown), un dossier par métier, et le gabarit commun dans `_modele/` |
+| `03-excel/` | Les scripts Python qui fabriquent les fichiers Excel (`scripts/`) et les fichiers produits (`sortie/`) |
+| `04-gratuit/` | Les check-lists gratuites (contre un email) |
+| `05-vente/` | Page de vente, FAQ, emails, posts réseaux, scripts vidéo, prospection |
+| `06-legal/` | Avertissement, CGV, mentions légales, RGPD, licence |
+| `07-export/` | Le script qui transforme le Markdown en PDF (`scripts/`) et les PDF finaux (`pdf/`) |
+| `08-lancement/` | Check-list de lancement, récap pour Brahim |
+| `09-suivi/` | Indicateurs et retours clients |
+
+Fichiers à la racine :
+- `CLAUDE.md` : la mémoire du projet (règles, décisions, glossaire).
+- `TODO.md` : ce qu'il reste à faire, phase par phase.
+- `CHANGELOG.md` : l'historique des changements.
+
+## Générer les fichiers
+
+> Les commandes seront ajoutées ici au fur et à mesure (Phase 5 pour l'Excel, Phase 8 pour les PDF).
+
+- Excel : *à venir* (`03-excel/scripts/generer_snack.py`)
+- Tests des formules Excel : *à venir* (`03-excel/scripts/tests_formules.py`)
+- PDF : *à venir* (`07-export/scripts/exporter_pdf.py`)
+
+## Règle d'or
+
+Aucune règle sans source officielle. En cas de doute : `[À VÉRIFIER]`.

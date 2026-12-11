@@ -1,0 +1,64 @@
+# CLAUDE.md — Mémoire du projet
+
+> À relire au début de chaque session, avec `TODO.md`. Puis dire à Yassine où on en est.
+
+## Le projet en bref
+
+Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (hygiène, premier salarié, document unique/ergonomie) + fichiers Excel prêts à l'emploi + check-lists. Chaque pack renvoie vers **Orion** (orionfrance.eu/offre) pour la paperasse administrative.
+
+- Porteur : **Yassine**, sous le nom **Nova**. Débutant motivé → expliquer simplement, sans jargon.
+- Validateur : **Brahim** (Orion Stratégies). Rien n'est publié ni vendu sans sa validation.
+- Premier pack : **Snack** (39 €), puis Coiffeur, puis Restaurant.
+- Cahier des charges complet : `00-strategie/cahier-des-charges.md` (ne pas modifier).
+
+## Règles non négociables
+
+1. **Aucune règle sans source officielle** (service-public.fr, legifrance.gouv.fr, code.travail.gouv.fr, travail-emploi.gouv.fr, agriculture.gouv.fr, alim-confiance.gouv.fr, economie.gouv.fr, inrs.fr, ameli.fr, urssaf.fr…). Chaque source → `01-sources/sources-officielles.md` (règle, lien, date de vérification).
+2. **Ne jamais inventer** un chiffre, un montant d'amende, un seuil, une durée, un délai. En cas de doute : `[À VÉRIFIER]` dans le texte + une ligne dans `01-sources/a-verifier.md`.
+3. Pas de faux témoignages, faux avis, faux chiffres. Pas de logos officiels (Marianne, ministères).
+4. Chaque produit contient l'avertissement juridique et la mention « à jour au [date] ».
+5. Les ebooks expliquent **quoi faire** ; Orion aide à **le faire**. Ne pas refaire le travail d'Orion.
+6. Liens Orion toujours suivis (UTM) : `?utm_source=ebook&utm_medium=pdf&utm_campaign=<metier>`.
+
+## Façon de travailler
+
+- Français, simple, phrases courtes.
+- Phase par phase. Fin de phase = résumé (fait / reste / à vérifier) puis **attendre l'accord** de Yassine.
+- Rédaction : **un chapitre à la fois**, validation avant de passer au suivant.
+- Tenir à jour `TODO.md`, `CHANGELOG.md`, `00-strategie/decisions.md` et la section « Décisions » ci-dessous.
+- Un commit git par étape terminée, message en français.
+- Flou → poser la question. Risque (juridique, réputation, qualité) → le dire clairement.
+
+## Conventions
+
+- Noms de fichiers : minuscules, tirets, sans accents ni espaces.
+- Versions des packs : v1.0, v1.1… + date de mise à jour visible dans le PDF.
+- Structure d'un chapitre : la règle en 3 phrases → pour ton commerce → ce que tu dois faire (check-list) → le fichier qui t'aide → erreurs fréquentes → source officielle.
+- Encadrés : 🔍 Ce que regarde le contrôleur · ⚠️ Attention : sanction possible · ✅ En 5 minutes · 💼 Gagne du temps avec Orion.
+
+## État d'avancement
+
+- **Phase en cours : 0 — Mise en place** (terminée le 11/12/2026, en attente des réponses aux questions de démarrage).
+- Prochaine phase : 1 — Stratégie.
+
+## Décisions prises
+
+(Le détail avec le « pourquoi » est dans `00-strategie/decisions.md`.)
+
+- 11/12/2026 — Le projet vit dans le dossier `ebooks-commercants/`, suivi avec git (branche `main`).
+
+## Questions ouvertes (Partie J)
+
+Tutoiement/vouvoiement · nom de la collection et marque · couleurs/charte · statut pour encaisser · plateforme de vente · contrepartie Orion · relecteur réglementaire · testeurs · date de lancement · temps disponible par jour.
+
+## Glossaire
+
+- **DDPP** : Direction départementale de la protection des populations (contrôles d'hygiène, entre autres).
+- **PMS** : Plan de maîtrise sanitaire (le dossier qui prouve qu'on maîtrise l'hygiène).
+- **DUERP** : Document unique d'évaluation des risques professionnels.
+- **DPAE** : Déclaration préalable à l'embauche.
+- **DSN** : Déclaration sociale nominative (envoyée chaque mois avec la paie).
+- **VIP** : Visite d'information et de prévention (médecine du travail).
+- **EPI** : Équipements de protection individuelle.
+- **UTM** : petits paramètres ajoutés à un lien pour savoir d'où vient un visiteur.
+- **RGPD** : règlement européen sur les données personnelles (ici : les emails collectés).

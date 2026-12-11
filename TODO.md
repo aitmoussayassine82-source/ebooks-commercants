@@ -1,0 +1,65 @@
+# TODO — Pack Snack d'abord
+
+Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
+
+## Phase 0 — Mise en place ✅
+- [x] Créer l'arborescence du projet
+- [x] Copier le cahier des charges dans `00-strategie/cahier-des-charges.md`
+- [x] Créer `CLAUDE.md`, `README.md`, `TODO.md`, `CHANGELOG.md`
+- [x] Créer `00-strategie/decisions.md` et `01-sources/a-verifier.md`
+- [x] Initialiser git + premier commit
+- [ ] 🔴 Réponses de Yassine aux 10 questions de démarrage (Partie J)
+
+## Phase 1 — Stratégie
+- [ ] 🔴 `positionnement.md` (promesse, différence, ton)
+- [ ] 🔴 `personas.md` (gérant de snack, coiffeur, restaurateur)
+- [ ] 🟠 `cibles-et-prix.md`
+- [ ] 🟠 `concurrence.md` (gratuit et payant, prix, points faibles)
+- [ ] 🔴 `lien-orion.md` (accord avec Brahim, liens UTM, encadrés type)
+- [ ] 🟠 Comparatif des plateformes de vente (Payhip, Gumroad, Systeme.io, Lemon Squeezy, Stan Store, vente directe) avec tarifs vérifiés
+
+## Phase 2 — Sources (snack)
+- [ ] 🔴 Sources hygiène
+- [ ] 🔴 Sources premier salarié
+- [ ] 🔴 Sources DUERP / sécurité
+
+## Phase 3 — Gabarit
+- [ ] 🔴 `gabarit-ebook.md`, `guide-de-style.md`, `style.css`
+- [ ] 🔴 Page test à valider
+
+## Phase 4 — Ebooks Snack (un chapitre à la fois)
+- [ ] 🔴 Ebook 1 — Contrôle d'hygiène sans stress (12 chapitres)
+- [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
+- [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
+
+## Phase 5 — Excel Snack
+- [ ] 🔴 `commun.py`, `generer_snack.py`, 8 fichiers
+- [ ] 🔴 `tests_formules.py` sans erreur
+
+## Phase 6 — Gratuit
+- [ ] 🔴 Check-list « Prêt pour le contrôle d'hygiène »
+- [ ] 🔴 Check-list « PAPIERS »
+
+## Phase 7 — Légal
+- [ ] 🔴 Avertissement, CGV, mentions légales, RGPD, licence
+- [ ] 🔴 Régler : statut pour encaisser, TVA, droit de rétractation (avec comptable / Orion)
+
+## Phase 8 — Export
+- [ ] 🟠 Script Markdown → PDF (couverture, sommaire cliquable, numéros de page)
+- [ ] 🟠 Dimensions + textes pour les couvertures Canva
+
+## Phase 9 — Vente
+- [ ] 🟠 Page de vente, fiche produit, FAQ
+- [ ] 🟠 Emails (bienvenue J0→J10, lancement)
+- [ ] 🟠 12 posts du premier mois, scripts vidéo NotebookLM, prospection
+
+## Phase 10 — Validation
+- [ ] 🔴 Relecture Yassine / Brahim / professionnel
+- [ ] 🔴 `recap-pour-brahim.md` + feu vert
+
+## Phase 11 — Lancement
+- [ ] Mise en ligne, offre de lancement, suivi des indicateurs
+
+## À rappeler à Yassine
+- Négocier avec Brahim : commission, mois offert ou co-branding.
+- Statut pour encaisser + TVA à vérifier avant toute vente.
