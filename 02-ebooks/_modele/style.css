@@ -1,0 +1,145 @@
+/* ============================================================
+   STYLE DES EBOOKS — utilisé par WeasyPrint (Markdown → HTML → PDF)
+   Couleurs PROVISOIRES : à remplacer par la charte choisie
+   (Nova, Orion ou co-branding) dans le bloc :root ci-dessous.
+   ============================================================ */
+
+:root {
+  --couleur-principale: #1f3a5f;   /* bleu nuit : titres, bandeaux */
+  --couleur-accent:     #2e7d5b;   /* vert : réussite, check-lists */
+  --couleur-texte:      #1e2329;
+  --couleur-doux:       #5b6672;   /* textes secondaires */
+  --fond-clair:         #f4f6f9;
+
+  --controleur-bord:  #2b6cb0;  --controleur-fond:  #ebf4fc;
+  --sanction-bord:    #c05621;  --sanction-fond:    #fdf0e7;
+  --cinq-min-bord:    #2e7d5b;  --cinq-min-fond:    #e9f6ef;
+  --orion-bord:       #4a4e8c;  --orion-fond:       #eeeff8;
+  --avert-bord:       #8a94a0;  --avert-fond:       #f4f6f9;
+}
+
+/* ---------- Format de page : A5 (lisible sur téléphone, imprimable en livret) ---------- */
+@page {
+  size: A5;
+  margin: 18mm 14mm 18mm 14mm;
+
+  @top-left {
+    content: string(pack);
+    font: 600 7.5pt "Inter", sans-serif;
+    color: var(--couleur-doux);
+  }
+  @top-right {
+    content: string(chapitre);
+    font: 7.5pt "Inter", sans-serif;
+    color: var(--couleur-doux);
+  }
+  @bottom-left {
+    content: string(version);
+    font: 7pt "Inter", sans-serif;
+    color: var(--couleur-doux);
+  }
+  @bottom-right {
+    content: counter(page);
+    font: 600 8pt "Inter", sans-serif;
+    color: var(--couleur-principale);
+  }
+}
+@page couverture { margin: 0; @top-left { content: none; } @top-right { content: none; }
+                   @bottom-left { content: none; } @bottom-right { content: none; } }
+
+/* ---------- Texte ---------- */
+html { font-family: "Inter", "DejaVu Sans", sans-serif; font-size: 11pt; color: var(--couleur-texte); }
+body { line-height: 1.5; hyphens: manual; margin: 0; }
+#title-block-header { display: none; }  /* le titre est déjà sur la couverture */
+p { margin: 0 0 0.7em 0; orphans: 3; widows: 3; }
+strong { color: var(--couleur-principale); }
+a { color: var(--couleur-principale); text-decoration: underline; word-break: break-all; }
+
+/* Éléments invisibles qui alimentent l'en-tête et le pied de page */
+.meta-pack    { string-set: pack content(); }
+.meta-version { string-set: version content(); }
+.meta-pack, .meta-version { height: 0; overflow: hidden; font-size: 0; line-height: 0; margin: 0; }
+
+/* ---------- Titres ---------- */
+h1 {
+  string-set: chapitre content();
+  page-break-before: always;
+  font-size: 17pt; line-height: 1.2;
+  color: var(--couleur-principale);
+  border-bottom: 3px solid var(--couleur-accent);
+  padding-bottom: 0.25em; margin: 0 0 0.8em 0;
+}
+h2 { font-size: 12.5pt; color: var(--couleur-principale); margin: 1.2em 0 0.4em 0; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 1em 0 0.3em 0; page-break-after: avoid; }
+
+/* ---------- Listes ---------- */
+ul, ol { padding-left: 1.2em; margin: 0 0 0.8em 0; }
+li { margin-bottom: 0.3em; }
+ol > li::marker { color: var(--couleur-accent); font-weight: 700; }
+
+/* Check-list à cocher (bloc ::: checklist) */
+.checklist ul { list-style: none; padding-left: 0; }
+.checklist li { position: relative; padding-left: 1.7em; margin-bottom: 0.45em; }
+.checklist li::before {
+  content: ""; position: absolute; left: 0; top: 0.15em;
+  width: 0.95em; height: 0.95em;
+  border: 1.6px solid var(--couleur-accent); border-radius: 3px; background: #fff;
+}
+
+/* ---------- Tableaux ---------- */
+table { width: 100%; border-collapse: collapse; margin: 0.6em 0 1em 0; font-size: 9.5pt; }
+tr { page-break-inside: avoid; }
+thead { display: table-header-group; }  /* l'en-tête du tableau se répète sur chaque page */
+th { background: var(--couleur-principale); color: #fff; text-align: left; padding: 5px 6px; font-weight: 600; }
+td:first-child { width: 48%; }
+td { padding: 5px 6px; border-bottom: 1px solid #dde2e8; vertical-align: top; }
+tr:nth-child(even) td { background: var(--fond-clair); }
+
+/* ---------- Encadrés (blocs ::: {.encadre .xxx}) ---------- */
+.encadre {
+  border-left: 5px solid; border-radius: 4px;
+  padding: 0.6em 0.9em 0.3em 0.9em; margin: 1em 0;
+  page-break-inside: avoid; font-size: 10pt;
+}
+.encadre > p:first-child { margin-bottom: 0.4em; }
+.encadre ul { margin-bottom: 0.4em; }
+.controleur    { border-color: var(--controleur-bord); background: var(--controleur-fond); }
+.sanction      { border-color: var(--sanction-bord);   background: var(--sanction-fond); }
+.cinq-minutes  { border-color: var(--cinq-min-bord);   background: var(--cinq-min-fond); }
+.orion         { border-color: var(--orion-bord);      background: var(--orion-fond); }
+.avertissement { border-color: var(--avert-bord);      background: var(--avert-fond); font-size: 9pt; }
+.controleur strong   { color: var(--controleur-bord); }
+.sanction strong     { color: var(--sanction-bord); }
+.cinq-minutes strong { color: var(--cinq-min-bord); }
+.orion strong        { color: var(--orion-bord); }
+
+/* Fichier Excel associé */
+.fichier { background: var(--fond-clair); border: 1px dashed var(--couleur-accent); border-radius: 4px; padding: 0.5em 0.8em; margin: 0.6em 0 1em 0; }
+
+/* Bloc des sources en bas de chapitre */
+.source {
+  margin-top: 1.5em; padding-top: 0.6em; border-top: 1px solid #c9d1da;
+  font-size: 8pt; color: var(--couleur-doux); line-height: 1.4;
+}
+.source strong { color: var(--couleur-doux); }
+
+/* Marqueur [À VÉRIFIER] : bien visible pour ne jamais l'oublier */
+.a-verifier { background: #ffe066; color: #000; font-weight: 700; padding: 0 3px; border-radius: 2px; }
+
+/* ---------- Couverture (page provisoire ; la vraie sera faite dans Canva) ---------- */
+.couverture {
+  page: couverture; width: 148mm; height: 210mm; margin: 0; box-sizing: border-box; position: relative;
+  background: var(--couleur-principale); color: #fff;
+  padding: 35mm 14mm 0 14mm;
+}
+.couverture .collection { font-size: 9pt; letter-spacing: 0.15em; text-transform: uppercase; opacity: 0.8; }
+.couverture .titre { font-size: 24pt; font-weight: 800; line-height: 1.15; margin: 8mm 0 5mm 0; }
+.couverture .sous-titre { font-size: 12pt; opacity: 0.9; }
+.couverture .bas { position: absolute; bottom: 14mm; left: 14mm; font-size: 8pt; opacity: 0.8; }
+
+/* ---------- Sommaire ---------- */
+nav#TOC { page-break-after: always; }
+nav#TOC ul { list-style: none; padding-left: 0; }
+nav#TOC li a { text-decoration: none; color: var(--couleur-texte); }
+nav#TOC li a::after { content: leader('.') target-counter(attr(href), page); color: var(--couleur-doux); }
+nav#TOC ul ul { display: none; }  /* seulement les chapitres dans le sommaire */

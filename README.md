@@ -29,7 +29,14 @@ Fichiers à la racine :
 
 - Excel : *à venir* (`03-excel/scripts/generer_snack.py`)
 - Tests des formules Excel : *à venir* (`03-excel/scripts/tests_formules.py`)
-- PDF : *à venir* (`07-export/scripts/exporter_pdf.py`)
+- PDF : script complet *à venir* en Phase 8 (`07-export/scripts/exporter_pdf.py`).
+- En attendant, pour regénérer la **page test** (depuis le dossier `02-ebooks/_modele/`) :
+
+```bash
+pandoc page-test.md -t html5 --template=modele-page.html -o page-test.html && python3 -c "from weasyprint import HTML, CSS; HTML('page-test.html').write_pdf('page-test.pdf', stylesheets=[CSS('style.css')])" && rm page-test.html
+```
+
+Outils nécessaires : `pandoc` et `weasyprint` (`pip install weasyprint`).
 
 ## Règle d'or
 

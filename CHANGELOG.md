@@ -2,6 +2,14 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.5.0] — 11/12/2026 — Phase 3 : gabarit
+
+### Ajouté
+- `02-ebooks/_modele/guide-de-style.md` : ton, longueur des phrases, mots interdits, obligation et conseil, encadrés, sources.
+- `02-ebooks/_modele/gabarit-ebook.md` : structure commune (début, chapitre type, récap, plan 7 jours, fin).
+- `02-ebooks/_modele/style.css` + `modele-page.html` : mise en page A5 (en-tête, pied de page, encadrés, check-lists, tableaux, couverture provisoire).
+- `02-ebooks/_modele/page-test.md` et `page-test.pdf` : extrait du chapitre « froid et températures » + extrait DPAE avec encadré Orion.
+
 ## [0.4.0] — 11/12/2026 — Phase 2 : sources officielles (snack)
 
 ### Ajouté

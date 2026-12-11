@@ -26,12 +26,13 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [x] 🔴 Sources hygiène (20 règles)
 - [x] 🔴 Sources premier salarié (19 règles)
 - [x] 🔴 Sources DUERP / sécurité (11 règles)
-- [ ] 🔴 Relecture des lignes 🟡 et des points ❌ (voir `a-verifier.md` n°4, 10, 17 à 25)
+- [ ] 🔴 Relecture des lignes 🟡 et des points ❌ (voir `a-verifier.md` n°4, 10, 17 à 25) — au fil de la rédaction
 - [ ] 🟠 Yassine : ouvrir la convention 1501 sur Légifrance (articles 9, 10, heures sup, temps partiel)
 
 ## Phase 3 — Gabarit
-- [ ] 🔴 `gabarit-ebook.md`, `guide-de-style.md`, `style.css`
-- [ ] 🔴 Page test à valider
+- [x] 🔴 `gabarit-ebook.md`, `guide-de-style.md`, `style.css`, `modele-page.html`
+- [x] 🔴 Page test (`page-test.md` → `page-test.pdf`)
+- [ ] 🔴 Validation de la page test par Yassine (ton, longueur, format A5, couleurs provisoires)
 
 ## Phase 4 — Ebooks Snack (un chapitre à la fois)
 - [ ] 🔴 Ebook 1 — Contrôle d'hygiène sans stress (12 chapitres)
