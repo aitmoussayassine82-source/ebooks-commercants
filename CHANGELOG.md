@@ -2,6 +2,15 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.3.0] — 11/12/2026 — Phase 1 : stratégie (brouillons)
+
+### Ajouté
+- `positionnement.md`, `personas.md`, `cibles-et-prix.md`, `concurrence.md`, `lien-orion.md`.
+- 7 nouveaux points dans `01-sources/a-verifier.md`.
+
+### Décidé
+- Plateforme de vente : Systeme.io (plan gratuit).
+
 ## [0.2.0] — 11/12/2026 — Premières décisions
 
 ### Ajouté

@@ -40,8 +40,9 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 
 ## État d'avancement
 
-- **Phase en cours : 0 — Mise en place** (terminée le 11/12/2026, en attente des réponses aux questions de démarrage).
-- Prochaine phase : 1 — Stratégie.
+- Phase 0 — Mise en place : terminée (11/12/2026).
+- **Phase 1 — Stratégie : brouillons faits le 11/12/2026, en attente de relecture de Yassine.**
+- Prochaine phase : 2 — Sources (snack).
 
 ## Décisions prises
 
@@ -49,11 +50,14 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 
 - 11/12/2026 — Le projet vit dans le dossier `ebooks-commercants/`, suivi avec git (branche `main`).
 - 11/12/2026 — **Tutoiement** partout.
-- 11/12/2026 — Plateforme : Systeme.io (gratuit) recommandée, plan B Payhip — **en attente d'accord**.
+- 11/12/2026 — Plateforme de vente : **Systeme.io (plan gratuit)** — validé.
+- 11/12/2026 — Pack Snack = convention collective **restauration rapide (IDCC 1501)**, pas HCR (à confirmer en Phase 2).
+- 11/12/2026 — Jamais de promesse « 100 % conforme » / « PMS clé en main ». On cite OiRA (INRS).
+- 11/12/2026 — Prix proposés (à valider) : ebook 14 €, pack 39 €, lancement 27 €.
 
 ## Questions ouvertes (Partie J)
 
-~~Tutoiement~~ (fait) · ~~plateforme~~ (comparée, accord attendu) · nom de la collection et marque · couleurs/charte · statut pour encaisser · contrepartie Orion · relecteur réglementaire · testeurs · date de lancement · temps disponible par jour.
+~~Tutoiement~~ (fait) · ~~plateforme~~ (Systeme.io) · nom de la collection et marque · couleurs/charte · statut pour encaisser · contrepartie Orion · relecteur réglementaire · testeurs · date de lancement · temps disponible par jour.
 
 ## Glossaire
 

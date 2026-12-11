@@ -8,16 +8,18 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [x] Créer `CLAUDE.md`, `README.md`, `TODO.md`, `CHANGELOG.md`
 - [x] Créer `00-strategie/decisions.md` et `01-sources/a-verifier.md`
 - [x] Initialiser git + premier commit
-- [ ] 🔴 Réponses de Yassine aux 10 questions de démarrage (Partie J) — 2/10 (tutoiement, plateforme)
+- [ ] 🔴 Réponses de Yassine aux 10 questions de démarrage (Partie J) — 2/10 (tutoiement, plateforme). Restent : 2, 3, 4, 6, 7, 8, 9, 10
 
 ## Phase 1 — Stratégie
-- [ ] 🔴 `positionnement.md` (promesse, différence, ton)
-- [ ] 🔴 `personas.md` (gérant de snack, coiffeur, restaurateur)
-- [ ] 🟠 `cibles-et-prix.md`
-- [ ] 🟠 `concurrence.md` (gratuit et payant, prix, points faibles)
-- [ ] 🔴 `lien-orion.md` (accord avec Brahim, liens UTM, encadrés type)
+- [x] 🔴 `positionnement.md` (promesse, différence, ton) — brouillon
+- [x] 🔴 `personas.md` (gérant de snack, coiffeur, restaurateur) — brouillon
+- [x] 🟠 `cibles-et-prix.md` — brouillon
+- [x] 🟠 `concurrence.md` (gratuit et payant, prix, points faibles)
+- [x] 🔴 `lien-orion.md` (liens UTM, encadrés type) — brouillon
+- [ ] 🔴 Relecture de la Phase 1 par Yassine
+- [ ] 🔴 Rendez-vous avec Brahim : contrepartie, transparence, statistiques UTM, co-branding (voir `lien-orion.md` §3, §5, §6)
 - [x] 🟠 Comparatif des plateformes de vente → `plateformes-de-vente.md` (recommandation : Systeme.io gratuit)
-- [ ] 🔴 Accord de Yassine sur la plateforme
+- [x] 🔴 Accord de Yassine sur la plateforme (Systeme.io)
 - [ ] 🟠 Revérifier les tarifs de la plateforme juste avant le lancement
 
 ## Phase 2 — Sources (snack)
