@@ -35,7 +35,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 
 - Noms de fichiers : minuscules, tirets, sans accents ni espaces.
 - Versions des packs : v1.0, v1.1… + date de mise à jour visible dans le PDF.
-- Structure d'un chapitre : la règle en 3 phrases → pourquoi c'est important (+ schéma) → pour ton commerce → ce que tu dois faire (check-list) → le fichier qui t'aide → erreurs fréquentes → source officielle.
+- Structure d'un chapitre : ce qui peut t'arriver (accroche sur les risques) → la règle en 3 phrases → pourquoi c'est important (+ schéma) → pour ton commerce → ce que tu dois faire (check-list) → le fichier qui t'aide → erreurs fréquentes → source officielle.
 - Encadrés : 🔍 Ce que regarde le contrôleur · ⚠️ Attention : sanction possible · ✅ En 5 minutes · 💼 Gagne du temps avec Orion.
 
 ## État d'avancement

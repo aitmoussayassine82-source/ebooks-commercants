@@ -34,6 +34,7 @@
 | H18 | Personnel : tenue propre, coiffe, **lavage des mains** (après une pause, les toilettes, les déchets, les matières premières). Une personne **malade** (gastro, grippe) ou **blessée** ne doit pas manipuler les aliments. | [F32189](https://entreprendre.service-public.gouv.fr/vosdroits/F32189) | 12/03/2024 | ✅ |
 | H19 | Locaux et matériel : **bac à graisse obligatoire**, poubelles à couvercle et à pédale, lavabos à commande non manuelle, thermomètre dans la chambre froide, séparation propre/sale, bois brut interdit, huiles de friture collectées par un organisme agréé. | [F32189](https://entreprendre.service-public.gouv.fr/vosdroits/F32189) | 12/03/2024 | ✅ |
 | H20 | Affichages clients : prix ; menus affichés dehors pendant le service ; panneaux « interdiction de fumer » ; information sur l'eau potable gratuite. | [F22387](https://entreprendre.service-public.gouv.fr/vosdroits/F22387) | 18/02/2025 | ✅ |
+| H21 | **Amende** pour certains manquements à l'hygiène (locaux difficiles à nettoyer, ustensiles mal entretenus, hygiène du personnel…) : **contravention de 5e classe**, soit **1 500 € maximum** (personne physique), par infraction. Article R237-2 du code rural (modifié par le décret 2025-987 du 22/10/2025). | [Légifrance R237-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044909692) | — | 🟡 (vu dans un extrait de recherche ; Légifrance bloque la lecture automatique) |
 
 ## B. Ebook 2 — Premier salarié (snack)
 

@@ -29,3 +29,4 @@ Chaque fois qu'un `[À VÉRIFIER]` apparaît dans un fichier, on ajoute une lign
 | 23 | Dépôt du DUERP sur portail numérique | Ebook 3, ch. 1 | Date d'application pour les entreprises de moins de 11 salariés. | Ouvert |
 | 24 | Consigne incendie dans un petit snack | Ebook 3, ch. 7 | Obligation exacte d'affichage pour un établissement de moins de 5 ou 10 salariés. | Ouvert |
 | 25 | VIP avant prise de poste | Ebook 2, ch. 7 | Relire R4624-10 et suivants (travail de nuit, mineurs, apprentis). | Ouvert |
+| 26 | Amende hygiène (R237-2 code rural) | Ebook 1, ch. 1 (« Ce que tu risques ») | Ouvrir l'article R237-2 sur Légifrance dans ton navigateur : quelles infractions, quelle classe d'amende (5e classe = 1 500 € max ?), version en vigueur (décret 2025-987). Yassine peut le faire. | Ouvert |

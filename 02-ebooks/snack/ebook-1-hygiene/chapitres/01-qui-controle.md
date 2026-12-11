@@ -1,8 +1,30 @@
 <!-- Ebook 1 — Contrôle d'hygiène sans stress — Chapitre 1
-     Règles utilisées (toutes ✅ dans 01-sources/sources-officielles.md) : H1, H2, H3, H4, H5, H9.
-     Version 0.1 — 11/12/2026 — en attente de validation. -->
+     Règles utilisées (✅ dans 01-sources/sources-officielles.md) : H1, H2, H3, H4, H5, H9.
+     Montant d'amende : H21 🟡 → [À VÉRIFIER], a-verifier.md n°26. À régler avant la vente.
+     Version 0.2 — 11/12/2026 — en attente de validation. -->
 
 # Chapitre 1 — Qui contrôle et comment ça se passe
+
+## Ce qui peut t'arriver
+
+Vendredi, 19 h, ton snack est plein. Un contrôleur de la DDPP entre, sans prévenir.
+
+Le frigo des sauces est trop chaud. Il n'y a plus de relevé de températures depuis trois semaines. Le plan de nettoyage est introuvable.
+
+Ensuite, ton snack apparaît sur Alim'confiance avec la mention **« à améliorer »**. N'importe quel client peut la voir, **pendant un an**. Tu reçois une **mise en demeure** de corriger, et un **nouveau contrôle** aura lieu.
+
+> *Cette scène est un exemple inventé. Les conséquences, elles, sont réelles et viennent des sources officielles citées en fin de chapitre.*
+
+**Ce que tu risques, du plus léger au plus grave :**
+
+- un **avertissement** ;
+- un résultat **« à améliorer »** affiché en ligne pendant 1 an, avec mise en demeure et nouveau contrôle ;
+- un **procès-verbal** <span class="a-verifier">[À VÉRIFIER : amende jusqu'à 1 500 € par infraction]</span> ;
+- la **fermeture** de ton snack. Pendant une fermeture, tu ne vends rien.
+
+![Les 4 niveaux d'hygiène publiés après un contrôle](../../images/jauge-niveaux-hygiene.svg)
+
+**La bonne nouvelle** : tout ça s'évite avec des gestes simples et quelques fiches bien tenues. C'est exactement ce que ce guide te donne, chapitre après chapitre.
 
 ## La règle en 3 phrases
 
@@ -16,7 +38,7 @@ Un aliment mal conservé ou mal manipulé peut rendre un client malade. Le contr
 
 C'est pour ça qu'il arrive sans prévenir. Et c'est pour ça que le contrôleur demande des **preuves écrites** : ce que tu fais d'habitude doit se voir sur tes fiches.
 
-Le résultat est public : tes clients peuvent le consulter. Un bon résultat rassure. Un mauvais résultat reste en ligne pendant un an.
+Et un bon résultat publié, c'est aussi un argument : il rassure tes clients.
 
 ![Un contrôle d'hygiène se passe en 3 temps : avant, pendant, après](../../images/schema-deroule-controle.svg)
 
@@ -62,12 +84,6 @@ Il peut te demander, par exemple :
 - les preuves d'**entretien de la hotte** et de **contrôle de l'huile de friture** ;
 - la **preuve de formation** à l'hygiène ;
 - les **fiches de non-conformité** : ce que tu as fait quand quelque chose n'allait pas.
-:::
-
-::: {.encadre .sanction}
-**⚠️ Attention : sanction possible**
-
-Selon ce qu'il constate, la sanction peut aller de l'**avertissement** au **procès-verbal**, jusqu'à la **fermeture de l'établissement**. Le chapitre 2 t'explique les 4 niveaux de résultat.
 :::
 
 ::: {.encadre .cinq-minutes}

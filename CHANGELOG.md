@@ -2,6 +2,16 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.7.1] — 11/12/2026 — Accroche « Ce qui peut t'arriver »
+
+### Ajouté
+- Nouvelle partie au début de chaque chapitre : **« Ce qui peut t'arriver »** (scène inventée + risques sourcés + « la bonne nouvelle »). Ajoutée au gabarit, au guide de style et au chapitre 1.
+- Schéma `jauge-niveaux-hygiene.svg` (les 4 niveaux Alim'confiance et leurs suites).
+- H21 (amende hygiène, R237-2 code rural) en 🟡 + point n°26 dans `a-verifier.md`.
+
+### Modifié
+- Chapitre 1 : encadré « sanction » retiré (redondant avec la nouvelle accroche).
+
 ## [0.7.0] — 11/12/2026 — Phase 4 : ebook 1, chapitre 1
 
 ### Ajouté

@@ -60,6 +60,16 @@ C'est **très important** pour la fiabilité.
 - **Conseil** (notre recommandation pratique) : « On te **conseille** de… », « **Bonne pratique** : … »
 - Ne jamais transformer un conseil en obligation. Exemple : la loi n'impose pas une heure précise pour relever les températures. On écrit donc : « Choisis un moment fixe (par exemple à l'ouverture et à la fermeture) et tiens-le. »
 
+## 5 ter. Accrocher : « Ce qui peut t'arriver »
+
+Chaque chapitre commence par ce que le commerçant **risque** s'il ne fait pas la tâche. Le but : qu'il se sente concerné tout de suite.
+
+- Une **scène courte** (4 à 6 lignes), concrète, dans son commerce. Elle est **inventée** et le texte le dit.
+- Puis la liste **« Ce que tu risques, du plus léger au plus grave »**. Chaque risque vient d'une ligne ✅. Un montant non vérifié s'écrit `[À VÉRIFIER]`.
+- Toujours finir par **« La bonne nouvelle »** : on fait réagir, on ne fait pas paniquer.
+- Interdit : exagérer, inventer une amende, une durée ou un fait divers, ou écrire « tu vas fermer ». On écrit « tu risques », « peut ».
+- Cette partie remplace l'encadré ⚠️ sanction quand elle dit déjà la même chose (pas de doublon).
+
 ## 5 bis. Donner du sens et montrer en image
 
 - Chaque chapitre a une partie **« Pourquoi c'est important »** juste après la règle : 2 à 4 phrases qui expliquent **à quoi sert** la règle (le risque qu'elle évite). Un commerçant applique mieux une règle qu'il comprend.
@@ -95,7 +105,7 @@ C'est **très important** pour la fiabilité.
 
 ## 9. Check-list avant de valider un chapitre
 
-- [ ] Structure respectée (règle en 3 phrases → pourquoi c'est important → pour ton commerce → ce que tu dois faire → le fichier qui t'aide → erreurs fréquentes → sources).
+- [ ] Structure respectée (ce qui peut t'arriver → règle en 3 phrases → pourquoi c'est important → pour ton commerce → ce que tu dois faire → le fichier qui t'aide → erreurs fréquentes → sources).
 - [ ] Phrases de 20 mots maximum, paragraphes de 4 lignes maximum.
 - [ ] Chaque chiffre réglementaire = une ligne ✅ dans `sources-officielles.md`.
 - [ ] Obligations et conseils clairement distingués.

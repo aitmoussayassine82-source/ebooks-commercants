@@ -61,6 +61,19 @@ MODE D'EMPLOI DU GABARIT
 
 # Chapitre <N> — <Titre du chapitre>
 
+## Ce qui peut t'arriver
+
+<Une scène courte (4-6 lignes) : ce qui se passe si on ne fait pas la tâche. Scène inventée, signalée comme telle.>
+
+> *Cette scène est un exemple inventé. Les conséquences, elles, sont réelles et viennent des sources officielles citées en fin de chapitre.*
+
+**Ce que tu risques, du plus léger au plus grave :**
+
+- <Conséquence 1, sourcée ✅>
+- <Conséquence 2, sourcée ✅>
+
+**La bonne nouvelle** : <comment ce chapitre t'évite ça.>
+
 ## La règle en 3 phrases
 
 1. <Phrase 1 : l'obligation principale.>
