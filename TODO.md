@@ -11,21 +11,23 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] 🔴 Réponses de Yassine aux 10 questions de démarrage (Partie J) — 2/10 (tutoiement, plateforme). Restent : 2, 3, 4, 6, 7, 8, 9, 10
 
 ## Phase 1 — Stratégie
-- [x] 🔴 `positionnement.md` (promesse, différence, ton) — brouillon
+- [x] 🔴 `positionnement.md` (promesse, différence, ton) — validé
 - [x] 🔴 `personas.md` (gérant de snack, coiffeur, restaurateur) — brouillon
-- [x] 🟠 `cibles-et-prix.md` — brouillon
+- [x] 🟠 `cibles-et-prix.md` — prix validés
 - [x] 🟠 `concurrence.md` (gratuit et payant, prix, points faibles)
 - [x] 🔴 `lien-orion.md` (liens UTM, encadrés type) — brouillon
-- [ ] 🔴 Relecture de la Phase 1 par Yassine
+- [x] 🔴 Relecture de la Phase 1 par Yassine
 - [ ] 🔴 Rendez-vous avec Brahim : contrepartie, transparence, statistiques UTM, co-branding (voir `lien-orion.md` §3, §5, §6)
 - [x] 🟠 Comparatif des plateformes de vente → `plateformes-de-vente.md` (recommandation : Systeme.io gratuit)
 - [x] 🔴 Accord de Yassine sur la plateforme (Systeme.io)
 - [ ] 🟠 Revérifier les tarifs de la plateforme juste avant le lancement
 
 ## Phase 2 — Sources (snack)
-- [ ] 🔴 Sources hygiène
-- [ ] 🔴 Sources premier salarié
-- [ ] 🔴 Sources DUERP / sécurité
+- [x] 🔴 Sources hygiène (20 règles)
+- [x] 🔴 Sources premier salarié (19 règles)
+- [x] 🔴 Sources DUERP / sécurité (11 règles)
+- [ ] 🔴 Relecture des lignes 🟡 et des points ❌ (voir `a-verifier.md` n°4, 10, 17 à 25)
+- [ ] 🟠 Yassine : ouvrir la convention 1501 sur Légifrance (articles 9, 10, heures sup, temps partiel)
 
 ## Phase 3 — Gabarit
 - [ ] 🔴 `gabarit-ebook.md`, `guide-de-style.md`, `style.css`

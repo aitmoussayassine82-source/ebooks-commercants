@@ -2,6 +2,15 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.4.0] — 11/12/2026 — Phase 2 : sources officielles (snack)
+
+### Ajouté
+- `01-sources/sources-officielles.md` : 50 règles (hygiène, premier salarié, DUERP) avec lien, date de la page et statut (✅ / 🟡 / ❌).
+- 9 nouveaux points dans `a-verifier.md` (allergènes et vente à emporter, Alim'confiance, PMS, convention 1501…).
+
+### Décidé
+- Prix validés : 14 € / 39 € / 27 €. Positionnement validé.
+
 ## [0.3.0] — 11/12/2026 — Phase 1 : stratégie (brouillons)
 
 ### Ajouté

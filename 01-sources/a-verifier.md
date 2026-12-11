@@ -7,16 +7,25 @@ Chaque fois qu'un `[À VÉRIFIER]` apparaît dans un fichier, on ajoute une lign
 | 1 | Statut pour encaisser | Projet (E3) | Quel statut (micro-entreprise ou autre) et quelle déclaration d'activité pour vendre des ebooks ? Voir avec un comptable ou Orion. | Ouvert |
 | 2 | TVA | Projet (E3) | Franchise en base ou non ? Taux applicable à un ebook vendu avec des fichiers Excel ? | Ouvert |
 | 3 | Droit de rétractation | `06-legal/cgv.md` | Conditions pour qu'il ne s'applique pas après téléchargement immédiat avec accord du client (source officielle). | Ouvert |
-| 4 | Seuils d'heures | Excel planning (D5 #5) | Durées maximales de travail et seuils d'heures supplémentaires applicables (convention collective de la restauration rapide). | Ouvert |
+| 4 | Seuils d'heures | Excel planning (D5 #5) | Durées maximales et pause trouvées (S13, 🟡 à relire). Contingent 1501 = 220 h (✅). **Reste : taux de majoration des heures sup en 1501.** | En cours |
 | 5 | Durées de conservation | `04-gratuit/checklist-papiers.md` | Durée de conservation de chaque document listé. | Ouvert |
 | 6 | TVA et plateformes « vendeur officiel » | `00-strategie/plateformes-de-vente.md` | Comment Gumroad / Payhip affichent et prélèvent la TVA pour un acheteur français si le vendeur est en franchise ? | Ouvert |
 | 7 | Factures Systeme.io | `00-strategie/plateformes-de-vente.md` | Systeme.io génère-t-il des factures conformes (numérotation continue, mention « TVA non applicable, art. 293 B du CGI ») ? Sinon, factures via Orion ? | Ouvert |
 | 8 | Frais Stripe France | `00-strategie/plateformes-de-vente.md` | Confirmer 1,5 % + 0,25 € (carte standard EEE) et 2,8 % + 0,25 € (carte pro/premium) sur la page Stripe France. | Ouvert |
 | 9 | Ventes hors de France | `00-strategie/plateformes-de-vente.md` | Règles de TVA si un client particulier d'un autre pays de l'UE achète (seuil, guichet OSS). | Ouvert |
-| 10 | Amende DUERP | Ebook 3, ch. 2 | Piste trouvée : amende administrative de 4 000 € depuis le 27/06/2026 (loi du 25/06/2026, infographie DREETS BFC). Confirmer sur Légifrance avant de l'écrire. | Ouvert |
+| 10 | Amende DUERP | Ebook 3, ch. 2 | Montant confirmé (4 000 € max par salarié, D6 ✅). Reste : date exacte d'entrée en vigueur (26 ou 27/06/2026) et portée (absence totale seulement ? selon l'INRS). | En cours |
 | 11 | Convention collective snack | Ebook 2, ch. 2 | Confirmer qu'un snack relève de l'IDCC 1501 (restauration rapide) et pas de la HCR (IDCC 1979), et comment le vérifier (code NAF). | Ouvert |
 | 12 | Affichage des plannings | Ebook 2, ch. 9 + Excel planning | Piste : planning affiché au moins 10 jours à l'avance (IDCC 1501). Confirmer sur code.travail.gouv.fr. | Ouvert |
-| 13 | SMIC horaire | Ebook 2 + Excel | Montant en vigueur à la date de publication (source officielle uniquement). | Ouvert |
+| 13 | SMIC horaire | Ebook 2 + Excel | 12,51 € depuis le 01/12/2026 (S18 ✅). Revérifier juste avant la publication (revalorisation possible au 1er janvier). | En cours |
 | 14 | Transparence partenariat | Ebooks, emails, posts | Règles d'identification d'une communication commerciale / lien avec commission. | Ouvert |
 | 15 | Prix des applis HACCP | `concurrence.md` | Vérifier les prix sur les sites des éditeurs. | Ouvert |
 | 16 | Assurance pour le service « fait pour vous » | `cibles-et-prix.md` | Faut-il une assurance responsabilité civile pro avant de remplir un DUERP pour un client ? | Ouvert |
+| 17 | Allergènes et vente à emporter | Ebook 1, ch. 9 + Excel allergènes | Service-public dit que l'affichage obligatoire ne vise pas la vente à emporter (seulement sur place). Confirmer sur Légifrance (R412-12 à R412-16 du code de la consommation). En attendant, conseiller l'affichage comme bonne pratique. | Ouvert |
+| 18 | Niveaux Alim'confiance | Ebook 1, ch. 1-2 | Relire la page du ministère en entier (libellés exacts, durée de 1 an, affichage facultatif). | Ouvert |
+| 19 | Contenu du PMS | Ebook 1, ch. 4 | Trouver un texte officiel qui liste le contenu du plan de maîtrise sanitaire (note de service DGAL ou guide de bonnes pratiques d'hygiène de la restauration). | Ouvert |
+| 20 | Durée de conservation traçabilité | Ebook 1, ch. 7 + Excel traçabilité | Combien de temps garder les fiches de réception, de températures, etc. | Ouvert |
+| 21 | Convention 1501 : période d'essai, majorations, temps partiel, planning, nuit, fériés, salaire minimum | Ebook 2 | Lire les articles de la convention sur Légifrance (article 9 pour la période d'essai, article 10 pour le contrat…). Yassine peut les ouvrir dans son navigateur. | Ouvert |
+| 22 | Durée de conservation du registre du personnel | Ebook 2, ch. 5 + check-list PAPIERS | Non indiquée sur F1784. | Ouvert |
+| 23 | Dépôt du DUERP sur portail numérique | Ebook 3, ch. 1 | Date d'application pour les entreprises de moins de 11 salariés. | Ouvert |
+| 24 | Consigne incendie dans un petit snack | Ebook 3, ch. 7 | Obligation exacte d'affichage pour un établissement de moins de 5 ou 10 salariés. | Ouvert |
+| 25 | VIP avant prise de poste | Ebook 2, ch. 7 | Relire R4624-10 et suivants (travail de nuit, mineurs, apprentis). | Ouvert |

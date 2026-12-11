@@ -41,8 +41,9 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 ## État d'avancement
 
 - Phase 0 — Mise en place : terminée (11/12/2026).
-- **Phase 1 — Stratégie : brouillons faits le 11/12/2026, en attente de relecture de Yassine.**
-- Prochaine phase : 2 — Sources (snack).
+- Phase 1 — Stratégie : validée (11/12/2026).
+- **Phase 2 — Sources : 50 règles notées le 11/12/2026, en attente de l'accord de Yassine.** Points ouverts dans `a-verifier.md`.
+- Prochaine phase : 3 — Gabarit.
 
 ## Décisions prises
 
@@ -53,7 +54,8 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 11/12/2026 — Plateforme de vente : **Systeme.io (plan gratuit)** — validé.
 - 11/12/2026 — Pack Snack = convention collective **restauration rapide (IDCC 1501)**, pas HCR (à confirmer en Phase 2).
 - 11/12/2026 — Jamais de promesse « 100 % conforme » / « PMS clé en main ». On cite OiRA (INRS).
-- 11/12/2026 — Prix proposés (à valider) : ebook 14 €, pack 39 €, lancement 27 €.
+- 11/12/2026 — Prix validés : ebook 14 €, pack 39 €, lancement 27 €.
+- 11/12/2026 — Dans les ebooks : uniquement les règles ✅ de `sources-officielles.md`.
 
 ## Questions ouvertes (Partie J)
 
