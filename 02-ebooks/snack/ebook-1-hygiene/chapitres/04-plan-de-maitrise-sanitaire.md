@@ -64,7 +64,7 @@ Ce guide doit :
 **Combien de temps garder tes documents ?** D'après le guide officiel de la restauration rapide :
 
 | Document | À garder au minimum |
-|---|---|
+|-------|----|
 | Relevés de températures, suivi de l'huile de friture, plan de nettoyage | **3 ans** |
 | Bons de livraison avec relevé de température | **3 ans** |
 | Autres bons de livraison | **6 mois** |

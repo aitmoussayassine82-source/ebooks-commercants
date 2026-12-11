@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" font-family="Inter, DejaVu Sans, sans-serif">
+  <!-- Source : GBPH restauration rapide 2024, p. 72 ; F32189 — sources-officielles.md H18, H26 -->
+  <rect width="440" height="330" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Quand se laver les mains ?</text>
+  <text x="10" y="44" font-size="12" fill="#5b6672">Au minimum, à chacun de ces moments</text>
+  <g font-size="12.5" fill="#1e2329">
+    <g transform="translate(10,58)"><rect width="205" height="44" rx="8" fill="#ebf4fc"/><circle cx="22" cy="22" r="13" fill="#2b6cb0"/><text x="22" y="27" fill="#fff" font-weight="700" text-anchor="middle">1</text><text x="44" y="27">En arrivant au poste</text></g>
+    <g transform="translate(225,58)"><rect width="205" height="44" rx="8" fill="#ebf4fc"/><circle cx="22" cy="22" r="13" fill="#2b6cb0"/><text x="22" y="27" fill="#fff" font-weight="700" text-anchor="middle">2</text><text x="44" y="27">Après chaque pause</text></g>
+    <g transform="translate(10,110)"><rect width="205" height="44" rx="8" fill="#ebf4fc"/><circle cx="22" cy="22" r="13" fill="#2b6cb0"/><text x="22" y="27" fill="#fff" font-weight="700" text-anchor="middle">3</text><text x="44" y="27">Après avoir mangé, fumé</text></g>
+    <g transform="translate(225,110)"><rect width="205" height="44" rx="8" fill="#fdf0e7"/><circle cx="22" cy="22" r="13" fill="#c05621"/><text x="22" y="27" fill="#fff" font-weight="700" text-anchor="middle">4</text><text x="44" y="27">Après les toilettes</text></g>
+    <g transform="translate(10,162)"><rect width="205" height="44" rx="8" fill="#ebf4fc"/><circle cx="22" cy="22" r="13" fill="#2b6cb0"/><text x="22" y="27" fill="#fff" font-weight="700" text-anchor="middle">5</text><text x="44" y="20">Après s'être mouché,</text><text x="44" y="35">avoir toussé, éternué</text></g>
+    <g transform="translate(225,162)"><rect width="205" height="44" rx="8" fill="#e9f6ef"/><circle cx="22" cy="22" r="13" fill="#2e7d5b"/><text x="22" y="27" fill="#fff" font-weight="700" text-anchor="middle">6</text><text x="44" y="20">Avant de toucher</text><text x="44" y="35">les aliments</text></g>
+    <g transform="translate(10,214)"><rect width="205" height="58" rx="8" fill="#fdf0e7"/><circle cx="22" cy="29" r="13" fill="#c05621"/><text x="22" y="34" fill="#fff" font-weight="700" text-anchor="middle">7</text><text x="44" y="20">Après un geste sale :</text><text x="44" y="35">viande crue, poubelle,</text><text x="44" y="50">cartons, produits ménagers</text></g>
+    <g transform="translate(225,214)"><rect width="205" height="58" rx="8" fill="#ebf4fc"/><circle cx="22" cy="29" r="13" fill="#2b6cb0"/><text x="22" y="34" fill="#fff" font-weight="700" text-anchor="middle">8</text><text x="44" y="34">À la fin du service</text></g>
+  </g>
+  <text x="10" y="300" font-size="12" font-weight="700" fill="#2e7d5b">Avec des gants ? Lave-toi les mains avant de les mettre, et après.</text>
+  <text x="10" y="322" font-size="9.5" fill="#8a94a0">Source : guide officiel de bonnes pratiques d'hygiène de la restauration rapide (2024)</text>
+</svg>

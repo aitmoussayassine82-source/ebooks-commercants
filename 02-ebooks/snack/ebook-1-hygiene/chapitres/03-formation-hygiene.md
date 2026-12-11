@@ -45,7 +45,7 @@ Il a aussi inscrit Inès, sa cheffe d'équipe. Ce n'est pas obligatoire, mais si
 **Ce qu'il faut savoir avant de t'inscrire :**
 
 | Question | Réponse |
-|---|---|
+|----|---------|
 | Combien de temps ? | **14 heures minimum**, souvent sur 2 jours. |
 | Où ? | Chez un **organisme autorisé** par la DRAAF (direction régionale de l'agriculture). La liste est sur le site de la DRAAF de ta région. |
 | Entièrement en ligne ? | Non : une partie se fait **en présentiel**, avec des mises en situation. |

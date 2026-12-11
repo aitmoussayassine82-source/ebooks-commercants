@@ -42,12 +42,14 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
   - [x] Ch. 1 — Qui contrôle et comment ça se passe (validé le 11/12/2026)
   - [x] Ch. 2 — Les niveaux de résultat et ce qu'ils signifient (validé le 11/12/2026)
   - [x] Ch. 3 — La formation hygiène obligatoire (validé le 11/12/2026)
-  - [x] Ch. 4 — Le plan de maîtrise sanitaire (rédigé, **en attente de validation**)
-  - [ ] Ch. 5 — Les bonnes pratiques d'hygiène au quotidien
+  - [x] Ch. 4 — Le plan de maîtrise sanitaire (validé le 11/12/2026)
+  - [x] Ch. 5 — Les bonnes pratiques d'hygiène au quotidien (rédigé, **en attente de validation**)
+  - [ ] Ch. 6 — La chaîne du froid et les relevés (reprendre la page test ; durée de conservation = 3 ans, H25)
 - [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 
 ## Phase 5 — Excel Snack
+- [ ] 🟠 Affiche A4 « Quand se laver les mains ? » (promise au ch. 5 de l'ebook 1)
 - [ ] 🔴 `commun.py`, `generer_snack.py`, 8 fichiers
 - [ ] 🔴 `tests_formules.py` sans erreur
 

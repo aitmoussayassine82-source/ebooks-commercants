@@ -2,6 +2,16 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.11.0] — 11/12/2026 — Ebook 1, chapitre 5
+
+### Ajouté
+- `05-bonnes-pratiques.md` (+ aperçu PDF) : tenue, lavage des mains, gants, personnel malade, marche en avant.
+- Schémas `moments-lavage-mains.svg` et `marche-en-avant.svg`.
+- Source H26 ✅ (GBPH restauration rapide p. 70-75, règlement 852/2004).
+
+### Modifié
+- Largeur des colonnes des tableaux réglée dans le Markdown (nombre de tirets de la ligne `|---|`), aperçus des ch. 1 à 5 régénérés.
+
 ## [0.10.0] — 11/12/2026 — Ebook 1, chapitre 4
 
 ### Ajouté
