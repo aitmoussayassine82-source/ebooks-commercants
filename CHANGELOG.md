@@ -2,6 +2,11 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.11.1] — 11/12/2026 — Demande à la CCI / CMA
+
+### Ajouté
+- `00-strategie/demande-cci-cma.md` : à qui écrire, quoi demander, modèle d'email (questions tirées de `a-verifier.md`), tableau de suivi des réponses.
+
 ## [0.11.0] — 11/12/2026 — Ebook 1, chapitre 5
 
 ### Ajouté

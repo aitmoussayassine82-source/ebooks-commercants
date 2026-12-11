@@ -81,3 +81,4 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 ## À rappeler à Yassine
 - Négocier avec Brahim : commission, mois offert ou co-branding.
 - Statut pour encaisser + TVA à vérifier avant toute vente.
+- Écrire à la CCI (pack Snack) avec le modèle `00-strategie/demande-cci-cma.md` (demande de Brahim) — Yassine envoie lui-même.
