@@ -2,6 +2,13 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.9.0] — 11/12/2026 — Ebook 1, chapitre 3
+
+### Ajouté
+- `03-formation-hygiene.md` (+ aperçu PDF) : qui doit être formé, durée, organismes autorisés, coût indicatif, CPF, intitulé exact de l'attestation.
+- Schéma `arbre-formation-hygiene.svg` (« Ton snack est-il en règle ? »).
+- Source H23 ✅ (DRAAF Normandie 02/02/2026 + F32189).
+
 ## [0.8.0] — 11/12/2026 — Ebook 1, chapitre 2
 
 ### Ajouté
