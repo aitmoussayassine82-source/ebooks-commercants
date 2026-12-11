@@ -41,8 +41,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] 🔴 Ebook 1 — Contrôle d'hygiène sans stress (12 chapitres)
   - [x] Ch. 1 — Qui contrôle et comment ça se passe (validé le 11/12/2026)
   - [x] Ch. 2 — Les niveaux de résultat et ce qu'ils signifient (validé le 11/12/2026)
-  - [x] Ch. 3 — La formation hygiène obligatoire (rédigé, **en attente de validation**)
-  - [ ] Ch. 4 — Le plan de maîtrise sanitaire (⚠️ contenu du PMS encore 🟡, a-verifier n°19)
+  - [x] Ch. 3 — La formation hygiène obligatoire (validé le 11/12/2026)
+  - [x] Ch. 4 — Le plan de maîtrise sanitaire (rédigé, **en attente de validation**)
+  - [ ] Ch. 5 — Les bonnes pratiques d'hygiène au quotidien
 - [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 

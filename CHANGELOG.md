@@ -2,6 +2,16 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.10.0] — 11/12/2026 — Ebook 1, chapitre 4
+
+### Ajouté
+- `04-plan-de-maitrise-sanitaire.md` (+ aperçu PDF) : ce qu'est le PMS, le PMS allégé (5 personnes ou moins), le guide officiel de la restauration rapide, les durées de conservation.
+- Schéma `maison-pms.svg`.
+- Sources H24 (instruction DGAL 2024-528) et H25 (GBPH restauration rapide 2024), lues en entier.
+
+### Vérifié
+- Points n°19 (contenu du PMS) et n°20 (durées de conservation) de `a-verifier.md` réglés. Piste pour le n°22 (registre du personnel).
+
 ## [0.9.0] — 11/12/2026 — Ebook 1, chapitre 3
 
 ### Ajouté
