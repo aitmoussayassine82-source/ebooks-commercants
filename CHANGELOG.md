@@ -2,6 +2,15 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.2.0] — 11/12/2026 — Premières décisions
+
+### Ajouté
+- `00-strategie/plateformes-de-vente.md` : comparatif de 6 options avec tarifs vérifiés et recommandation (Systeme.io gratuit).
+- 4 nouveaux points dans `01-sources/a-verifier.md` (TVA, factures, frais Stripe, ventes hors de France).
+
+### Décidé
+- Tutoiement dans tous les contenus.
+
 ## [0.1.0] — 11/12/2026 — Mise en place (Phase 0)
 
 ### Ajouté

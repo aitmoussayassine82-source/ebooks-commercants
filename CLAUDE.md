@@ -31,6 +31,8 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 
 ## Conventions
 
+- **Tutoiement** dans tous les contenus.
+
 - Noms de fichiers : minuscules, tirets, sans accents ni espaces.
 - Versions des packs : v1.0, v1.1… + date de mise à jour visible dans le PDF.
 - Structure d'un chapitre : la règle en 3 phrases → pour ton commerce → ce que tu dois faire (check-list) → le fichier qui t'aide → erreurs fréquentes → source officielle.
@@ -46,10 +48,12 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 (Le détail avec le « pourquoi » est dans `00-strategie/decisions.md`.)
 
 - 11/12/2026 — Le projet vit dans le dossier `ebooks-commercants/`, suivi avec git (branche `main`).
+- 11/12/2026 — **Tutoiement** partout.
+- 11/12/2026 — Plateforme : Systeme.io (gratuit) recommandée, plan B Payhip — **en attente d'accord**.
 
 ## Questions ouvertes (Partie J)
 
-Tutoiement/vouvoiement · nom de la collection et marque · couleurs/charte · statut pour encaisser · plateforme de vente · contrepartie Orion · relecteur réglementaire · testeurs · date de lancement · temps disponible par jour.
+~~Tutoiement~~ (fait) · ~~plateforme~~ (comparée, accord attendu) · nom de la collection et marque · couleurs/charte · statut pour encaisser · contrepartie Orion · relecteur réglementaire · testeurs · date de lancement · temps disponible par jour.
 
 ## Glossaire
 

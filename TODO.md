@@ -8,7 +8,7 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [x] Créer `CLAUDE.md`, `README.md`, `TODO.md`, `CHANGELOG.md`
 - [x] Créer `00-strategie/decisions.md` et `01-sources/a-verifier.md`
 - [x] Initialiser git + premier commit
-- [ ] 🔴 Réponses de Yassine aux 10 questions de démarrage (Partie J)
+- [ ] 🔴 Réponses de Yassine aux 10 questions de démarrage (Partie J) — 2/10 (tutoiement, plateforme)
 
 ## Phase 1 — Stratégie
 - [ ] 🔴 `positionnement.md` (promesse, différence, ton)
@@ -16,7 +16,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] 🟠 `cibles-et-prix.md`
 - [ ] 🟠 `concurrence.md` (gratuit et payant, prix, points faibles)
 - [ ] 🔴 `lien-orion.md` (accord avec Brahim, liens UTM, encadrés type)
-- [ ] 🟠 Comparatif des plateformes de vente (Payhip, Gumroad, Systeme.io, Lemon Squeezy, Stan Store, vente directe) avec tarifs vérifiés
+- [x] 🟠 Comparatif des plateformes de vente → `plateformes-de-vente.md` (recommandation : Systeme.io gratuit)
+- [ ] 🔴 Accord de Yassine sur la plateforme
+- [ ] 🟠 Revérifier les tarifs de la plateforme juste avant le lancement
 
 ## Phase 2 — Sources (snack)
 - [ ] 🔴 Sources hygiène
