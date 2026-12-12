@@ -43,8 +43,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
   - [x] Ch. 2 — Les niveaux de résultat et ce qu'ils signifient (validé le 11/12/2026)
   - [x] Ch. 3 — La formation hygiène obligatoire (validé le 11/12/2026)
   - [x] Ch. 4 — Le plan de maîtrise sanitaire (validé le 11/12/2026)
-  - [x] Ch. 5 — Les bonnes pratiques d'hygiène au quotidien (rédigé, **en attente de validation**)
-  - [ ] Ch. 6 — La chaîne du froid et les relevés (reprendre la page test ; durée de conservation = 3 ans, H25)
+  - [x] Ch. 5 — Les bonnes pratiques d'hygiène au quotidien (validé le 12/12/2026)
+  - [x] Ch. 6 — La chaîne du froid et les relevés (rédigé le 12/12/2026, **en attente de validation**)
+  - [ ] Ch. 7 — La traçabilité des produits (réception des livraisons : H27, p. 108 du GBPH)
 - [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 

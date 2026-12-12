@@ -2,6 +2,17 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.12.0] — 12/12/2026 — Ebook 1, chapitre 6
+
+### Ajouté
+- `06-chaine-du-froid.md` (+ aperçu PDF) : températures maximales, un frigo = la température la plus basse, rangement, décongélation, refroidissement en moins de 2 h, que faire si le frigo est trop chaud, fiches gardées 3 ans.
+- Schémas `rangement-frigo.svg` et `refroidissement-rapide.svg`.
+- Source H27 ✅ (GBPH restauration rapide : réception, stockage, décongélation, refroidissement).
+- Style : classe `garder-ensemble` pour ne pas couper un tableau entre deux pages.
+
+### Modifié
+- Chapitre 5 validé.
+
 ## [0.11.1] — 11/12/2026 — Demande à la CCI / CMA
 
 ### Ajouté

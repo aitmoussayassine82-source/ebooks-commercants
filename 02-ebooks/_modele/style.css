@@ -89,6 +89,7 @@ ol > li::marker { color: var(--couleur-accent); font-weight: 700; }
 /* ---------- Tableaux ---------- */
 table { width: 100%; border-collapse: collapse; margin: 0.6em 0 1em 0; font-size: 9.5pt; }
 tr { page-break-inside: avoid; }
+.garder-ensemble, .garder-ensemble table { page-break-inside: avoid; }
 thead { display: table-header-group; }  /* l'en-tête du tableau se répète sur chaque page */
 th { background: var(--couleur-principale); color: #fff; text-align: left; padding: 5px 6px; font-weight: 600; }
 td:first-child { width: 48%; }
