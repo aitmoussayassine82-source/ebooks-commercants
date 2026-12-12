@@ -2,6 +2,17 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.13.0] — 12/12/2026 — Ebook 1, chapitre 7
+
+### Ajouté
+- `07-tracabilite.md` (+ aperçu PDF) : contrôle des livraisons, refus possible, quoi garder et comment, durées (6 mois / 3 ans / 5 ans), origine des viandes, que faire en cas de rappel.
+- Schéma `duree-conservation.svg`.
+- Source H28 ✅ (GBPH restauration rapide : traçabilité, origine des viandes, alertes).
+- Point à vérifier n° 27 : origine du porc, du mouton et de la volaille.
+
+### Modifié
+- Chapitre 6 validé.
+
 ## [0.12.0] — 12/12/2026 — Ebook 1, chapitre 6
 
 ### Ajouté
