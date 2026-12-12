@@ -44,7 +44,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - Phase 1 — Stratégie : validée (11/12/2026).
 - Phase 2 — Sources : validée (11/12/2026). Points ouverts dans `a-verifier.md`, à régler au fil de la rédaction.
 - Phase 3 — Gabarit : validée (11/12/2026).
-- **Phase 4 — Ebooks Snack : en cours.** Ebook 1 : ch. 1-6 validés, ch. 7 rédigé (12/12/2026), en attente de validation. Le GBPH restauration rapide (H25) sert de référence pour les ch. 5 à 10. Chapitres dans `02-ebooks/snack/ebook-1-hygiene/chapitres/`.
+- **Phase 4 — Ebooks Snack : en cours.** Ebook 1 : ch. 1-7 validés, ch. 8 rédigé (12/12/2026), en attente de validation. Le GBPH restauration rapide (H25) sert de référence pour les ch. 5 à 10. Chapitres dans `02-ebooks/snack/ebook-1-hygiene/chapitres/`.
 
 ## Décisions prises
 

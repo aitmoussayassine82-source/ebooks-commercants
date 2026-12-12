@@ -2,6 +2,16 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.14.0] — 12/12/2026 — Ebook 1, chapitre 8
+
+### Ajouté
+- `08-nettoyage-desinfection.md` (+ aperçu PDF) : plan de nettoyage en 5 colonnes, produits « contact alimentaire » et biocide TP4, méthode TACT, bon et mauvais matériel, rangement des produits, friteuse/hotte/bac à graisse, fiches gardées 3 ans.
+- Schéma `etapes-nettoyage.svg`.
+- Source H29 ✅ (GBPH restauration rapide p. 60-66).
+
+### Modifié
+- Chapitre 7 validé.
+
 ## [0.13.0] — 12/12/2026 — Ebook 1, chapitre 7
 
 ### Ajouté
