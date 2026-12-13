@@ -46,8 +46,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
   - [x] Ch. 5 — Les bonnes pratiques d'hygiène au quotidien (validé le 12/12/2026)
   - [x] Ch. 6 — La chaîne du froid et les relevés (validé le 12/12/2026)
   - [x] Ch. 7 — La traçabilité des produits (validé le 12/12/2026)
-  - [x] Ch. 8 — Le nettoyage et la désinfection (rédigé le 12/12/2026, **en attente de validation**)
-  - [ ] Ch. 9 — Les allergènes : affichage et information du client (régler a-verifier #17)
+  - [x] Ch. 8 — Le nettoyage et la désinfection (validé le 13/12/2026)
+  - [x] Ch. 9 — Les allergènes (rédigé le 13/12/2026, **en attente de validation** ; a-verifier #17 encore ouvert)
+  - [ ] Ch. 10 — Les nuisibles
 - [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 

@@ -2,6 +2,16 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.15.0] — 13/12/2026 — Ebook 1, chapitre 9
+
+### Ajouté
+- `09-allergenes.md` (+ aperçu PDF) : 14 allergènes, où ils se cachent dans un snack, comment informer sur place, vente à emporter (à confirmer), commandes en ligne, contamination croisée.
+- Schéma `14-allergenes.svg` (peut servir d'affiche).
+- Source H30 ✅ (GBPH p. 100-101 et 236 + F32192 relue).
+
+### Modifié
+- Chapitre 8 validé. Point à vérifier n° 17 passé « En cours ».
+
 ## [0.14.0] — 12/12/2026 — Ebook 1, chapitre 8
 
 ### Ajouté
