@@ -2,6 +2,13 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.18.0] — 14/12/2026 — Présentation du projet à l'équipe
+
+### Ajouté
+- `00-strategie/presentation-equipe/presentation-projet-nova.pptx` : 30 diapos façon business plan (c'est quoi un ebook, le pack, le problème, Karim, le marché INSEE, la concurrence, la gamme, le tunnel de vente, ce qui reste par vente, Orion, simulation 5/20/50 ventes, coûts, avancement, ebook 1, méthode, feuille de route, risques, rôles, décisions, lexique). Notes de l'orateur sur chaque diapo.
+- Script `generer-presentation.js` et images de pages de l'ebook dans `images/`.
+- Chiffre marché : INSEE série 010147649 (NAF 56.10C), 68 947 entreprises en 2016 (dernier chiffre de la série, à actualiser).
+
 ## [0.17.0] — 14/12/2026 — Ebook 1 terminé (v0.9)
 
 ### Ajouté
