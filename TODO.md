@@ -57,7 +57,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
   - [x] **Ebook 2 assemblé** : `07-export/pdf/snack-ebook-2-premier-salarie-v0.9.pdf` (79 pages) — **à relire par Yassine puis à valider par Brahim**
   - [ ] Ebook 2 : régler les [À VÉRIFIER] (#11 convention 1501, #12 planning, #14 partenariat, #21 convention 1501, #22 registre, #24 incendie, #29 à #33) avant la v1.0
   - [ ] 🟠 Yassine : ouvrir la convention 1501 sur Légifrance (temps partiel, nuit, jours fériés, planning, mutuelle) → règle #12, #21, #29, #31
-- [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
+- [x] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres rédigés le 14/12/2026)
+  - [x] **Ebook 3 assemblé** : `07-export/pdf/snack-ebook-3-document-unique-v0.9.pdf` (61 pages) — **à relire par Yassine puis à valider par Brahim**
+  - [ ] Ebook 3 : régler les [À VÉRIFIER] (#14 partenariat, #23 portail, #24 friteuse, #34 date amende, #35 ERP) avant la v1.0
 
 ## Phase 5 — Excel Snack
 - [ ] 🟠 Affiche A4 « Quand se laver les mains ? » (promise au ch. 5 de l'ebook 1)

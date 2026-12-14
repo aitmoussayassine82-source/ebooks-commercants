@@ -2,6 +2,14 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.21.0] — 14/12/2026 — Ebook 3 terminé (v0.9)
+
+### Ajouté
+- Ebook 3 « Document unique et ergonomie » : **9 chapitres** (le DUERP, les sanctions, la méthode en 5 étapes, les risques d'un snack, l'ergonomie, les équipements de protection, secours et incendie, un DUERP de snack ligne par ligne, le plan d'action et le suivi).
+- 8 schémas : `duerp-resume`, `methode-5-etapes`, `grille-cotation`, `carte-risques-snack`, `ergonomie-snack`, `pyramide-protection`, `secours-incendie`, `cycle-duerp`.
+- `assemblage/` de l'ebook 3 et **PDF** `07-export/pdf/snack-ebook-3-document-unique-v0.9.pdf` (61 pages).
+- Sources D12 à D21 ✅ (INRS, Code du travail). Points à vérifier n° 34 et 35 ; n° 24 en partie réglé.
+
 ## [0.20.0] — 14/12/2026 — Ebook 2 terminé (v0.9)
 
 ### Ajouté
