@@ -2,6 +2,11 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.19.0] — 14/12/2026 — Présentation n° 2 (pitch + check-list)
+
+### Ajouté
+- `00-strategie/presentation-equipe/pitch-equipe-nova.pptx` (16 diapos) et son script `generer-pitch.js` : la scène du contrôle surprise, les 4 marches du risque, Alim'confiance, **la check-list en 7 blocs (27 points)**, une page imprimée, le classeur en 8 onglets, les 5 réflexes du jour J, la check-list gratuite comme « aimant », 5 raisons d'y croire, l'exemple de calcul avec plusieurs métiers, ce que l'équipe y gagne, les premières missions possibles.
+
 ## [0.18.0] — 14/12/2026 — Présentation du projet à l'équipe
 
 ### Ajouté

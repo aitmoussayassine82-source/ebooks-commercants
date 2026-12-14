@@ -87,7 +87,7 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] Mise en ligne, offre de lancement, suivi des indicateurs
 
 ## À rappeler à Yassine
-- Présenter le projet aux 2 amis avec `00-strategie/presentation-equipe/presentation-projet-nova.pptx`, puis écrire ensemble qui fait quoi et le partage.
+- Présenter le projet aux 2 amis avec `presentation-projet-nova.pptx` (complète) et `pitch-equipe-nova.pptx` (courte, avec la check-list), dans `00-strategie/presentation-equipe/`, puis écrire ensemble qui fait quoi et le partage.
 - Négocier avec Brahim : commission, mois offert ou co-branding.
 - Statut pour encaisser + TVA à vérifier avant toute vente.
 - Écrire à la CCI (pack Snack) avec le modèle `00-strategie/demande-cci-cma.md` (demande de Brahim) — Yassine envoie lui-même.
