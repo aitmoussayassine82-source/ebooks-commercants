@@ -59,3 +59,9 @@ node generer-page-test-pptx.js
 ## Règle d'or
 
 Aucune règle sans source officielle. En cas de doute : `[À VÉRIFIER]`.
+
+## Ebook complet
+
+```bash
+bash 07-export/scripts/assembler-ebook.sh 02-ebooks/snack/ebook-1-hygiene 07-export/pdf/snack-ebook-1-hygiene-v0.9.pdf
+```

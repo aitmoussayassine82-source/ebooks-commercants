@@ -6,6 +6,9 @@
 <title>$if(title)$$title$$else$$pagetitle$$endif$</title>
 </head>
 <body>
+$for(include-before)$
+$include-before$
+$endfor$
 $if(toc)$
 <nav id="TOC">
 <h1 class="sommaire">Sommaire</h1>

@@ -48,9 +48,11 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
   - [x] Ch. 7 — La traçabilité des produits (validé le 12/12/2026)
   - [x] Ch. 8 — Le nettoyage et la désinfection (validé le 13/12/2026)
   - [x] Ch. 9 — Les allergènes (validé le 14/12/2026 ; a-verifier #17 encore ouvert)
-  - [x] Ch. 10 — Les nuisibles (rédigé le 14/12/2026, **en attente de validation**)
-  - [ ] Ch. 11 — La check-list de la veille du contrôle
-  - [ ] Ch. 12 — Que faire après un contrôle défavorable
+  - [x] Ch. 10 — Les nuisibles (validé le 14/12/2026)
+  - [x] Ch. 11 — La check-list de la veille du contrôle (rédigé le 14/12/2026)
+  - [x] Ch. 12 — Que faire après un contrôle défavorable (rédigé le 14/12/2026 ; a-verifier #28)
+  - [x] **Ebook 1 assemblé** : `07-export/pdf/snack-ebook-1-hygiene-v0.9.pdf` (95 pages) — **à relire par Yassine puis à valider par Brahim**
+  - [ ] Ebook 1 : régler les [À VÉRIFIER] restants (#14 partenariat, #17 allergènes à emporter, #26 amende, #27 origine des viandes, #28 recours) avant la v1.0
 - [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 

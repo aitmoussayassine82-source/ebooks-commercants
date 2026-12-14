@@ -44,7 +44,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - Phase 1 — Stratégie : validée (11/12/2026).
 - Phase 2 — Sources : validée (11/12/2026). Points ouverts dans `a-verifier.md`, à régler au fil de la rédaction.
 - Phase 3 — Gabarit : validée (11/12/2026).
-- **Phase 4 — Ebooks Snack : en cours.** Ebook 1 : ch. 1-9 validés, ch. 10 rédigé (14/12/2026), en attente de validation. Le GBPH restauration rapide (H25) sert de référence pour les ch. 5 à 10. Chapitres dans `02-ebooks/snack/ebook-1-hygiene/chapitres/`.
+- **Phase 4 — Ebooks Snack : en cours.** Ebook 1 : **12 chapitres rédigés** (1-10 validés, 11-12 rédigés le 14/12/2026) et **assemblé en v0.9** (`07-export/pdf/`), à relire par Yassine puis valider par Brahim. Prochaine étape : ebook 2. Le GBPH restauration rapide (H25) sert de référence pour les ch. 5 à 10. Chapitres dans `02-ebooks/snack/ebook-1-hygiene/chapitres/`.
 
 ## Décisions prises
 
@@ -82,4 +82,5 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - Format ebook : A5, police Inter. Couleurs provisoires dans `:root` de `style.css`.
 - Tableaux : la largeur des colonnes se règle avec le nombre de tirets de la ligne `|----|----------|` (pandoc).
 - Schémas : SVG dans `02-ebooks/<metier>/images/` (pas de dégradés : WeasyPrint 70 ne les affiche pas). Rendu PDF avec `base_url='.'`.
+- Ebook complet : `bash 07-export/scripts/assembler-ebook.sh 02-ebooks/snack/ebook-1-hygiene 07-export/pdf/<nom>.pdf` (début et fin dans `assemblage/`, couverture en HTML passée avant le sommaire).
 - PowerPoint : pptxgenjs + sharp + react-icons (installés dans le scratchpad, pas dans le dépôt). Commande dans `README.md`.

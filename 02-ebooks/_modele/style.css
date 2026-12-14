@@ -152,3 +152,4 @@ figcaption { font-size: 8.5pt; color: #5b6672; font-style: italic; margin-top: 1
 
 /* Tableaux à 3 colonnes : première colonne plus étroite */
 td:first-child:nth-last-child(3), th:first-child:nth-last-child(3) { width: 30%; }
+.fichier { page-break-inside: avoid; }

@@ -2,6 +2,20 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.17.0] — 14/12/2026 — Ebook 1 terminé (v0.9)
+
+### Ajouté
+- `11-checklist-controle.md` : contrôle de 30 minutes à faire chaque semaine (7 blocs), le jour du contrôle. Schéma `classeur-controle.svg`.
+- `12-apres-controle-defavorable.md` : niveaux et suites, 5 étapes après un courrier, fiche d'action corrective, Alim'confiance. Schéma `apres-controle.svg`.
+- Source H32 ✅ (page Alim'confiance du ministère, GBPH p. 239-241). Point à vérifier n° 28 (contester un contrôle).
+- `assemblage/` (couverture, avant de commencer, récap, plan 7 jours, Orion, glossaire, avertissement) et script `07-export/scripts/assembler-ebook.sh`.
+- **Ebook 1 complet** : `07-export/pdf/snack-ebook-1-hygiene-v0.9.pdf` (95 pages, sommaire avec numéros de page).
+
+### Modifié
+- `modele-page.html` : accepte un bloc avant le sommaire (couverture).
+- `style.css` : encadré « fichier » jamais coupé entre deux pages.
+- Plan Excel : ligne « Nuisibles » au tableau de bord. Chapitre 10 validé.
+
 ## [0.16.0] — 14/12/2026 — Ebook 1, chapitre 10
 
 ### Ajouté
