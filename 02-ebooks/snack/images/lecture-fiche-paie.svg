@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 400" font-family="Inter, DejaVu Sans, sans-serif">
+  <!-- Sources : S31 (F559), bulletin de paie (travail-emploi.gouv.fr), S26 — sources-officielles.md. Montants volontairement absents. -->
+  <rect width="440" height="400" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Lire une fiche de paie : 6 points à vérifier</text>
+  <rect x="20" y="40" width="250" height="330" rx="6" fill="#fafbfc" stroke="#c9d1da" stroke-width="2"/>
+  <g font-size="10.5" fill="#5a6470">
+    <rect x="32" y="52" width="226" height="40" fill="#eef0f8"/>
+    <text x="40" y="68">Entreprise · Salarié · Emploi</text>
+    <text x="40" y="84">Convention : Restauration rapide</text>
+    <rect x="32" y="100" width="226" height="24" fill="#f3f5f8"/>
+    <text x="40" y="116">Période : du 01 au 31 · Heures : …</text>
+    <rect x="32" y="132" width="226" height="46" fill="#f3f5f8"/>
+    <text x="40" y="148">Salaire de base</text>
+    <text x="40" y="164">Heures sup +25 % · +50 %</text>
+    <rect x="32" y="186" width="226" height="74" fill="#f3f5f8"/>
+    <text x="40" y="202">Cotisations :</text>
+    <text x="40" y="218">Santé (dont complémentaire santé)</text>
+    <text x="40" y="234">Accidents du travail · Retraite</text>
+    <text x="40" y="250">Chômage · Famille…</text>
+    <rect x="32" y="268" width="226" height="40" fill="#f3f5f8"/>
+    <text x="40" y="284">Congés pris · Absences</text>
+    
+    <rect x="32" y="316" width="226" height="42" fill="#e6f2ec"/>
+    <text x="40" y="333" font-weight="700" fill="#2e7d5b">Montant net social</text>
+    <text x="40" y="350" font-weight="700" fill="#2e7d5b">Net à payer</text>
+  </g>
+  <g font-size="11.5" fill="#1e2329">
+    <g fill="#c05621"><circle cx="290" cy="80" r="10"/><circle cx="290" cy="112" r="10"/><circle cx="290" cy="155" r="10"/><circle cx="290" cy="215" r="10"/><circle cx="290" cy="288" r="10"/><circle cx="290" cy="337" r="10"/></g>
+    <g fill="#ffffff" font-weight="700" text-anchor="middle" font-size="11"><text x="290" y="84">1</text><text x="290" y="116">2</text><text x="290" y="159">3</text><text x="290" y="219">4</text><text x="290" y="292">5</text><text x="290" y="341">6</text></g>
+    <text x="306" y="78">La bonne</text><text x="306" y="92">convention</text>
+    <text x="306" y="116">Les vraies heures</text>
+    <text x="306" y="152">Pas sous le</text><text x="306" y="166">minimum + majorations</text>
+    <text x="306" y="212">La mutuelle</text><text x="306" y="226">est bien là</text>
+    <text x="306" y="285">Congés et</text><text x="306" y="299">absences du mois</text>
+    <text x="306" y="334">Le net payé</text><text x="306" y="348">= le virement</text>
+  </g>
+  <text x="10" y="390" font-size="9.5" fill="#8a94a0">Schéma simplifié · Sources : entreprendre.service-public.gouv.fr (F559) · travail-emploi.gouv.fr</text>
+</svg>

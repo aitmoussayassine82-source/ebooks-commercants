@@ -53,7 +53,10 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
   - [x] Ch. 12 — Que faire après un contrôle défavorable (rédigé le 14/12/2026 ; a-verifier #28)
   - [x] **Ebook 1 assemblé** : `07-export/pdf/snack-ebook-1-hygiene-v0.9.pdf` (95 pages) — **à relire par Yassine puis à valider par Brahim**
   - [ ] Ebook 1 : régler les [À VÉRIFIER] restants (#14 partenariat, #17 allergènes à emporter, #26 amende, #27 origine des viandes, #28 recours) avant la v1.0
-- [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
+- [x] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres rédigés le 14/12/2026)
+  - [x] **Ebook 2 assemblé** : `07-export/pdf/snack-ebook-2-premier-salarie-v0.9.pdf` (79 pages) — **à relire par Yassine puis à valider par Brahim**
+  - [ ] Ebook 2 : régler les [À VÉRIFIER] (#11 convention 1501, #12 planning, #14 partenariat, #21 convention 1501, #22 registre, #24 incendie, #29 à #33) avant la v1.0
+  - [ ] 🟠 Yassine : ouvrir la convention 1501 sur Légifrance (temps partiel, nuit, jours fériés, planning, mutuelle) → règle #12, #21, #29, #31
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 
 ## Phase 5 — Excel Snack

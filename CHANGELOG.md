@@ -2,6 +2,19 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.20.0] — 14/12/2026 — Ebook 2 terminé (v0.9)
+
+### Ajouté
+- Ebook 2 « Ton premier salarié sans galère » : **12 chapitres** (choisir le contrat, convention collective, démarches avant le 1er jour, contrat, registre, affichages, visite médicale, mutuelle, planning/heures sup/repos, congés payés, fiche de paie et DSN, erreurs qui coûtent cher).
+- 5 schémas : `choix-contrat.svg`, `panneau-affichage.svg`, `heures-sup.svg`, `calendrier-conges.svg`, `lecture-fiche-paie.svg`.
+- `assemblage/` de l'ebook 2 (couverture, avant de commencer, récap, plan 7 jours, Orion, glossaire, avertissement).
+- **PDF** : `07-export/pdf/snack-ebook-2-premier-salarie-v0.9.pdf` (79 pages).
+- Sources S20 à S40 ✅. Points à vérifier n° 29 à 33.
+
+### Modifié
+- `a-verifier.md` : n° 4 et 25 réglés, n° 21 en partie.
+- `plan-fichiers-excel.md` : nouveaux onglets du tableau de bord pour l'ebook 2.
+
 ## [0.19.0] — 14/12/2026 — Présentation n° 2 (pitch + check-list)
 
 ### Ajouté
