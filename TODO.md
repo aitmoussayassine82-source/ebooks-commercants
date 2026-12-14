@@ -47,8 +47,10 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
   - [x] Ch. 6 — La chaîne du froid et les relevés (validé le 12/12/2026)
   - [x] Ch. 7 — La traçabilité des produits (validé le 12/12/2026)
   - [x] Ch. 8 — Le nettoyage et la désinfection (validé le 13/12/2026)
-  - [x] Ch. 9 — Les allergènes (rédigé le 13/12/2026, **en attente de validation** ; a-verifier #17 encore ouvert)
-  - [ ] Ch. 10 — Les nuisibles
+  - [x] Ch. 9 — Les allergènes (validé le 14/12/2026 ; a-verifier #17 encore ouvert)
+  - [x] Ch. 10 — Les nuisibles (rédigé le 14/12/2026, **en attente de validation**)
+  - [ ] Ch. 11 — La check-list de la veille du contrôle
+  - [ ] Ch. 12 — Que faire après un contrôle défavorable
 - [ ] 🔴 Ebook 2 — Ton premier salarié sans galère (12 chapitres)
 - [ ] 🔴 Ebook 3 — Document unique et ergonomie (9 chapitres)
 

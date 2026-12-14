@@ -2,6 +2,17 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.16.0] — 14/12/2026 — Ebook 1, chapitre 10
+
+### Ajouté
+- `10-nuisibles.md` (+ aperçu PDF) : prévention, points faibles d'un snack, professionnel ou Certibiocide, règles avec les produits, preuves gardées 3 ans.
+- Schéma `barrieres-nuisibles.svg`.
+- Source H31 ✅ (GBPH restauration rapide p. 52-56).
+- Plan Excel : ligne « Nuisibles » dans le tableau de bord.
+
+### Modifié
+- Chapitre 9 validé.
+
 ## [0.15.0] — 13/12/2026 — Ebook 1, chapitre 9
 
 ### Ajouté
