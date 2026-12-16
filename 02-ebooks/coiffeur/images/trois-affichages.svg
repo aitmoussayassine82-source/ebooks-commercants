@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : F39127 — sources-officielles.md C5 -->
+  <rect width="440" height="300" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les 3 affichages obligatoires</text>
+  <!-- salon -->
+  <rect x="10" y="44" width="420" height="200" rx="12" fill="#fbfbf8" stroke="#17171a" stroke-width="2"/>
+  <rect x="10" y="44" width="130" height="200" rx="12" fill="#e2ecfd" stroke="#17171a" stroke-width="2"/>
+  <text x="75" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#17171a">VITRINE</text>
+  <rect x="35" y="90" width="80" height="100" rx="6" fill="#fff4c9" stroke="#17171a"/>
+  <text x="75" y="118" text-anchor="middle" font-size="22" font-weight="700" fill="#17171a">1</text>
+  <text x="75" y="142" text-anchor="middle" font-size="11" fill="#17171a">Tarifs lisibles</text>
+  <text x="75" y="157" text-anchor="middle" font-size="11" fill="#17171a">depuis</text>
+  <text x="75" y="172" text-anchor="middle" font-size="11" fill="#17171a">la rue</text>
+  <text x="75" y="226" text-anchor="middle" font-size="11" fill="#5f5d58">vu de l'extérieur</text>
+  <!-- caisse -->
+  <rect x="170" y="150" width="110" height="60" rx="6" fill="#dcf2e3" stroke="#17171a"/>
+  <text x="225" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#17171a">CAISSE</text>
+  <rect x="180" y="70" width="90" height="62" rx="6" fill="#fff4c9" stroke="#17171a"/>
+  <text x="225" y="96" text-anchor="middle" font-size="22" font-weight="700" fill="#17171a">2</text>
+  <text x="225" y="118" text-anchor="middle" font-size="11" fill="#17171a">Affiche des tarifs</text>
+  <!-- carte -->
+  <rect x="320" y="70" width="90" height="62" rx="6" fill="#ffe5db" stroke="#17171a"/>
+  <text x="365" y="96" text-anchor="middle" font-size="22" font-weight="700" fill="#17171a">3</text>
+  <text x="365" y="118" text-anchor="middle" font-size="11" fill="#17171a">Carte des</text>
+  <text x="365" y="130" text-anchor="middle" font-size="11" fill="#17171a">prestations</text>
+  <text x="365" y="160" text-anchor="middle" font-size="11" fill="#5f5d58">à disposition</text>
+  <text x="365" y="174" text-anchor="middle" font-size="11" fill="#5f5d58">à tout moment</text>
+  <text x="10" y="268" font-size="12" fill="#17171a">À hauteur de vue · Prix TTC · Au moins 10 tarifs (20 si salon mixte :</text>
+  <text x="10" y="284" font-size="12" fill="#17171a">10 hommes + 10 femmes)</text>
+  <text x="10" y="298" font-size="9" fill="#8c8a84">Source : entreprendre.service-public.gouv.fr, fiche F39127</text>
+</svg>

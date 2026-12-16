@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 470" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Modèle à remplir. Aucun prix n'est donné : à compléter par le salon. Règles : F39127 (C5). -->
+  <rect width="440" height="470" fill="#ffffff"/>
+  <rect x="20" y="10" width="400" height="450" rx="14" fill="#fbfbf8" stroke="#17171a" stroke-width="2"/>
+  <text x="220" y="46" text-anchor="middle" font-size="20" font-weight="700" fill="#17171a">NOS TARIFS</text>
+  <text x="220" y="66" text-anchor="middle" font-size="12" fill="#5f5d58">Nom du salon · Prix TTC (toutes taxes comprises)</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="40" y="82" width="170" height="22" rx="6" fill="#fff4c9"/><text x="50" y="98" font-weight="700">FEMMES</text>
+    <rect x="230" y="82" width="170" height="22" rx="6" fill="#e2ecfd"/><text x="240" y="98" font-weight="700">HOMMES</text>
+    <text x="50" y="128">1. Shampoing + coupe</text><text x="200" y="128" text-anchor="end">… €</text>
+    <text x="50" y="152">2. Shampoing + brushing</text><text x="200" y="152" text-anchor="end">… €</text>
+    <text x="50" y="176">3. Couleur</text><text x="200" y="176" text-anchor="end">… €</text>
+    <text x="50" y="200">4. Mèches</text><text x="200" y="200" text-anchor="end">… €</text>
+    <text x="50" y="224">5. ………………</text><text x="200" y="224" text-anchor="end">… €</text>
+    <text x="50" y="248">6. ………………</text><text x="200" y="248" text-anchor="end">… €</text>
+    <text x="50" y="272">7. ………………</text><text x="200" y="272" text-anchor="end">… €</text>
+    <text x="50" y="296">8. ………………</text><text x="200" y="296" text-anchor="end">… €</text>
+    <text x="50" y="320">9. ………………</text><text x="200" y="320" text-anchor="end">… €</text>
+    <text x="50" y="344">10. ………………</text><text x="200" y="344" text-anchor="end">… €</text>
+    <text x="240" y="128">1. Coupe</text><text x="390" y="128" text-anchor="end">… €</text>
+    <text x="240" y="152">2. Shampoing + coupe</text><text x="390" y="152" text-anchor="end">… €</text>
+    <text x="240" y="176">3. Taille de barbe</text><text x="390" y="176" text-anchor="end">… €</text>
+    <text x="240" y="200">4. ………………</text><text x="390" y="200" text-anchor="end">… €</text>
+    <text x="240" y="224">5. ………………</text><text x="390" y="224" text-anchor="end">… €</text>
+    <text x="240" y="248">6. ………………</text><text x="390" y="248" text-anchor="end">… €</text>
+    <text x="240" y="272">7. ………………</text><text x="390" y="272" text-anchor="end">… €</text>
+    <text x="240" y="296">8. ………………</text><text x="390" y="296" text-anchor="end">… €</text>
+    <text x="240" y="320">9. ………………</text><text x="390" y="320" text-anchor="end">… €</text>
+    <text x="240" y="344">10. ………………</text><text x="390" y="344" text-anchor="end">… €</text>
+  </g>
+  <rect x="40" y="364" width="360" height="52" rx="8" fill="#dcf2e3"/>
+  <text x="52" y="386" font-size="12" font-weight="700" fill="#17171a">Forfait : détaille chaque prestation</text>
+  <text x="52" y="404" font-size="12" fill="#17171a">ex. « Forfait shampoing + coupe + brushing : … € TTC »</text>
+  <text x="220" y="444" text-anchor="middle" font-size="11" fill="#5f5d58">Une note vous est remise pour toute prestation de plus de 25 € TTC,</text>
+  <text x="220" y="458" text-anchor="middle" font-size="11" fill="#5f5d58">ou sur simple demande.</text>
+</svg>
