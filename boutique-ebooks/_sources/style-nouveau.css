@@ -1,0 +1,52 @@
+/* ============================================================
+   NOUVEAU STYLE « Premier Pas » (même look que le site et la présentation)
+   S'ajoute APRÈS style.css : il ne remplace que les couleurs, polices et formes.
+   ============================================================ */
+:root { --bleu:#17171a; --vert:#237047; --orange:#b4461f; --texte:#17171a; --doux:#5d5f66; --fond:#f6f5f2;
+  --sun:#ffd447; --sunT:#fff4c9; --coralT:#ffe5db; --leafT:#dcf2e3; --skyT:#e2ecfd; }
+@page {
+  @top-left  { content: string(guide); font: 600 8pt "Instrument Sans", sans-serif; color: var(--doux); }
+  @top-right { content: string(chapitre); font: 8pt "Instrument Sans", sans-serif; color: var(--doux); }
+  @bottom-left { content: string(version); font: 7.5pt "Instrument Sans", sans-serif; color: var(--doux); }
+  @bottom-right { content: counter(page); font: 700 8.5pt "Instrument Sans", sans-serif; color: var(--texte);
+    background: var(--sun); border: 1.2px solid var(--texte); border-radius: 4mm; width: 8mm; height: 6mm;
+    text-align: center; vertical-align: middle; margin: auto 0; }
+}
+html { font-family: "Instrument Sans", "Inter", sans-serif; font-size: 11pt; color: var(--texte); }
+strong { color: var(--texte); }
+a { color: var(--texte); }
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 27pt; line-height: 1.1; letter-spacing: -0.01em;
+     color: var(--texte); border-bottom: none; padding-bottom: 0; margin-bottom: 0.8em; }
+h1 .numero { display: table; font-family: "Instrument Sans", sans-serif; font-size: 9pt; font-weight: 600;
+     letter-spacing: 0; text-transform: none; color: var(--texte); background: var(--sun); border: 1.2px solid var(--texte);
+     border-radius: 99px; padding: 0.6mm 3.2mm; margin-bottom: 4mm; }
+h2 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 16pt; color: var(--texte); letter-spacing: -0.005em; }
+h3 { font-family: "Instrument Sans", sans-serif; font-weight: 700; }
+ol > li::marker, ul > li::marker { color: var(--texte); }
+.checklist li::before { border: 1.5px solid var(--texte); border-radius: 3px; }
+
+table { border: 1.5px solid var(--texte); }
+th { background: var(--sunT); color: var(--texte); border-bottom: 1.5px solid var(--texte); }
+td { border-bottom: 1px solid #e2dfd8; }
+tr:nth-child(even) td { background: #fbfbf8; }
+
+.encadre { border: 1.5px solid var(--texte); border-left: 1.5px solid var(--texte); border-radius: 10px; padding: 0.75em 1em 0.35em 1em; }
+.retenir { background: var(--leafT); } .attention { background: var(--coralT); }
+.exemple { background: var(--skyT); }  .astuce { background: var(--sunT); }
+.avertissement { background: var(--fond); }
+.retenir strong, .attention strong, .exemple strong, .astuce strong { color: var(--texte); }
+.source { border-top: 1px dashed #b9b5ab; }
+
+figure img { border: 1.5px solid var(--texte); border-radius: 10px; padding: 3mm; background: #fff; width: 84%; }
+nav#TOC li { padding: 1mm 0; border-bottom: 1px dashed #d6d2c8; }
+
+/* Couverture blanche illustrée */
+.couverture { background: #fbfbf8; color: var(--texte); padding: 26mm 20mm 0 20mm; }
+.couverture .marque { font-family: "Fraunces", Georgia, serif; font-size: 17pt; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--texte); }
+.couverture .marque svg { width: 9mm; height: 9mm; vertical-align: -2.2mm; margin-right: 2mm; }
+.couverture .etiquette { display: inline-block; margin-top: 14mm; font-size: 10pt; font-weight: 600; background: var(--sun);
+  border: 1.2px solid var(--texte); border-radius: 99px; padding: 1mm 4mm; }
+.couverture .titre { font-family: "Fraunces", Georgia, serif; font-size: 40pt; font-weight: 600; line-height: 1.06; letter-spacing: -0.015em; margin: 6mm 0 6mm 0; }
+.couverture .sous-titre { font-size: 14pt; line-height: 1.45; opacity: 1; color: #45454d; max-width: 150mm; }
+.couverture .dessin { left: 20mm; bottom: 34mm; width: 170mm; }
+.couverture .bas { color: var(--doux); opacity: 1; font-size: 8.5pt; }
