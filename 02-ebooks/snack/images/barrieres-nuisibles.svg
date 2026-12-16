@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- Source : GBPH restauration rapide 2024, p. 52-55 — sources-officielles.md H31 -->
   <rect width="440" height="300" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">3 barrières contre les nuisibles</text>
-  <g font-size="12" fill="#1e2329">
-    <rect x="10" y="40" width="420" height="68" rx="10" fill="#ebf4fc" stroke="#2b6cb0"/>
-    <circle cx="38" cy="74" r="16" fill="#2b6cb0"/><text x="38" y="79" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
-    <text x="64" y="64" font-size="13" font-weight="700" fill="#2b6cb0">Les empêcher d'entrer</text>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">3 barrières contre les nuisibles</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="420" height="68" rx="10" fill="#e2ecfd" stroke="#3a5bbf"/>
+    <circle cx="38" cy="74" r="16" fill="#3a5bbf"/><text x="38" y="79" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+    <text x="64" y="64" font-size="13" font-weight="700" fill="#3a5bbf">Les empêcher d'entrer</text>
     <text x="64" y="82">trous bouchés, moustiquaires, portes fermées,</text>
     <text x="64" y="98">siphons en place</text>
-    <rect x="10" y="118" width="420" height="68" rx="10" fill="#e9f6ef" stroke="#2e7d5b"/>
-    <circle cx="38" cy="152" r="16" fill="#2e7d5b"/><text x="38" y="157" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
-    <text x="64" y="142" font-size="13" font-weight="700" fill="#2e7d5b">Ne rien leur laisser à manger</text>
+    <rect x="10" y="118" width="420" height="68" rx="10" fill="#dcf2e3" stroke="#237047"/>
+    <circle cx="38" cy="152" r="16" fill="#237047"/><text x="38" y="157" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+    <text x="64" y="142" font-size="13" font-weight="700" fill="#237047">Ne rien leur laisser à manger</text>
     <text x="64" y="160">poubelles fermées et vidées, rien par terre,</text>
     <text x="64" y="176">produits dans des boîtes fermées</text>
-    <rect x="10" y="196" width="420" height="68" rx="10" fill="#fdf0e7" stroke="#c05621"/>
-    <circle cx="38" cy="230" r="16" fill="#c05621"/><text x="38" y="235" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
-    <text x="64" y="220" font-size="13" font-weight="700" fill="#c05621">Surveiller et réagir vite</text>
+    <rect x="10" y="196" width="420" height="68" rx="10" fill="#ffe5db" stroke="#b4461f"/>
+    <circle cx="38" cy="230" r="16" fill="#b4461f"/><text x="38" y="235" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+    <text x="64" y="220" font-size="13" font-weight="700" fill="#b4461f">Surveiller et réagir vite</text>
     <text x="64" y="238">pièges et appâts suivis, traces cherchées,</text>
     <text x="64" y="254">professionnel appelé au moindre signe</text>
   </g>
-  <text x="10" y="290" font-size="9.5" fill="#8a94a0">Source : guide officiel restauration rapide (2024), p. 52-55</text>
+  <text x="10" y="290" font-size="9.5" fill="#8c8a84">Source : guide officiel restauration rapide (2024), p. 52-55</text>
 </svg>

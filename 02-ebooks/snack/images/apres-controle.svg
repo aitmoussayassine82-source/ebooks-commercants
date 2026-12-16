@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- Source : page Alim'confiance du ministère de l'Agriculture (27/03/2026) ; GBPH p. 239-241 — sources-officielles.md H4, H32 -->
   <rect width="440" height="330" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Après le contrôle : que se passe-t-il ?</text>
-  <g font-size="11.5" fill="#1e2329">
-    <rect x="10" y="40" width="130" height="62" rx="9" fill="#e9f6ef" stroke="#2e7d5b"/>
-    <text x="75" y="66" text-anchor="middle" font-weight="700" font-size="12" fill="#2e7d5b">Satisfaisant</text>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Après le contrôle : que se passe-t-il ?</text>
+  <g font-size="11.5" fill="#17171a">
+    <rect x="10" y="40" width="130" height="62" rx="9" fill="#dcf2e3" stroke="#237047"/>
+    <text x="75" y="66" text-anchor="middle" font-weight="700" font-size="12" fill="#237047">Satisfaisant</text>
     <text x="75" y="84" text-anchor="middle">courrier de rappel</text>
     <text x="154" y="64">Tu corriges chaque point du courrier.</text>
     <text x="154" y="82">Tu notes ce que tu as fait.</text>
-    <rect x="10" y="114" width="130" height="80" rx="9" fill="#fdf0e7" stroke="#c05621"/>
-    <text x="75" y="142" text-anchor="middle" font-weight="700" font-size="12" fill="#c05621">À améliorer</text>
+    <rect x="10" y="114" width="130" height="80" rx="9" fill="#ffe5db" stroke="#b4461f"/>
+    <text x="75" y="142" text-anchor="middle" font-weight="700" font-size="12" fill="#b4461f">À améliorer</text>
     <text x="75" y="160" text-anchor="middle">mise en demeure</text>
     <text x="75" y="176" text-anchor="middle">+ délai fixé</text>
     <text x="154" y="138">Tu corriges tout <tspan font-weight="700">avant la date</tspan> fixée.</text>
     <text x="154" y="156">Tu gardes les preuves (factures, photos,</text>
     <text x="154" y="172">fiches). Les services de l'État</text>
     <text x="154" y="188">reviennent contrôler.</text>
-    <rect x="10" y="206" width="130" height="80" rx="9" fill="#fbe3e1" stroke="#b3261e"/>
-    <text x="75" y="234" text-anchor="middle" font-weight="700" font-size="12" fill="#b3261e">À corriger de</text>
-    <text x="75" y="250" text-anchor="middle" font-weight="700" font-size="12" fill="#b3261e">manière urgente</text>
+    <rect x="10" y="206" width="130" height="80" rx="9" fill="#ffe5db" stroke="#c8361f"/>
+    <text x="75" y="234" text-anchor="middle" font-weight="700" font-size="12" fill="#c8361f">À corriger de</text>
+    <text x="75" y="250" text-anchor="middle" font-weight="700" font-size="12" fill="#c8361f">manière urgente</text>
     <text x="75" y="268" text-anchor="middle">fermeture possible</text>
     <text x="154" y="232">Tu respectes la décision.</text>
     <text x="154" y="250">Tu corriges tout, tu documentes,</text>
     <text x="154" y="268">et tu te fais aider (CCI, conseil).</text>
   </g>
-  <rect x="10" y="296" width="420" height="22" rx="6" fill="#ebf4fc"/>
-  <text x="20" y="311" font-size="10.5" fill="#1e2329">Dans tous les cas : traiter le problème <tspan font-weight="700">et</tspan> sa cause, puis l'écrire.</text>
+  <rect x="10" y="296" width="420" height="22" rx="6" fill="#e2ecfd"/>
+  <text x="20" y="311" font-size="10.5" fill="#17171a">Dans tous les cas : traiter le problème <tspan font-weight="700">et</tspan> sa cause, puis l'écrire.</text>
 </svg>

@@ -2,7 +2,7 @@
 title: "Ton premier salarié sans galère"
 subtitle: "Tout ce qu'il faut faire pour embaucher dans ton snack, dans le bon ordre, sans rien oublier."
 pack: "Pack Snack"
-collection: "[Nom de la collection]"
+collection: "Premier Pas"
 ebook_numero: 2
 version: "v0.9 (brouillon à valider)"
 date_maj: "14/12/2026"

@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 445" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 445" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- Source : instruction DGAL/SDSSA/2024-528 (24/09/2024), § 2.1 — sources-officielles.md H24 -->
   <rect width="440" height="445" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Ton PMS, c'est comme une maison</text>
-  <path d="M20 166 L220 40 L420 166 Z" fill="#fdf0e7" stroke="#c05621" stroke-width="2.5"/>
-  <text x="220" y="116" text-anchor="middle" font-size="13.5" font-weight="700" fill="#c05621">Le toit : la méthode HACCP</text>
-  <text x="220" y="136" text-anchor="middle" font-size="12" fill="#1e2329">Repérer les dangers que l'hygiène</text>
-  <text x="220" y="153" text-anchor="middle" font-size="12" fill="#1e2329">de base ne suffit pas à éviter</text>
-  <rect x="50" y="170" width="340" height="150" fill="#e9f6ef" stroke="#2e7d5b" stroke-width="2.5"/>
-  <text x="220" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#2e7d5b">Les murs : les bonnes pratiques d'hygiène</text>
-  <g font-size="12.5" fill="#1e2329">
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Ton PMS, c'est comme une maison</text>
+  <path d="M20 166 L220 40 L420 166 Z" fill="#ffe5db" stroke="#b4461f" stroke-width="2.5"/>
+  <text x="220" y="116" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b4461f">Le toit : la méthode HACCP</text>
+  <text x="220" y="136" text-anchor="middle" font-size="12" fill="#17171a">Repérer les dangers que l'hygiène</text>
+  <text x="220" y="153" text-anchor="middle" font-size="12" fill="#17171a">de base ne suffit pas à éviter</text>
+  <rect x="50" y="170" width="340" height="150" fill="#dcf2e3" stroke="#237047" stroke-width="2.5"/>
+  <text x="220" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#237047">Les murs : les bonnes pratiques d'hygiène</text>
+  <g font-size="12.5" fill="#17171a">
     <rect x="70" y="210" width="145" height="40" rx="8" fill="#ffffff" stroke="#b9dcc9"/>
     <text x="142" y="235" text-anchor="middle">Tenue, mains</text>
     <rect x="225" y="210" width="145" height="40" rx="8" fill="#ffffff" stroke="#b9dcc9"/>
@@ -18,9 +18,9 @@
     <rect x="225" y="260" width="145" height="40" rx="8" fill="#ffffff" stroke="#b9dcc9"/>
     <text x="297" y="285" text-anchor="middle">Nuisibles</text>
   </g>
-  <rect x="30" y="326" width="380" height="76" rx="6" fill="#ebf4fc" stroke="#2b6cb0" stroke-width="2.5"/>
-  <text x="220" y="352" text-anchor="middle" font-size="14" font-weight="700" fill="#2b6cb0">Les fondations</text>
-  <text x="220" y="372" text-anchor="middle" font-size="12.5" fill="#1e2329">Traçabilité (d'où vient chaque produit)</text>
-  <text x="220" y="390" text-anchor="middle" font-size="12.5" fill="#1e2329">+ ce que tu fais quand quelque chose ne va pas</text>
-  <text x="10" y="432" font-size="9.5" fill="#8a94a0">Source : ministère de l'Agriculture, instruction DGAL/SDSSA/2024-528 du 24/09/2024</text>
+  <rect x="30" y="326" width="380" height="76" rx="6" fill="#e2ecfd" stroke="#3a5bbf" stroke-width="2.5"/>
+  <text x="220" y="352" text-anchor="middle" font-size="14" font-weight="700" fill="#3a5bbf">Les fondations</text>
+  <text x="220" y="372" text-anchor="middle" font-size="12.5" fill="#17171a">Traçabilité (d'où vient chaque produit)</text>
+  <text x="220" y="390" text-anchor="middle" font-size="12.5" fill="#17171a">+ ce que tu fais quand quelque chose ne va pas</text>
+  <text x="10" y="432" font-size="9.5" fill="#8c8a84">Source : ministère de l'Agriculture, instruction DGAL/SDSSA/2024-528 du 24/09/2024</text>
 </svg>

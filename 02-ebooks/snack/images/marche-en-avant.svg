@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- Source : GBPH restauration rapide 2024, « Marche en avant » — sources-officielles.md H26 -->
   <rect width="440" height="250" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">La marche en avant : jamais de retour en arrière</text>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">La marche en avant : jamais de retour en arrière</text>
   <g font-size="12" text-anchor="middle" font-weight="700">
-    <rect x="10" y="50" width="76" height="54" rx="9" fill="#fdf0e7" stroke="#c05621"/><text x="48" y="74" fill="#c05621">Réception</text><text x="48" y="90" font-weight="400" font-size="11" fill="#1e2329">(sale)</text>
-    <rect x="98" y="50" width="76" height="54" rx="9" fill="#f4f6f8" stroke="#8a94a0"/><text x="136" y="82" fill="#1e2329">Stockage</text>
-    <rect x="186" y="50" width="76" height="54" rx="9" fill="#f4f6f8" stroke="#8a94a0"/><text x="224" y="74" fill="#1e2329">Prépa-</text><text x="224" y="90" fill="#1e2329">ration</text>
-    <rect x="274" y="50" width="76" height="54" rx="9" fill="#f4f6f8" stroke="#8a94a0"/><text x="312" y="82" fill="#1e2329">Cuisson</text>
-    <rect x="362" y="50" width="68" height="54" rx="9" fill="#e9f6ef" stroke="#2e7d5b"/><text x="396" y="74" fill="#2e7d5b">Service</text><text x="396" y="90" font-weight="400" font-size="11" fill="#1e2329">(propre)</text>
+    <rect x="10" y="50" width="76" height="54" rx="9" fill="#ffe5db" stroke="#b4461f"/><text x="48" y="74" fill="#b4461f">Réception</text><text x="48" y="90" font-weight="400" font-size="11" fill="#17171a">(sale)</text>
+    <rect x="98" y="50" width="76" height="54" rx="9" fill="#fbfbf8" stroke="#8c8a84"/><text x="136" y="82" fill="#17171a">Stockage</text>
+    <rect x="186" y="50" width="76" height="54" rx="9" fill="#fbfbf8" stroke="#8c8a84"/><text x="224" y="74" fill="#17171a">Prépa-</text><text x="224" y="90" fill="#17171a">ration</text>
+    <rect x="274" y="50" width="76" height="54" rx="9" fill="#fbfbf8" stroke="#8c8a84"/><text x="312" y="82" fill="#17171a">Cuisson</text>
+    <rect x="362" y="50" width="68" height="54" rx="9" fill="#dcf2e3" stroke="#237047"/><text x="396" y="74" fill="#237047">Service</text><text x="396" y="90" font-weight="400" font-size="11" fill="#17171a">(propre)</text>
   </g>
-  <g stroke="#2e7d5b" stroke-width="3" fill="none">
+  <g stroke="#237047" stroke-width="3" fill="none">
     <path d="M86 77 h10 m-6 -5 l6 5 l-6 5"/><path d="M174 77 h10 m-6 -5 l6 5 l-6 5"/><path d="M262 77 h10 m-6 -5 l6 5 l-6 5"/><path d="M350 77 h10 m-6 -5 l6 5 l-6 5"/>
   </g>
-  <rect x="10" y="124" width="420" height="40" rx="8" fill="#fbe3e1"/>
-  <text x="22" y="149" font-size="12.5" fill="#1e2329"><tspan font-weight="700" fill="#b3261e">Interdit :</tspan> que le sale (cartons, viande crue, déchets) croise le propre.</text>
-  <rect x="10" y="174" width="420" height="58" rx="8" fill="#ebf4fc"/>
-  <text x="22" y="197" font-size="12.5" fill="#1e2329"><tspan font-weight="700" fill="#2b6cb0">Petite cuisine ?</tspan> Sépare dans le temps : une tâche, puis</text>
-  <text x="22" y="216" font-size="12.5" fill="#1e2329">nettoyage-désinfection, puis la suivante. Et écris comment tu fais.</text>
-  <text x="10" y="246" font-size="9.5" fill="#8a94a0">Source : guide officiel de bonnes pratiques d'hygiène de la restauration rapide (2024)</text>
+  <rect x="10" y="124" width="420" height="40" rx="8" fill="#ffe5db"/>
+  <text x="22" y="149" font-size="12.5" fill="#17171a"><tspan font-weight="700" fill="#c8361f">Interdit :</tspan> que le sale (cartons, viande crue, déchets) croise le propre.</text>
+  <rect x="10" y="174" width="420" height="58" rx="8" fill="#e2ecfd"/>
+  <text x="22" y="197" font-size="12.5" fill="#17171a"><tspan font-weight="700" fill="#3a5bbf">Petite cuisine ?</tspan> Sépare dans le temps : une tâche, puis</text>
+  <text x="22" y="216" font-size="12.5" fill="#17171a">nettoyage-désinfection, puis la suivante. Et écris comment tu fais.</text>
+  <text x="10" y="246" font-size="9.5" fill="#8c8a84">Source : guide officiel de bonnes pratiques d'hygiène de la restauration rapide (2024)</text>
 </svg>

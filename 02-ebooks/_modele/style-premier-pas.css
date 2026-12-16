@@ -1,0 +1,61 @@
+/* ============================================================
+   STYLE « PREMIER PAS » pour les packs métier (A5)
+   Même look que le site, la présentation et les guides Premier Pas.
+   S'ajoute APRÈS style.css : il ne change que couleurs, polices et formes.
+   ============================================================ */
+:root {
+  --couleur-principale: #17171a; --couleur-accent: #237047; --couleur-texte: #17171a; --couleur-doux: #5d5f66;
+  --fond-clair: #fbfbf8;
+  --sun:#ffd447; --sunT:#fff4c9; --coralT:#ffe5db; --leafT:#dcf2e3; --skyT:#e2ecfd; --lilaT:#ece8fb;
+}
+@page {
+  @top-left    { content: string(pack); font: 600 7.5pt "Instrument Sans", sans-serif; color: var(--couleur-doux); }
+  @top-right   { content: string(chapitre); font: 7.5pt "Instrument Sans", sans-serif; color: var(--couleur-doux); }
+  @bottom-left { content: string(version); font: 7pt "Instrument Sans", sans-serif; color: var(--couleur-doux); }
+  @bottom-right { content: counter(page); font: 700 7.5pt "Instrument Sans", sans-serif; color: var(--couleur-texte);
+    background: var(--sun); border: 1px solid var(--couleur-texte); border-radius: 3mm; width: 7mm; height: 5mm;
+    text-align: center; vertical-align: middle; margin: auto 0; }
+}
+html { font-family: "Instrument Sans", "Inter", "DejaVu Sans", sans-serif; font-size: 10.5pt; color: var(--couleur-texte); }
+strong, a { color: var(--couleur-texte); }
+
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 20pt; line-height: 1.12; letter-spacing: -0.01em;
+     color: var(--couleur-texte); border-bottom: none; padding-bottom: 0; margin-bottom: 0.7em; }
+h1 .numero { display: table; font-family: "Instrument Sans", sans-serif; font-size: 8pt; font-weight: 600; letter-spacing: 0;
+     background: var(--sun); border: 1px solid var(--couleur-texte); border-radius: 99px; padding: 0.4mm 2.6mm; margin-bottom: 3mm; }
+h2 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 13pt; color: var(--couleur-texte); letter-spacing: -0.005em; }
+h3 { font-family: "Instrument Sans", sans-serif; font-weight: 700; }
+ol > li::marker, ul > li::marker { color: var(--couleur-texte); }
+.checklist li::before { border: 1.3px solid var(--couleur-texte) !important; border-radius: 3px; }
+
+table { border: 1.3px solid var(--couleur-texte); }
+th { background: var(--sunT); color: var(--couleur-texte); border-bottom: 1.3px solid var(--couleur-texte); }
+td { border-bottom: 1px solid #e2dfd8; }
+tr:nth-child(even) td { background: #fbfbf8; }
+
+.encadre { border: 1.3px solid var(--couleur-texte); border-left: 1.3px solid var(--couleur-texte); border-radius: 8px; padding: 0.65em 0.9em 0.3em 0.9em; }
+.controleur   { background: var(--skyT); }
+.sanction     { background: var(--coralT); }
+.cinq-minutes { background: var(--leafT); }
+.orion        { background: var(--lilaT); }
+.avertissement { background: #f6f5f2; }
+.controleur strong, .sanction strong, .cinq-minutes strong, .orion strong { color: var(--couleur-texte); }
+.fichier { background: var(--sunT); border: 1.3px dashed var(--couleur-texte); border-radius: 8px; }
+.source { border-top: 1px dashed #b9b5ab; }
+.a-verifier { background: var(--sun); border: 1px solid var(--couleur-texte); }
+
+figure img { border: 1.3px solid var(--couleur-texte); border-radius: 8px; padding: 2.5mm; background: #fff; box-sizing: border-box; width: 90%; }
+figcaption { color: var(--couleur-doux); }
+nav#TOC li { padding: 0.8mm 0; border-bottom: 1px dashed #d6d2c8; }
+h1.sommaire { font-size: 22pt; }
+
+/* Couverture blanche illustrée */
+.couverture { background: #fbfbf8; color: var(--couleur-texte); padding: 18mm 14mm 0 14mm; }
+.couverture .marque { font-family: "Fraunces", Georgia, serif; font-size: 13pt; font-weight: 700; }
+.couverture .marque svg { width: 7mm; height: 7mm; vertical-align: -1.8mm; margin-right: 1.6mm; }
+.couverture .etiquette { display: inline-block; margin-top: 9mm; font-size: 8.5pt; font-weight: 600; background: var(--sun);
+  border: 1px solid var(--couleur-texte); border-radius: 99px; padding: 0.7mm 3.2mm; }
+.couverture .titre { font-family: "Fraunces", Georgia, serif; font-size: 27pt; font-weight: 600; line-height: 1.06; letter-spacing: -0.015em; margin: 4.5mm 0 4mm 0; }
+.couverture .sous-titre { font-size: 10.5pt; line-height: 1.45; opacity: 1; color: #45454d; }
+.couverture .dessin { position: absolute; left: 14mm; bottom: 27mm; width: 120mm; }
+.couverture .bas { color: var(--couleur-doux); opacity: 1; font-size: 7pt; bottom: 9mm; }

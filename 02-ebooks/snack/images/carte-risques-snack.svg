@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 375" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 375" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- D7, D18, D20, D21 -->
   <rect width="440" height="375" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Les risques, zone par zone</text>
-  <rect x="15" y="40" width="410" height="290" rx="6" fill="#fafbfc" stroke="#5a6470" stroke-width="2"/>
-  <rect x="25" y="50" width="190" height="130" rx="6" fill="#fbe3e3" stroke="#b83232" stroke-width="2"/>
-  <text x="35" y="72" font-size="13" font-weight="700" fill="#b83232">Cuisine</text>
-  <circle cx="40" cy="97" r="3.5" fill="#b83232"/><text x="50" y="101" font-size="11.5" fill="#1e2329">Brûlures (friteuse, plancha)</text>
-  <circle cx="40" cy="121" r="3.5" fill="#b83232"/><text x="50" y="125" font-size="11.5" fill="#1e2329">Feu d'huile</text>
-  <circle cx="40" cy="145" r="3.5" fill="#b83232"/><text x="50" y="149" font-size="11.5" fill="#1e2329">Coupures</text>
-  <rect x="225" y="50" width="190" height="130" rx="6" fill="#eef0f8" stroke="#4a4e8c" stroke-width="2"/>
-  <text x="235" y="72" font-size="13" font-weight="700" fill="#4a4e8c">Comptoir / caisse</text>
-  <circle cx="240" cy="97" r="3.5" fill="#4a4e8c"/><text x="250" y="101" font-size="11.5" fill="#1e2329">Station debout</text>
-  <circle cx="240" cy="121" r="3.5" fill="#4a4e8c"/><text x="250" y="125" font-size="11.5" fill="#1e2329">Agression, incivilités</text>
-  <circle cx="240" cy="145" r="3.5" fill="#4a4e8c"/><text x="250" y="149" font-size="11.5" fill="#1e2329">Stress du rush</text>
-  <rect x="25" y="190" width="190" height="130" rx="6" fill="#fbeee6" stroke="#c05621" stroke-width="2"/>
-  <text x="35" y="212" font-size="13" font-weight="700" fill="#c05621">Plonge / nettoyage</text>
-  <circle cx="40" cy="237" r="3.5" fill="#c05621"/><text x="50" y="241" font-size="11.5" fill="#1e2329">Chute (sol mouillé)</text>
-  <circle cx="40" cy="261" r="3.5" fill="#c05621"/><text x="50" y="265" font-size="11.5" fill="#1e2329">Produits de nettoyage</text>
-  <circle cx="40" cy="285" r="3.5" fill="#c05621"/><text x="50" y="289" font-size="11.5" fill="#1e2329">Électricité près de l'eau</text>
-  <rect x="225" y="190" width="190" height="130" rx="6" fill="#e6f2ec" stroke="#2e7d5b" stroke-width="2"/>
-  <text x="235" y="212" font-size="13" font-weight="700" fill="#2e7d5b">Réserve / livraisons</text>
-  <circle cx="240" cy="237" r="3.5" fill="#2e7d5b"/><text x="250" y="241" font-size="11.5" fill="#1e2329">Dos (cartons, sacs, huile)</text>
-  <circle cx="240" cy="261" r="3.5" fill="#2e7d5b"/><text x="250" y="265" font-size="11.5" fill="#1e2329">Chute (encombrement)</text>
-  <circle cx="240" cy="285" r="3.5" fill="#2e7d5b"/><text x="250" y="289" font-size="11.5" fill="#1e2329">Livraison : la route</text>
-  <text x="220" y="350" font-size="11.5" fill="#1f3a5f" text-anchor="middle" font-weight="700">Partout : horaires tardifs, fatigue, incendie</text>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les risques, zone par zone</text>
+  <rect x="15" y="40" width="410" height="290" rx="6" fill="#fbfbf8" stroke="#5d5f66" stroke-width="2"/>
+  <rect x="25" y="50" width="190" height="130" rx="6" fill="#ffe5db" stroke="#c8361f" stroke-width="2"/>
+  <text x="35" y="72" font-size="13" font-weight="700" fill="#c8361f">Cuisine</text>
+  <circle cx="40" cy="97" r="3.5" fill="#c8361f"/><text x="50" y="101" font-size="11.5" fill="#17171a">Brûlures (friteuse, plancha)</text>
+  <circle cx="40" cy="121" r="3.5" fill="#c8361f"/><text x="50" y="125" font-size="11.5" fill="#17171a">Feu d'huile</text>
+  <circle cx="40" cy="145" r="3.5" fill="#c8361f"/><text x="50" y="149" font-size="11.5" fill="#17171a">Coupures</text>
+  <rect x="225" y="50" width="190" height="130" rx="6" fill="#ece8fb" stroke="#5b4bb7" stroke-width="2"/>
+  <text x="235" y="72" font-size="13" font-weight="700" fill="#5b4bb7">Comptoir / caisse</text>
+  <circle cx="240" cy="97" r="3.5" fill="#5b4bb7"/><text x="250" y="101" font-size="11.5" fill="#17171a">Station debout</text>
+  <circle cx="240" cy="121" r="3.5" fill="#5b4bb7"/><text x="250" y="125" font-size="11.5" fill="#17171a">Agression, incivilités</text>
+  <circle cx="240" cy="145" r="3.5" fill="#5b4bb7"/><text x="250" y="149" font-size="11.5" fill="#17171a">Stress du rush</text>
+  <rect x="25" y="190" width="190" height="130" rx="6" fill="#ffe5db" stroke="#b4461f" stroke-width="2"/>
+  <text x="35" y="212" font-size="13" font-weight="700" fill="#b4461f">Plonge / nettoyage</text>
+  <circle cx="40" cy="237" r="3.5" fill="#b4461f"/><text x="50" y="241" font-size="11.5" fill="#17171a">Chute (sol mouillé)</text>
+  <circle cx="40" cy="261" r="3.5" fill="#b4461f"/><text x="50" y="265" font-size="11.5" fill="#17171a">Produits de nettoyage</text>
+  <circle cx="40" cy="285" r="3.5" fill="#b4461f"/><text x="50" y="289" font-size="11.5" fill="#17171a">Électricité près de l'eau</text>
+  <rect x="225" y="190" width="190" height="130" rx="6" fill="#dcf2e3" stroke="#237047" stroke-width="2"/>
+  <text x="235" y="212" font-size="13" font-weight="700" fill="#237047">Réserve / livraisons</text>
+  <circle cx="240" cy="237" r="3.5" fill="#237047"/><text x="250" y="241" font-size="11.5" fill="#17171a">Dos (cartons, sacs, huile)</text>
+  <circle cx="240" cy="261" r="3.5" fill="#237047"/><text x="250" y="265" font-size="11.5" fill="#17171a">Chute (encombrement)</text>
+  <circle cx="240" cy="285" r="3.5" fill="#237047"/><text x="250" y="289" font-size="11.5" fill="#17171a">Livraison : la route</text>
+  <text x="220" y="350" font-size="11.5" fill="#17171a" text-anchor="middle" font-weight="700">Partout : horaires tardifs, fatigue, incendie</text>
 
-  <text x="10" y="367" font-size="9.5" fill="#8a94a0">Sources : inrs.fr (restauration rapide : risques du métier ; ED 6490) · Code du travail</text>
+  <text x="10" y="367" font-size="9.5" fill="#8c8a84">Sources : inrs.fr (restauration rapide : risques du métier ; ED 6490) · Code du travail</text>
 </svg>

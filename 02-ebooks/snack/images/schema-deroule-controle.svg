@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 450" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 450" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- Sources : F32189, F22387, F34201 — sources-officielles.md H1, H2, H3, H4, H9 -->
   <rect width="440" height="450" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Un contrôle d'hygiène, en 3 temps</text>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Un contrôle d'hygiène, en 3 temps</text>
   <!-- Avant -->
-  <rect x="10" y="42" width="420" height="98" rx="10" fill="#ebf4fc"/>
-  <circle cx="44" cy="88" r="22" fill="#2b6cb0"/>
+  <rect x="10" y="42" width="420" height="98" rx="10" fill="#e2ecfd"/>
+  <circle cx="44" cy="88" r="22" fill="#3a5bbf"/>
   <text x="44" y="94" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">1</text>
-  <text x="80" y="68" font-size="15" font-weight="700" fill="#2b6cb0">Avant : tu es déjà connu</text>
-  <text x="80" y="90" font-size="13" fill="#1e2329">Tu as déclaré ton activité à la DDPP</text>
-  <text x="80" y="108" font-size="13" fill="#1e2329">avant d'ouvrir. Le contrôle peut arriver</text>
-  <text x="80" y="126" font-size="13" fill="#1e2329"><tspan font-weight="700">sans prévenir</tspan>, pendant tes heures d'ouverture.</text>
-  <path d="M220 141 v12 m-7 -7 l7 7 l7 -7" stroke="#8a94a0" stroke-width="3" fill="none"/>
+  <text x="80" y="68" font-size="15" font-weight="700" fill="#3a5bbf">Avant : tu es déjà connu</text>
+  <text x="80" y="90" font-size="13" fill="#17171a">Tu as déclaré ton activité à la DDPP</text>
+  <text x="80" y="108" font-size="13" fill="#17171a">avant d'ouvrir. Le contrôle peut arriver</text>
+  <text x="80" y="126" font-size="13" fill="#17171a"><tspan font-weight="700">sans prévenir</tspan>, pendant tes heures d'ouverture.</text>
+  <path d="M220 141 v12 m-7 -7 l7 7 l7 -7" stroke="#8c8a84" stroke-width="3" fill="none"/>
   <!-- Pendant -->
-  <rect x="10" y="156" width="420" height="110" rx="10" fill="#e9f6ef"/>
-  <circle cx="44" cy="211" r="22" fill="#2e7d5b"/>
+  <rect x="10" y="156" width="420" height="110" rx="10" fill="#dcf2e3"/>
+  <circle cx="44" cy="211" r="22" fill="#237047"/>
   <text x="44" y="217" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">2</text>
-  <text x="80" y="182" font-size="15" font-weight="700" fill="#2e7d5b">Pendant : il regarde 3 choses</text>
-  <text x="80" y="206" font-size="13" fill="#1e2329"><tspan font-weight="700">Les locaux</tspan> et le matériel (frigos, poubelles…)</text>
-  <text x="80" y="228" font-size="13" fill="#1e2329"><tspan font-weight="700">Les pratiques</tspan> (tenue, lavage des mains…)</text>
-  <text x="80" y="250" font-size="13" fill="#1e2329"><tspan font-weight="700">Les documents</tspan> (relevés, fiches, formation…)</text>
-  <path d="M220 268 v14 m-7 -7 l7 7 l7 -7" stroke="#8a94a0" stroke-width="3" fill="none"/>
+  <text x="80" y="182" font-size="15" font-weight="700" fill="#237047">Pendant : il regarde 3 choses</text>
+  <text x="80" y="206" font-size="13" fill="#17171a"><tspan font-weight="700">Les locaux</tspan> et le matériel (frigos, poubelles…)</text>
+  <text x="80" y="228" font-size="13" fill="#17171a"><tspan font-weight="700">Les pratiques</tspan> (tenue, lavage des mains…)</text>
+  <text x="80" y="250" font-size="13" fill="#17171a"><tspan font-weight="700">Les documents</tspan> (relevés, fiches, formation…)</text>
+  <path d="M220 268 v14 m-7 -7 l7 7 l7 -7" stroke="#8c8a84" stroke-width="3" fill="none"/>
   <!-- Après -->
-  <rect x="10" y="290" width="420" height="122" rx="10" fill="#fdf0e7"/>
-  <circle cx="44" cy="345" r="22" fill="#c05621"/>
+  <rect x="10" y="290" width="420" height="122" rx="10" fill="#ffe5db"/>
+  <circle cx="44" cy="345" r="22" fill="#b4461f"/>
   <text x="44" y="351" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">3</text>
-  <text x="80" y="316" font-size="15" font-weight="700" fill="#c05621">Après : un résultat public</text>
-  <text x="80" y="340" font-size="13" fill="#1e2329">Un des 4 niveaux d'hygiène est publié</text>
-  <text x="80" y="358" font-size="13" fill="#1e2329">sur Alim'confiance, visible <tspan font-weight="700">1 an</tspan>.</text>
-  <text x="80" y="380" font-size="13" fill="#1e2329">Selon le cas : tout va bien, avertissement, mise en</text>
-  <text x="80" y="396" font-size="13" fill="#1e2329">demeure… jusqu'à la fermeture.</text>
-  <text x="10" y="440" font-size="9.5" fill="#8a94a0">Sources : service-public.gouv.fr (F32189, F22387, F34201)</text>
+  <text x="80" y="316" font-size="15" font-weight="700" fill="#b4461f">Après : un résultat public</text>
+  <text x="80" y="340" font-size="13" fill="#17171a">Un des 4 niveaux d'hygiène est publié</text>
+  <text x="80" y="358" font-size="13" fill="#17171a">sur Alim'confiance, visible <tspan font-weight="700">1 an</tspan>.</text>
+  <text x="80" y="380" font-size="13" fill="#17171a">Selon le cas : tout va bien, avertissement, mise en</text>
+  <text x="80" y="396" font-size="13" fill="#17171a">demeure… jusqu'à la fermeture.</text>
+  <text x="10" y="440" font-size="9.5" fill="#8c8a84">Sources : service-public.gouv.fr (F32189, F22387, F34201)</text>
 </svg>

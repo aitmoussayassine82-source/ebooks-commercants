@@ -59,7 +59,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 11/12/2026 — Dans les ebooks : uniquement les règles ✅ de `sources-officielles.md`.
 - 11/12/2026 — Chaque chapitre : partie « Pourquoi c'est important » + schéma SVG si utile (demande de Yassine).
 - 11/12/2026 — Livrables en plus : **version PowerPoint** de chaque ebook (proposé). DUERP Excel → lien vers l'outil officiel **OiRA** ; Excel paie/heures/congés → « sinon, Orion » (lien suivi).
-- 16/12/2026 — Le pack Snack **garde son style actuel** (A5, Inter). Le nouveau style (Fraunces + Instrument Sans, fond blanc, illustrations) reste réservé à Premier Pas.
+- 16/12/2026 — Changement : le pack Snack passe sous la marque **Premier Pas**, au même style que le site (Fraunces + Instrument Sans, fond blanc, couvertures illustrées). Format A5 gardé. Style dans `02-ebooks/_modele/style-premier-pas.css` (appliqué après `style.css`) ; le filtre `chapitre-numero.lua` met « Chapitre N » en pastille sans toucher au texte.
 
 ## Questions ouvertes (Partie J)
 
@@ -80,7 +80,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 ## Outils techniques
 
 - PDF : pandoc + WeasyPrint. Modèle : `02-ebooks/_modele/modele-page.html` + `style.css`. Commande dans `README.md`.
-- Format ebook : A5, police Inter. Couleurs provisoires dans `:root` de `style.css`.
+- Format ebook : A5. Style Premier Pas (Fraunces + Instrument Sans) dans `style-premier-pas.css`, par-dessus `style.css`.
 - Tableaux : la largeur des colonnes se règle avec le nombre de tirets de la ligne `|----|----------|` (pandoc).
 - Schémas : SVG dans `02-ebooks/<metier>/images/` (pas de dégradés : WeasyPrint 70 ne les affiche pas). Rendu PDF avec `base_url='.'`.
 - Ebook complet : `bash 07-export/scripts/assembler-ebook.sh 02-ebooks/snack/ebook-1-hygiene 07-export/pdf/<nom>.pdf` (début et fin dans `assemblage/`, couverture en HTML passée avant le sommaire).

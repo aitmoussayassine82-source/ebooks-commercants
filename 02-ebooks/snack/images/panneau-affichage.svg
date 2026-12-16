@@ -1,41 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 400" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 400" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- Sources : S9 (obligations d'affichage, jusqu'à 10 salariés) — sources-officielles.md -->
   <rect width="440" height="400" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Le panneau du personnel</text>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Le panneau du personnel</text>
   <rect x="20" y="40" width="400" height="320" rx="10" fill="#d9b88f"/>
   <rect x="30" y="50" width="380" height="300" rx="6" fill="#e8cfae"/>
-  <g font-size="11.5" fill="#1e2329">
-    <rect x="45" y="65" width="165" height="120" fill="#ffffff" stroke="#c9d1da"/>
-    <circle cx="127" cy="65" r="5" fill="#c05621"/>
-    <text x="55" y="88" font-weight="700" fill="#1f3a5f">Numéros utiles</text>
+  <g font-size="11.5" fill="#17171a">
+    <rect x="45" y="65" width="165" height="120" fill="#ffffff" stroke="#d9d6cf"/>
+    <circle cx="127" cy="65" r="5" fill="#b4461f"/>
+    <text x="55" y="88" font-weight="700" fill="#17171a">Numéros utiles</text>
     <text x="55" y="108">Inspection du travail</text>
     <text x="55" y="126">Médecin du travail</text>
     <text x="55" y="144">Secours : 15 · 18</text>
     <text x="55" y="162">Discriminations :</text>
     <text x="55" y="178">09 69 39 00 00</text>
-    <rect x="230" y="65" width="165" height="80" fill="#ffffff" stroke="#c9d1da"/>
-    <circle cx="312" cy="65" r="5" fill="#c05621"/>
-    <text x="240" y="88" font-weight="700" fill="#1f3a5f">Horaires</text>
+    <rect x="230" y="65" width="165" height="80" fill="#ffffff" stroke="#d9d6cf"/>
+    <circle cx="312" cy="65" r="5" fill="#b4461f"/>
+    <text x="240" y="88" font-weight="700" fill="#17171a">Horaires</text>
     <text x="240" y="108">Début et fin du travail</text>
     <text x="240" y="126">Durée des pauses</text>
-    <rect x="230" y="160" width="165" height="80" fill="#fff4f0" stroke="#c05621"/>
-    <circle cx="312" cy="160" r="5" fill="#c05621"/>
-    <text x="240" y="183" font-weight="700" fill="#c05621">Consignes incendie</text>
+    <rect x="230" y="160" width="165" height="80" fill="#ffe5db" stroke="#b4461f"/>
+    <circle cx="312" cy="160" r="5" fill="#b4461f"/>
+    <text x="240" y="183" font-weight="700" fill="#b4461f">Consignes incendie</text>
     <text x="240" y="203">Évacuation, extincteurs</text>
     <text x="240" y="221">Premiers soins</text>
-    <rect x="45" y="200" width="165" height="60" fill="#ffffff" stroke="#c9d1da"/>
-    <circle cx="127" cy="200" r="5" fill="#c05621"/>
-    <text x="55" y="223" font-weight="700" fill="#1f3a5f">Interdiction de</text>
-    <text x="55" y="241" font-weight="700" fill="#1f3a5f">fumer et de vapoter</text>
-    <rect x="45" y="275" width="165" height="60" fill="#ffffff" stroke="#c9d1da"/>
-    <circle cx="127" cy="275" r="5" fill="#c05621"/>
-    <text x="55" y="298" font-weight="700" fill="#1f3a5f">Document unique</text>
+    <rect x="45" y="200" width="165" height="60" fill="#ffffff" stroke="#d9d6cf"/>
+    <circle cx="127" cy="200" r="5" fill="#b4461f"/>
+    <text x="55" y="223" font-weight="700" fill="#17171a">Interdiction de</text>
+    <text x="55" y="241" font-weight="700" fill="#17171a">fumer et de vapoter</text>
+    <rect x="45" y="275" width="165" height="60" fill="#ffffff" stroke="#d9d6cf"/>
+    <circle cx="127" cy="275" r="5" fill="#b4461f"/>
+    <text x="55" y="298" font-weight="700" fill="#17171a">Document unique</text>
     <text x="55" y="316">Où le consulter</text>
-    <rect x="230" y="252" width="165" height="92" fill="#eef0f8" stroke="#4a4e8c" stroke-dasharray="5 3"/>
-    <text x="240" y="278" font-weight="700" fill="#4a4e8c">Pochette « textes »</text>
+    <rect x="230" y="252" width="165" height="92" fill="#ece8fb" stroke="#5b4bb7" stroke-dasharray="5 3"/>
+    <text x="240" y="278" font-weight="700" fill="#5b4bb7">Pochette « textes »</text>
     <text x="240" y="298">Égalité, harcèlement,</text>
     <text x="240" y="316">discriminations,</text>
     <text x="240" y="332">convention, congés</text>
   </g>
-  <text x="10" y="390" font-size="9.5" fill="#8a94a0">Source : code.travail.gouv.fr (obligations d'affichage) · liste complète au chapitre 6</text>
+  <text x="10" y="390" font-size="9.5" fill="#8c8a84">Source : code.travail.gouv.fr (obligations d'affichage) · liste complète au chapitre 6</text>
 </svg>

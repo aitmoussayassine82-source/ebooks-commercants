@@ -2,7 +2,7 @@
 title: "Document unique et ergonomie"
 subtitle: "Repérer les risques de ton snack, protéger ton équipe, et faire ton document unique sans y passer tes nuits."
 pack: "Pack Snack"
-collection: "[Nom de la collection]"
+collection: "Premier Pas"
 ebook_numero: 3
 version: "v0.9 (brouillon à valider)"
 date_maj: "14/12/2026"

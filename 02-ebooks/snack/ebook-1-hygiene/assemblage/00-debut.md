@@ -2,7 +2,7 @@
 title: "Contrôle d'hygiène sans stress"
 subtitle: "Tout ce que le contrôleur va regarder dans ton snack, et comment être prêt."
 pack: "Pack Snack"
-collection: "[Nom de la collection]"
+collection: "Premier Pas"
 ebook_numero: 1
 version: "v0.9 (brouillon à valider)"
 date_maj: "14/12/2026"

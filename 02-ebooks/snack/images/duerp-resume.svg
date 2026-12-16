@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 370" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 370" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- D1, D2, D3, D8 -->
   <rect width="440" height="370" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Le document unique en un coup d'œil</text>
-  <rect x="15" y="45" width="197" height="100" rx="8" fill="#eef3f8" stroke="#1f3a5f" stroke-width="2"/>
-  <text x="113.5" y="83.0" font-size="12.5" font-weight="700" fill="#1f3a5f" text-anchor="middle">Qui ?</text>
-  <text x="113.5" y="99.0" font-size="12.5" fill="#1e2329" text-anchor="middle">Toi, l'employeur,</text>
-  <text x="113.5" y="115.0" font-size="12.5" fill="#1e2329" text-anchor="middle">dès le 1er salarié</text>
-  <rect x="228" y="45" width="197" height="100" rx="8" fill="#e6f2ec" stroke="#2e7d5b" stroke-width="2"/>
-  <text x="326.5" y="83.0" font-size="12.5" font-weight="700" fill="#2e7d5b" text-anchor="middle">Quoi ?</text>
-  <text x="326.5" y="99.0" font-size="12.5" fill="#1e2329" text-anchor="middle">Les risques par zone</text>
-  <text x="326.5" y="115.0" font-size="12.5" fill="#1e2329" text-anchor="middle">+ les actions</text>
-  <rect x="15" y="165" width="197" height="100" rx="8" fill="#fbeee6" stroke="#c05621" stroke-width="2"/>
-  <text x="113.5" y="203.0" font-size="12.5" font-weight="700" fill="#c05621" text-anchor="middle">Quand ?</text>
-  <text x="113.5" y="219.0" font-size="12.5" fill="#1e2329" text-anchor="middle">À chaque changement</text>
-  <text x="113.5" y="235.0" font-size="12.5" fill="#1e2329" text-anchor="middle">ou accident (1/an dès 11)</text>
-  <rect x="228" y="165" width="197" height="100" rx="8" fill="#eef0f8" stroke="#4a4e8c" stroke-width="2"/>
-  <text x="326.5" y="203.0" font-size="12.5" font-weight="700" fill="#4a4e8c" text-anchor="middle">Combien de temps ?</text>
-  <text x="326.5" y="219.0" font-size="12.5" fill="#1e2329" text-anchor="middle">40 ans, avec toutes</text>
-  <text x="326.5" y="235.0" font-size="12.5" fill="#1e2329" text-anchor="middle">les anciennes versions</text>
-  <rect x="15" y="290" width="410" height="50" rx="8" fill="#f3f5f8" stroke="#1f3a5f" stroke-width="2"/>
-  <text x="220.0" y="311.0" font-size="12" font-weight="700" fill="#1f3a5f" text-anchor="middle">Outil officiel gratuit : OiRA « Restauration rapide »</text>
-  <text x="220.0" y="327.0" font-size="12" fill="#1e2329" text-anchor="middle">(INRS + Assurance Maladie)</text>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Le document unique en un coup d'œil</text>
+  <rect x="15" y="45" width="197" height="100" rx="8" fill="#e2ecfd" stroke="#17171a" stroke-width="2"/>
+  <text x="113.5" y="83.0" font-size="12.5" font-weight="700" fill="#17171a" text-anchor="middle">Qui ?</text>
+  <text x="113.5" y="99.0" font-size="12.5" fill="#17171a" text-anchor="middle">Toi, l'employeur,</text>
+  <text x="113.5" y="115.0" font-size="12.5" fill="#17171a" text-anchor="middle">dès le 1er salarié</text>
+  <rect x="228" y="45" width="197" height="100" rx="8" fill="#dcf2e3" stroke="#237047" stroke-width="2"/>
+  <text x="326.5" y="83.0" font-size="12.5" font-weight="700" fill="#237047" text-anchor="middle">Quoi ?</text>
+  <text x="326.5" y="99.0" font-size="12.5" fill="#17171a" text-anchor="middle">Les risques par zone</text>
+  <text x="326.5" y="115.0" font-size="12.5" fill="#17171a" text-anchor="middle">+ les actions</text>
+  <rect x="15" y="165" width="197" height="100" rx="8" fill="#ffe5db" stroke="#b4461f" stroke-width="2"/>
+  <text x="113.5" y="203.0" font-size="12.5" font-weight="700" fill="#b4461f" text-anchor="middle">Quand ?</text>
+  <text x="113.5" y="219.0" font-size="12.5" fill="#17171a" text-anchor="middle">À chaque changement</text>
+  <text x="113.5" y="235.0" font-size="12.5" fill="#17171a" text-anchor="middle">ou accident (1/an dès 11)</text>
+  <rect x="228" y="165" width="197" height="100" rx="8" fill="#ece8fb" stroke="#5b4bb7" stroke-width="2"/>
+  <text x="326.5" y="203.0" font-size="12.5" font-weight="700" fill="#5b4bb7" text-anchor="middle">Combien de temps ?</text>
+  <text x="326.5" y="219.0" font-size="12.5" fill="#17171a" text-anchor="middle">40 ans, avec toutes</text>
+  <text x="326.5" y="235.0" font-size="12.5" fill="#17171a" text-anchor="middle">les anciennes versions</text>
+  <rect x="15" y="290" width="410" height="50" rx="8" fill="#fbfbf8" stroke="#17171a" stroke-width="2"/>
+  <text x="220.0" y="311.0" font-size="12" font-weight="700" fill="#17171a" text-anchor="middle">Outil officiel gratuit : OiRA « Restauration rapide »</text>
+  <text x="220.0" y="327.0" font-size="12" fill="#17171a" text-anchor="middle">(INRS + Assurance Maladie)</text>
 
-  <text x="10" y="362" font-size="9.5" fill="#8a94a0">Sources : service-public (F35360) · Code du travail R4121-1 à R4121-4 · inrs.fr</text>
+  <text x="10" y="362" font-size="9.5" fill="#8c8a84">Sources : service-public (F35360) · Code du travail R4121-1 à R4121-4 · inrs.fr</text>
 </svg>

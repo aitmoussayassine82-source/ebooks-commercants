@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" font-family="Inter, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
   <!-- Sources : S26 (heures sup 1501), S28 (48 h) — sources-officielles.md -->
   <rect width="440" height="300" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#1f3a5f">Les heures dans une semaine (temps plein)</text>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les heures dans une semaine (temps plein)</text>
   <!-- échelle 0-48 h sur x 20..420 : 1 h = 8.33 px -->
-  <rect x="20" y="70" width="291.7" height="60" fill="#e6f2ec" stroke="#2e7d5b" stroke-width="2"/>
-  <rect x="311.7" y="70" width="66.7" height="60" fill="#fdf1e3" stroke="#d68a1a" stroke-width="2"/>
-  <rect x="378.4" y="70" width="41.6" height="60" fill="#fbe3e3" stroke="#b83232" stroke-width="2"/>
-  <text x="165" y="98" font-size="14" font-weight="700" fill="#2e7d5b" text-anchor="middle">Heures normales</text>
-  <text x="165" y="118" font-size="12" fill="#1e2329" text-anchor="middle">jusqu'à 35 h</text>
+  <rect x="20" y="70" width="291.7" height="60" fill="#dcf2e3" stroke="#237047" stroke-width="2"/>
+  <rect x="311.7" y="70" width="66.7" height="60" fill="#fff4c9" stroke="#d68a1a" stroke-width="2"/>
+  <rect x="378.4" y="70" width="41.6" height="60" fill="#ffe5db" stroke="#c8361f" stroke-width="2"/>
+  <text x="165" y="98" font-size="14" font-weight="700" fill="#237047" text-anchor="middle">Heures normales</text>
+  <text x="165" y="118" font-size="12" fill="#17171a" text-anchor="middle">jusqu'à 35 h</text>
   <text x="345" y="98" font-size="13" font-weight="700" fill="#b06a00" text-anchor="middle">+25 %</text>
-  <text x="345" y="118" font-size="10.5" fill="#1e2329" text-anchor="middle">36e → 43e</text>
-  <text x="399" y="98" font-size="11.5" font-weight="700" fill="#b83232" text-anchor="middle">+50 %</text>
-  <text x="399" y="118" font-size="10.5" fill="#1e2329" text-anchor="middle">44e →</text>
-  <g font-size="11" fill="#5a6470" text-anchor="middle">
-    <line x1="20" y1="130" x2="20" y2="142" stroke="#5a6470"/><text x="20" y="156">0 h</text>
-    <line x1="311.7" y1="130" x2="311.7" y2="142" stroke="#5a6470"/><text x="311.7" y="156">35 h</text>
-    <line x1="378.4" y1="130" x2="378.4" y2="142" stroke="#5a6470"/><text x="378.4" y="156">43 h</text>
-    <line x1="420" y1="130" x2="420" y2="142" stroke="#5a6470"/><text x="415" y="156">48 h</text>
+  <text x="345" y="118" font-size="10.5" fill="#17171a" text-anchor="middle">36e → 43e</text>
+  <text x="399" y="98" font-size="11.5" font-weight="700" fill="#c8361f" text-anchor="middle">+50 %</text>
+  <text x="399" y="118" font-size="10.5" fill="#17171a" text-anchor="middle">44e →</text>
+  <g font-size="11" fill="#5d5f66" text-anchor="middle">
+    <line x1="20" y1="130" x2="20" y2="142" stroke="#5d5f66"/><text x="20" y="156">0 h</text>
+    <line x1="311.7" y1="130" x2="311.7" y2="142" stroke="#5d5f66"/><text x="311.7" y="156">35 h</text>
+    <line x1="378.4" y1="130" x2="378.4" y2="142" stroke="#5d5f66"/><text x="378.4" y="156">43 h</text>
+    <line x1="420" y1="130" x2="420" y2="142" stroke="#5d5f66"/><text x="415" y="156">48 h</text>
   </g>
-  <g font-size="12" fill="#1e2329">
-    <text x="20" y="190" font-weight="700" fill="#1f3a5f">Ou du repos à la place :</text>
+  <g font-size="12" fill="#17171a">
+    <text x="20" y="190" font-weight="700" fill="#17171a">Ou du repos à la place :</text>
     <text x="20" y="210">1 heure sup à +25 % = 1 h 15 de repos</text>
     <text x="20" y="228">1 heure sup à +50 % = 1 h 30 de repos</text>
-    <text x="20" y="254" font-weight="700" fill="#b83232">Jamais plus de 48 h sur une semaine,</text>
-    <text x="20" y="272" font-weight="700" fill="#b83232">ni plus de 10 h par jour. Plafond : 220 h sup par an.</text>
+    <text x="20" y="254" font-weight="700" fill="#c8361f">Jamais plus de 48 h sur une semaine,</text>
+    <text x="20" y="272" font-weight="700" fill="#c8361f">ni plus de 10 h par jour. Plafond : 220 h sup par an.</text>
   </g>
-  <text x="10" y="292" font-size="9.5" fill="#8a94a0">Sources : code.travail.gouv.fr (convention restauration rapide, IDCC 1501 ; durée du travail)</text>
+  <text x="10" y="292" font-size="9.5" fill="#8c8a84">Sources : code.travail.gouv.fr (convention restauration rapide, IDCC 1501 ; durée du travail)</text>
 </svg>
