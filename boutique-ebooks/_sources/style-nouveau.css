@@ -50,3 +50,14 @@ nav#TOC li { padding: 1mm 0; border-bottom: 1px dashed #d6d2c8; }
 .couverture .sous-titre { font-size: 14pt; line-height: 1.45; opacity: 1; color: #45454d; max-width: 150mm; }
 .couverture .dessin { left: 20mm; bottom: 34mm; width: 170mm; }
 .couverture .bas { color: var(--doux); opacity: 1; font-size: 8.5pt; }
+
+/* Check-list gratuite (fiche A4) */
+.fiche-entete { background: var(--sunT); color: var(--texte); border: 1.5px solid var(--texte); border-radius: 12px; }
+.fiche-entete .marque { font-family: "Fraunces", Georgia, serif; font-size: 11pt; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--texte); }
+.fiche-entete .marque svg { width: 6mm; height: 6mm; vertical-align: -1.5mm; margin-right: 1.5mm; }
+.fiche-entete .titre { font-family: "Fraunces", Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
+.fiche-entete .sous-titre { opacity: 1; color: #45454d; }
+.fiche h2 { background: var(--leafT); color: var(--texte); border: 1.2px solid var(--texte); border-radius: 8px; }
+.fiche h2 .etape { color: var(--texte); }
+.fiche .fin { border: 1.5px solid var(--texte); border-radius: 12px; background: var(--coralT); }
+.fiche .fin strong { color: var(--texte); }
