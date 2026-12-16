@@ -589,10 +589,35 @@ $$('[data-quiz]').forEach(el=>{
  draw();
 });
 
+
+/* envoi réel (démo) par le Gmail de la personne qui regarde la page */
+let mcpNS=null;
+const getMcp=()=>mcpNS||(mcpNS=(window.claude&&window.claude.use)?window.claude.use('mcp').catch(()=>null):Promise.resolve(null));
+const b64=async blob=>{const u=new Uint8Array(await blob.arrayBuffer());let t='';for(let i=0;i<u.length;i+=0x8000)t+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(t)};
+const mailWrap=inner=>`<div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#17171a"><div style="background:#ffd447;padding:14px 20px;border:2px solid #17171a;border-radius:12px 12px 0 0;font-size:20px;font-weight:bold">Premier Pas</div><div style="border:2px solid #17171a;border-top:0;border-radius:0 0 12px 12px;padding:20px;line-height:1.6;font-size:15px">${inner}<p style="font-size:12px;color:#5d5f66;margin-top:24px">Email de démonstration envoyé depuis le site de test Premier Pas.</p></div></div>`;
+const MAILERR={needs_reauth:"Gmail doit être reconnecté : sur claude.ai, va dans Paramètres puis Connecteurs.",server_not_connected:"Gmail n'est pas connecté à ton compte Claude : ajoute-le sur claude.ai dans Paramètres puis Connecteurs.",selection_required:"Choisis quel compte Gmail utiliser dans la fenêtre de Claude, puis réessaie.",not_in_manifest:"L'accès à Gmail a été refusé pour cette page.",approval_required:"L'envoi a besoin de ton accord : clique encore et choisis Autoriser.",blocked_by_policy:"L'envoi par Gmail n'est pas disponible ici.",server_unavailable:"Gmail n'a pas répondu à temps. Regarde d'abord ta boîte : l'email est peut-être parti.",upstream_error:"Gmail n'a pas confirmé l'envoi. Regarde d'abord ta boîte : l'email est peut-être parti.",tool_error:"Gmail a refusé l'envoi. Vérifie l'adresse email."};
+const REALBOX=`<div class="ok" style="background:#fff"><b>Pour la démo :</b> reçois vraiment cet email. Il part de ton propre compte Gmail, vers l'adresse que tu as tapée.<br><button class="buy" data-real style="margin-top:10px">M'envoyer vraiment l'email</button><p class="small" data-realmsg style="margin:8px 0 0" aria-live="polite"></p></div>`;
+async function sendReal(btn,msg,to,subject,inner,withPdf){
+ btn=btn||{};btn.disabled=true;msg.textContent='Envoi de l\'email en cours…';
+ const m=await getMcp();
+ if(!m){msg.textContent="L'envoi réel marche seulement quand la page est ouverte dans claude.ai.";btn.disabled=false;return}
+ try{
+  const input={to:[to],subject,htmlBody:mailWrap(inner)};
+  if(withPdf){const r=await fetch('checklist-gratuite.pdf');input.attachments=[{filename:'checklist-premier-pas.pdf',mimeType:'application/pdf',content:await b64(await r.blob())}]}
+  await m.callTool('Gmail','send_message',input);
+  msg.textContent='Email envoyé à '+to+' : regarde ta boîte de réception (et tes spams).';if(btn.textContent!==undefined)btn.textContent='Email envoyé ✓';
+ }catch(e){
+  const c=e&&e.code;msg.textContent=(c==='held_export'&&e.message)?e.message:(MAILERR[c]||"L'email n'a pas pu partir.");
+  if(c!=='server_unavailable'&&c!=='upstream_error')btn.disabled=false;
+  else setTimeout(()=>{btn.disabled=false},8000);
+ }
+}
+
 /* checklist gratuite */
 let dl=null;
 const okEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 $$('[data-form]').forEach((el,k)=>{
+ let cur={};
  el.innerHTML=`<form novalidate><label for="cf-p${k}" style="margin-top:0">Ton prénom (facultatif)</label><input id="cf-p${k}" type="text" autocomplete="given-name">
  <label for="cf-e${k}">Ton email</label><input id="cf-e${k}" type="email" autocomplete="email" placeholder="prenom@exemple.fr"><div class="err" id="cf-err${k}"></div>
  <label class="check"><input type="checkbox" id="cf-c${k}"><span>J'accepte de recevoir de temps en temps des emails de Premier Pas (conseils, nouveaux guides). Je peux me désinscrire à tout moment.</span></label>
@@ -609,9 +634,10 @@ $$('[data-form]').forEach((el,k)=>{
   if(!p){p={email,prenom:pr,date:now(),accord:false,accordDate:'',desinscrit:false};ins.push(p)}
   if(acc&&!p.accord){p.accord=true;p.accordDate=now();p.desinscrit=false}
   if(pr)p.prenom=pr;save('inscrits');
-  get('emails').unshift({date:now(),dest:email,type:'checklist',statut:'envoyé (simulé)'});save('emails');
-  $('#cf-out'+k).innerHTML=`<div class="ok"><strong>C'est envoyé !</strong> Regarde ta boîte mail (et tes spams).<br><span class="small">Démo : aucun email n'est réellement envoyé. Voici ce que tu recevrais :</span></div>
+  get('emails').unshift({date:now(),dest:email,type:'checklist',statut:'envoyé (simulé)'});save('emails');cur={email,pr};
+  $('#cf-out'+k).innerHTML=`<div class="ok"><strong>C'est parti !</strong> <span id="cf-st${k}" aria-live="polite"></span><br><span class="small">L'email part de ton propre compte Gmail (c'est une démo). Voici son contenu :</span></div>
   <div class="mail"><div class="mh"><b>Objet :</b> Ta checklist Premier Pas est là<br><b>À :</b> ${esc(email)}</div><div class="mb"><p>Bonjour${pr?' '+esc(pr):''},</p><p>Voici ta checklist « Les étapes pour créer ton entreprise ».</p><button class="btn" data-dl>Télécharger la checklist</button><p style="margin-top:12px">Tu veux aller plus loin ? Le guide complet « Créer son entreprise en France, pas à pas » t'explique chaque étape.</p><p style="margin:0">À bientôt, Premier Pas.</p></div></div><p class="small" data-dlmsg></p>`;
+  sendReal(null,$('#cf-st'+k),email,'Ta checklist Premier Pas est là',`<p>Bonjour${pr?' '+esc(pr):''},</p><p>Voici ta checklist « Les étapes pour créer ton entreprise », en pièce jointe (PDF de 2 pages).</p><p>Tu veux aller plus loin ? Le guide complet « Créer son entreprise en France, pas à pas » t'explique chaque étape.</p><p>À bientôt,<br>Premier Pas</p>`,true);
  };
  el.onclick=async e=>{
   if(!e.target.closest('[data-dl]'))return;
@@ -679,7 +705,8 @@ function renderMerci(){
  <div class="mail"><div class="mh"><b>Objet :</b> Ton guide Premier Pas : ${esc(o.titre)}<br><b>À :</b> ${esc(o.email)}</div><div class="mb"><p>Bonjour, merci pour ton achat !</p><p>Commande n° ${esc(o.numero)} — ${esc(o.titre)} — ${eur(o.montant)}.</p>
  ${books.map(b=>`<p><button class="btn" data-t="${b.id}">Télécharger : ${esc(b.titre)}</button></p>`).join('')}
  <p>Ce lien est valable 7 jours (jusqu'au ${esc(o.lien.expire)}) et permet 5 téléchargements : enregistre le PDF sur ton téléphone ou ton ordinateur.</p><p style="margin:0">Un souci ? Réponds à cet email en indiquant ton numéro de commande. Premier Pas.</p></div></div>
- <div id="m-dl"></div><div class="btns" style="justify-content:center"><a class="btn sec" href="#catalogue">Retour aux guides</a><a class="btn sec" href="#admin">Voir la commande dans l'admin</a></div>`;
+ <div id="m-dl"></div>${REALBOX}<div class="btns" style="justify-content:center"><a class="btn sec" href="#catalogue">Retour aux guides</a><a class="btn sec" href="#admin">Voir la commande dans l'admin</a></div>`;
+ box.querySelector('[data-real]').onclick=e=>sendReal(e.currentTarget,box.querySelector('[data-realmsg]'),o.email,'Ton guide Premier Pas : '+o.titre,`<p>Bonjour, merci pour ton achat !</p><p>Commande n° ${esc(o.numero)} — ${esc(o.titre)} — ${eur(o.montant)} (mode test, aucun paiement réel).</p><p>Sur le vrai site, ton guide serait ici, avec un lien de téléchargement valable 7 jours (5 téléchargements). Dans cette démo, le guide payant n'est pas joint.</p><p>Un souci ? Réponds à cet email en indiquant ton numéro de commande.<br>Premier Pas</p>`,false);
  box.querySelector('.mail').onclick=e=>{if(!e.target.closest('[data-t]'))return;
   const x=get('commandes').find(c=>c.id===o.id);
   if(x.lien.restant<=0){$('#m-dl').innerHTML='<div class="warn">Ce lien a expiré. Écris-nous avec ton numéro de commande : on te renvoie ton guide.</div>';return}
