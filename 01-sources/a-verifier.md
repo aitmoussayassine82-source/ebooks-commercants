@@ -39,3 +39,8 @@ Chaque fois qu'un `[À VÉRIFIER]` apparaît dans un fichier, on ajoute une lign
 | 33 | Durées maximales des moins de 18 ans | Ebook 2, ch. 9 | Durée par jour et par semaine, pauses (fiche officielle « jeunes travailleurs »). | Ouvert |
 | 34 | Amende administrative DUERP | Ebook 3, ch. 2 | Date d'entrée en vigueur de l'amende administrative (loi n° 2026-534 du 25/06/2026, art. 48). | Ouvert |
 | 35 | Incendie : règles ERP | Ebook 3, ch. 7 | Règles de sécurité incendie des établissements recevant du public (ERP) pour un petit snack (extincteurs, vérifications, affichage). | Ouvert |
+| 36 | Coiffeur : hygiène du salon | Pack Coiffeur, ebook 1 | Existe-t-il une règle officielle sur la désinfection du matériel et le linge dans un salon de coiffure ? Rien trouvé le 16/12/2026. Question à poser à la CMA. | Ouvert |
+| 37 | Coiffeur : niveaux CAP et BP | Pack Coiffeur, ebook 2 | Confirmer que le CAP coiffure est de niveau 3 et le BP de niveau 4 (France compétences / RNCP), pour l'aide de 5 000 €. | Ouvert |
+| 38 | Coiffeur : aide exceptionnelle en 2027 | Pack Coiffeur, ebook 2 | L'aide exceptionnelle (niveaux 5 à 7) s'arrête pour les contrats commencés à partir du 01/01/2027, sauf prolongation. Revérifier F23556 en janvier 2027. | Ouvert |
+| 39 | Coiffeur : apprenti mineur et salaire | Pack Coiffeur, ebook 2 | Lire en entier F2918 et F2216 (durées, pauses, barème de salaire) : lignes C15 et C16 encore 🟡. | Ouvert |
+| 40 | Coiffeur : convention 2596 | Pack Coiffeur, ebook 2 | Salaires minimaux, temps partiel, repos, mutuelle de la convention 2596 (code.travail.gouv.fr / Légifrance). | Ouvert |

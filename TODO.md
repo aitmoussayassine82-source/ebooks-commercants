@@ -96,3 +96,12 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - Négocier avec Brahim : commission, mois offert ou co-branding.
 - Statut pour encaisser + TVA à vérifier avant toute vente.
 - Écrire à la CCI (pack Snack) avec le modèle `00-strategie/demande-cci-cma.md` (demande de Brahim) — Yassine envoie lui-même.
+
+## Pack Coiffeur (lancé le 16/12/2026)
+- [x] 🔴 Sources Coiffeur : lignes C1 à C19 dans `sources-officielles.md` (16/12/2026)
+- [x] 🔴 Plan des 3 ebooks : `02-ebooks/coiffeur/plan-du-pack.md` (proposition)
+- [ ] 🔴 Validation du plan par Yassine
+- [ ] 🔴 Régler les points `a-verifier.md` n° 36 à 40 (au fil de la rédaction)
+- [ ] 🔴 Ebook 1 — Ton salon en règle
+- [ ] 🔴 Ebook 2 — Ta première apprentie sans galère
+- [ ] 🔴 Ebook 3 — Document unique et santé au salon
