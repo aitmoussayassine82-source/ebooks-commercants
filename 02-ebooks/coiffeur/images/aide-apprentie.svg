@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 214" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C14 -->
+  <rect width="440" height="214" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">L'aide à l'apprentissage en un coup d'œil</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="420" height="70" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="61" font-weight="700" font-size="13">5 000 € la 1re année</text>
+    <text x="22" y="79">contrat depuis le 08/03/2026 · moins de 250 salariés</text>
+    <text x="22" y="95">diplôme de niveau 4 maximum</text>
+    <rect x="10" y="120" width="205" height="60" rx="10" fill="#fff4c9"/>
+    <text x="22" y="141" font-weight="700" font-size="13">CAP, BP coiffure</text>
+    <text x="22" y="159">en principe éligibles [À VÉRIFIER]</text>
+    <rect x="225" y="120" width="205" height="60" rx="10" fill="#ffe5db"/>
+    <text x="237" y="141" font-weight="700" font-size="13">Dès la 2e année</text>
+    <text x="237" y="159">plus d'aide : tout le salaire</text>
+    <text x="237" y="175">est à ta charge</text>
+
+    <text x="10" y="206" font-size="10" fill="#8c8a84">Source : entreprendre.service-public.gouv.fr, fiche F23556</text>
+  </g>
+</svg>

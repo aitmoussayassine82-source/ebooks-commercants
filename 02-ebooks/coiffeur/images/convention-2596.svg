@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 282" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C9, C28 -->
+  <rect width="440" height="282" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Convention coiffure (IDCC 2596) : l'essentiel</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="420" height="36" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="63" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Heures sup</text>
+    <text x="130" y="63" font-size="12" fill="#17171a" text-anchor="start">+25 % (36e-43e h) · +50 % (dès 44e h)</text>
+    <rect x="10" y="84" width="420" height="36" rx="10" fill="#fff4c9"/>
+    <text x="22" y="107" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Contingent</text>
+    <text x="130" y="107" font-size="12" fill="#17171a" text-anchor="start">200 heures sup par an</text>
+    <rect x="10" y="128" width="420" height="36" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="151" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Essai CDI</text>
+    <text x="130" y="151" font-size="12" fill="#17171a" text-anchor="start">2 mois (+1) · cadres 3 mois (+3)</text>
+    <rect x="10" y="172" width="420" height="36" rx="10" fill="#ffe5db"/>
+    <text x="22" y="195" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Dimanche</text>
+    <text x="130" y="195" font-size="12" fill="#17171a" text-anchor="start">volontaires, prévenues 15 jours avant</text>
+    <rect x="10" y="216" width="420" height="36" rx="10" fill="#ece8fb"/>
+    <text x="22" y="239" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Salaires</text>
+    <text x="130" y="239" font-size="12" fill="#17171a" text-anchor="start">4 grilles de minimum + prime d'ancienneté</text>
+
+    <text x="10" y="274" font-size="10" fill="#8c8a84">Source : code.travail.gouv.fr, convention collective 2596</text>
+  </g>
+</svg>

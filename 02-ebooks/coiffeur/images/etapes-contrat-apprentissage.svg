@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 328" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C26, C27 -->
+  <rect width="440" height="328" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Le contrat d'apprentissage en 6 étapes</text>
+  <g font-size="12" fill="#17171a">
+    <circle cx="28" cy="58" r="14" fill="#e2ecfd" stroke="#17171a"/>
+    <text x="28" y="63" font-size="13" font-weight="700" fill="#17171a" text-anchor="middle">1</text>
+    <text x="54" y="55" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">CFA + diplôme</text>
+    <text x="54" y="71" font-size="12" fill="#5f5d58" text-anchor="start">choisis avec l'apprentie</text>
+    <path d="M28 73 L28 84" stroke="#8c8a84" stroke-width="2.5"/>
+    <circle cx="28" cy="102" r="14" fill="#fff4c9" stroke="#17171a"/>
+    <text x="28" y="107" font-size="13" font-weight="700" fill="#17171a" text-anchor="middle">2</text>
+    <text x="54" y="99" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Maître d'apprentissage</text>
+    <text x="54" y="115" font-size="12" fill="#5f5d58" text-anchor="start">1 an (diplôme) ou 2 ans</text>
+    <path d="M28 117 L28 128" stroke="#8c8a84" stroke-width="2.5"/>
+    <circle cx="28" cy="146" r="14" fill="#dcf2e3" stroke="#17171a"/>
+    <text x="28" y="151" font-size="13" font-weight="700" fill="#17171a" text-anchor="middle">3</text>
+    <text x="54" y="143" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Cerfa 10103</text>
+    <text x="54" y="159" font-size="12" fill="#5f5d58" text-anchor="start">rempli et signé (parents si mineure)</text>
+    <path d="M28 161 L28 172" stroke="#8c8a84" stroke-width="2.5"/>
+    <circle cx="28" cy="190" r="14" fill="#ffe5db" stroke="#17171a"/>
+    <text x="28" y="195" font-size="13" font-weight="700" fill="#17171a" text-anchor="middle">4</text>
+    <text x="54" y="187" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">DPAE</text>
+    <text x="54" y="203" font-size="12" fill="#5f5d58" text-anchor="start">avant le 1er jour</text>
+    <path d="M28 205 L28 216" stroke="#8c8a84" stroke-width="2.5"/>
+    <circle cx="28" cy="234" r="14" fill="#ece8fb" stroke="#17171a"/>
+    <text x="28" y="239" font-size="13" font-weight="700" fill="#17171a" text-anchor="middle">5</text>
+    <text x="54" y="231" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">OPCO</text>
+    <text x="54" y="247" font-size="12" fill="#5f5d58" text-anchor="start">5 jours ouvrables max après début</text>
+    <path d="M28 249 L28 260" stroke="#8c8a84" stroke-width="2.5"/>
+    <circle cx="28" cy="278" r="14" fill="#fbfbf8" stroke="#17171a"/>
+    <text x="28" y="283" font-size="13" font-weight="700" fill="#17171a" text-anchor="middle">6</text>
+    <text x="54" y="275" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">CFA + visite médicale</text>
+    <text x="54" y="291" font-size="12" fill="#5f5d58" text-anchor="start">CFA sous 3 mois · VIP sous 2 mois</text>
+
+    <text x="10" y="320" font-size="10" fill="#8c8a84">Source : entreprendre.service-public.gouv.fr, fiche F2918</text>
+  </g>
+</svg>

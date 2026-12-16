@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C14, C26, C27, S23 -->
+  <rect width="440" height="240" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Apprentie ou salariée : les différences</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="170" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="61" font-weight="700" font-size="13">Apprentie</text>
+    <text x="22" y="79">contrat d'apprentissage</text>
+    <text x="22" y="95">salon + CFA (≥ 25 %)</text>
+    <text x="22" y="111">27 % à 100 % du Smic</text>
+    <text x="22" y="127">aide jusqu'à 5 000 € (1re année)</text>
+    <text x="22" y="143">maître d'apprentissage</text>
+    <text x="22" y="159">→ tu formes pour l'avenir</text>
+    <rect x="225" y="40" width="205" height="170" rx="10" fill="#fff4c9"/>
+    <text x="237" y="61" font-weight="700" font-size="13">Salariée diplômée</text>
+    <text x="237" y="79">CDI ou CDD</text>
+    <text x="237" y="95">au salon à temps plein</text>
+    <text x="237" y="111">ou partiel (24 h min.)</text>
+    <text x="237" y="127">au moins le Smic et le</text>
+    <text x="237" y="143">minimum de la convention</text>
+    <text x="237" y="159">→ aide tout de suite</text>
+
+    <text x="10" y="232" font-size="10" fill="#8c8a84">Sources : service-public.gouv.fr F2918, F23556 · code.travail.gouv.fr</text>
+  </g>
+</svg>

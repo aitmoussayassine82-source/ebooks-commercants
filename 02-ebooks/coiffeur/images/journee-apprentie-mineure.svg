@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 238" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C27, S14 -->
+  <rect width="440" height="238" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Le samedi d'une apprentie mineure</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="68" y="50" width="171.0" height="34" rx="6" fill="#e2ecfd"/>
+    <text x="153.5" y="72" font-size="12" font-weight="700" fill="#17171a" text-anchor="middle">4 h 30 de travail</text>
+    <rect x="239.0" y="50" width="19.0" height="34" rx="4" fill="#fff4c9" stroke="#17171a"/>
+    <rect x="258" y="50" width="133.0" height="34" rx="6" fill="#e2ecfd"/>
+    <text x="324.5" y="72" font-size="12" font-weight="700" fill="#17171a" text-anchor="middle">3 h 30</text>
+    <text x="68" y="100" font-size="10" fill="#5f5d58" text-anchor="middle">9 h</text>
+    <text x="144" y="100" font-size="10" fill="#5f5d58" text-anchor="middle">11 h</text>
+    <text x="220" y="100" font-size="10" fill="#5f5d58" text-anchor="middle">13 h</text>
+    <text x="296" y="100" font-size="10" fill="#5f5d58" text-anchor="middle">15 h</text>
+    <text x="372" y="100" font-size="10" fill="#5f5d58" text-anchor="middle">17 h</text>
+    <text x="248.5" y="44" font-size="10" font-weight="700" fill="#b4461f" text-anchor="middle">pause 30 min</text>
+    <rect x="10" y="116" width="205" height="92" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="137" font-weight="700" font-size="13">Autorisé</text>
+    <text x="22" y="154">8 h par jour max</text>
+    <text x="22" y="169">35 h par semaine max</text>
+    <text x="22" y="184">pause 30 min après 4 h 30</text>
+    <text x="22" y="199">2 jours de repos de suite</text>
+    <rect x="225" y="116" width="205" height="92" rx="10" fill="#ffe5db"/>
+    <text x="237" y="137" font-weight="700" font-size="13">Interdit</text>
+    <text x="237" y="154">travailler entre 22 h et 6 h</text>
+    <text x="237" y="169">travailler un jour férié</text>
+    <text x="237" y="184">heures sup (sauf accord</text>
+    <text x="237" y="199">inspection + médecin)</text>
+
+    <text x="10" y="230" font-size="10" fill="#8c8a84">Source : entreprendre.service-public.gouv.fr, fiche F2918</text>
+  </g>
+</svg>

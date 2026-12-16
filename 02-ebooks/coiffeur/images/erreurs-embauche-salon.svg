@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- S3, S4, S7, S31, S33 -->
+  <rect width="440" height="260" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les 8 erreurs qui coûtent cher</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="36" rx="10" fill="#ffe5db"/>
+    <text x="22" y="63" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">1. Pas de DPAE</text>
+    <rect x="225" y="40" width="205" height="36" rx="10" fill="#ffe5db"/>
+    <text x="237" y="63" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">2. Pas de registre</text>
+    <rect x="10" y="84" width="205" height="36" rx="10" fill="#ffe5db"/>
+    <text x="22" y="107" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">3. Pas de visite médicale</text>
+    <rect x="225" y="84" width="205" height="36" rx="10" fill="#ffe5db"/>
+    <text x="237" y="107" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">4. Pas de fiche de paie</text>
+    <rect x="10" y="128" width="205" height="36" rx="10" fill="#ffe5db"/>
+    <text x="22" y="151" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">5. Heures cachées</text>
+    <rect x="225" y="128" width="205" height="36" rx="10" fill="#fff4c9"/>
+    <text x="237" y="151" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">6. Mauvais % apprentie</text>
+    <rect x="10" y="172" width="205" height="36" rx="10" fill="#fff4c9"/>
+    <text x="22" y="195" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">7. Heures sup non majorées</text>
+    <rect x="225" y="172" width="205" height="36" rx="10" fill="#fff4c9"/>
+    <text x="237" y="195" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">8. Mineure : trop d'heures</text>
+    <text x="10" y="232" font-size="11" fill="#5f5d58" text-anchor="start">Rouge : amende ou travail dissimulé · Jaune : rappel de salaire, inspection.</text>
+
+    <text x="10" y="252" font-size="10" fill="#8c8a84">Sources : service-public.gouv.fr F23107, F1784, F559, F2918</text>
+  </g>
+</svg>

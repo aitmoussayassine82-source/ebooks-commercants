@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 302" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- S1-S5, S7, C26, C27 -->
+  <rect width="440" height="302" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les démarches dans l'ordre</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="420" height="34" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="62" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">J-8 à J0</text>
+    <text x="110" y="62" font-size="12" fill="#17171a" text-anchor="start">DPAE (Urssaf)</text>
+    <rect x="10" y="80" width="420" height="34" rx="10" fill="#fff4c9"/>
+    <text x="22" y="102" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">J0</text>
+    <text x="110" y="102" font-size="12" fill="#17171a" text-anchor="start">Registre unique du personnel</text>
+    <rect x="10" y="120" width="420" height="34" rx="10" fill="#ece8fb"/>
+    <text x="22" y="142" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">J+5 ouvr.</text>
+    <text x="110" y="142" font-size="12" fill="#17171a" text-anchor="start">Contrat d'apprentissage → OPCO</text>
+    <rect x="10" y="160" width="420" height="34" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="182" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">J+7</text>
+    <text x="110" y="182" font-size="12" fill="#17171a" text-anchor="start">Informations écrites (contrat)</text>
+    <rect x="10" y="200" width="420" height="34" rx="10" fill="#ffe5db"/>
+    <text x="22" y="222" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">J+1 mois</text>
+    <text x="110" y="222" font-size="12" fill="#17171a" text-anchor="start">Infos congés, convention, mutuelle</text>
+    <rect x="10" y="240" width="420" height="34" rx="10" fill="#fbfbf8"/>
+    <text x="22" y="262" font-size="12" font-weight="700" fill="#17171a" text-anchor="start">2-3 mois</text>
+    <text x="110" y="262" font-size="12" fill="#17171a" text-anchor="start">Visite médicale (avant J0 si mineure)</text>
+
+    <text x="10" y="294" font-size="10" fill="#8c8a84">Sources : service-public.gouv.fr F23107, F1784, F2918</text>
+  </g>
+</svg>

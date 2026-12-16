@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 212" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- S31, S32 -->
+  <rect width="440" height="212" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">De tes heures à la DSN</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="44" width="130" height="70" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="65" font-weight="700" font-size="13">Cahier</text>
+    <text x="22" y="83">d'heures</text>
+    <text x="22" y="99">(chaque jour)</text>
+    <path d="M140 79 L155 79" stroke="#8c8a84" stroke-width="2.5"/>
+    <rect x="155" y="44" width="130" height="70" rx="10" fill="#fff4c9"/>
+    <text x="167" y="65" font-weight="700" font-size="13">Logiciel</text>
+    <text x="167" y="83">de paie ou</text>
+    <text x="167" y="99">professionnel</text>
+    <path d="M285 79 L300 79" stroke="#8c8a84" stroke-width="2.5"/>
+    <rect x="300" y="44" width="130" height="70" rx="10" fill="#dcf2e3"/>
+    <text x="312" y="65" font-weight="700" font-size="13">Fiche de paie</text>
+    <text x="312" y="83">à la salariée</text>
+    <text x="312" y="99">double 5 ans</text>
+    <path d="M220 114 L220 128" stroke="#8c8a84" stroke-width="2.5"/>
+    <rect x="155" y="128" width="275" height="56" rx="10" fill="#ece8fb"/>
+    <text x="167" y="149" font-weight="700" font-size="13">DSN chaque mois</text>
+    <text x="167" y="167">avant le 15 du mois suivant</text>
+
+    <text x="10" y="204" font-size="10" fill="#8c8a84">Sources : service-public.gouv.fr F559, F34059</text>
+  </g>
+</svg>
