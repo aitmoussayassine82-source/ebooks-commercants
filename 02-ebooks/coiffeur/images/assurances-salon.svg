@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : F39127 — sources-officielles.md C8, C22 -->
+  <rect width="440" height="260" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Quelle assurance pour quel risque ?</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="150" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="64" font-weight="700" font-size="14">RC pro</text>
+    <text x="22" y="82" font-size="11" fill="#5f5d58">dommages aux clientes</text>
+    <text x="22" y="106">• cliente qui glisse</text>
+    <text x="22" y="124">• brûlure par un produit</text>
+    <text x="22" y="142">• coupure, allergie</text>
+    <text x="22" y="160">• vêtement taché</text>
+    <text x="22" y="178">• erreurs des salariés</text>
+    <rect x="225" y="40" width="205" height="150" rx="10" fill="#fff4c9"/>
+    <text x="237" y="64" font-weight="700" font-size="14">Multirisque pro</text>
+    <text x="237" y="82" font-size="11" fill="#5f5d58">ton local et ton matériel</text>
+    <text x="237" y="106">• incendie</text>
+    <text x="237" y="124">• dégât des eaux</text>
+    <text x="237" y="142">• vol</text>
+    <text x="237" y="160">• peut inclure : RC pro,</text>
+    <text x="237" y="178">  protection juridique…</text>
+    <rect x="10" y="200" width="420" height="34" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="222" font-weight="700">Pas obligatoires pour un salon, mais conseillées.</text>
+    <text x="10" y="254" font-size="10" fill="#8c8a84">Source : entreprendre.service-public.gouv.fr, fiche F39127</text>
+  </g>
+</svg>

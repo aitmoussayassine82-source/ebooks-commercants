@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Bonnes pratiques (C19 : pas de règle officielle) + INRS (C29) + R4412-38, R4321-4 (D17, D18) -->
+  <rect width="440" height="280" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les 4 zones d'hygiène du salon</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="70" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="62" font-weight="700" font-size="13">✂️ Outils</text>
+    <text x="22" y="80">nettoyés après chaque</text>
+    <text x="22" y="95">cliente</text>
+    <rect x="225" y="40" width="205" height="70" rx="10" fill="#fff4c9"/>
+    <text x="237" y="62" font-weight="700" font-size="13">🧺 Linge</text>
+    <text x="237" y="80">1 serviette propre</text>
+    <text x="237" y="95">par cliente</text>
+    <rect x="10" y="120" width="205" height="70" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="142" font-weight="700" font-size="13">🚿 Bacs et sol</text>
+    <text x="22" y="160">bac après chaque shampoing,</text>
+    <text x="22" y="175">sol nettoyé souvent</text>
+    <rect x="225" y="120" width="205" height="70" rx="10" fill="#ffe5db" stroke="#b4461f"/>
+    <text x="237" y="142" font-weight="700" font-size="13">🧪 Produits</text>
+    <text x="237" y="160">gants, coin aéré, fiches</text>
+    <text x="237" y="175">de données de sécurité</text>
+    <text x="10" y="215" font-size="12" fill="#5f5d58">Bleu, jaune, vert : bonnes pratiques (aucune règle officielle trouvée).</text>
+    <text x="10" y="233" font-size="12" fill="#b4461f" font-weight="700">Rouge : obligatoire si tu as des salariés (informer, gants gratuits, FDS).</text>
+    <text x="10" y="270" font-size="10" fill="#8c8a84">Sources : INRS (coiffure) · Code du travail R4412-38, R4321-4</text>
+  </g>
+</svg>

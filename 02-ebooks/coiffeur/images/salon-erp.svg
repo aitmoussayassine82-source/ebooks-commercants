@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Sources : F31684, F32873, R4227-29 — sources-officielles.md C24, C25, D10 -->
+  <rect width="440" height="300" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Ton salon (ERP 5e catégorie) : ce qu'il faut avoir</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="62" rx="10" fill="#ffe5db"/>
+    <text x="22" y="62" font-weight="700" font-size="13">🧯 Extincteur</text>
+    <text x="22" y="80">1 par niveau, 1 pour 300 m²</text>
+    <text x="22" y="95">visible ou signalé</text>
+    <rect x="225" y="40" width="205" height="62" rx="10" fill="#fff4c9"/>
+    <text x="237" y="62" font-weight="700" font-size="13">🔔 Alarme</text>
+    <text x="237" y="80">obligatoire</text>
+    <text x="237" y="95">et en état de marche</text>
+    <rect x="10" y="112" width="205" height="62" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="134" font-weight="700" font-size="13">📋 Consignes affichées</text>
+    <text x="22" y="152">n° des pompiers, centre de</text>
+    <text x="22" y="167">secours, quoi faire</text>
+    <rect x="225" y="112" width="205" height="62" rx="10" fill="#dcf2e3"/>
+    <text x="237" y="134" font-weight="700" font-size="13">👥 Équipe formée</text>
+    <text x="237" y="152">alerter, utiliser l'extincteur,</text>
+    <text x="237" y="167">faire sortir + téléphone fixe</text>
+    <rect x="10" y="184" width="205" height="62" rx="10" fill="#ece8fb"/>
+    <text x="22" y="206" font-weight="700" font-size="13">📒 Registre de sécurité</text>
+    <text x="22" y="224">papier ou numérique</text>
+    <text x="22" y="239">responsables, travaux</text>
+    <rect x="225" y="184" width="205" height="62" rx="10" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="237" y="206" font-weight="700" font-size="13">♿ Accessibilité</text>
+    <text x="237" y="224">registre public à l'accueil</text>
+    <text x="237" y="239">+ attestation en ligne</text>
+    <text x="10" y="270" font-size="11" fill="#5f5d58">Avec des salariés : 1 extincteur à eau de 6 L pour 200 m² (Code du travail).</text>
+    <text x="10" y="292" font-size="10" fill="#8c8a84">Sources : service-public.gouv.fr F31684, F32873 · Code du travail R4227-29</text>
+  </g>
+</svg>
