@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Modèle HTML minimal pour pandoc (évite le style par défaut de pandoc). La mise en page est dans style.css. -->
+<html lang="$if(lang)$$lang$$else$fr$endif$">
+<head>
+<meta charset="utf-8" />
+<title>$if(title)$$title$$else$$pagetitle$$endif$</title>
+</head>
+<body>
+$for(include-before)$
+$include-before$
+$endfor$
+$if(toc)$
+<nav id="TOC">
+<h1 class="sommaire">Sommaire</h1>
+$table-of-contents$
+</nav>
+$endif$
+$body$
+</body>
+</html>

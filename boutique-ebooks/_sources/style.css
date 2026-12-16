@@ -1,0 +1,110 @@
+/* ============================================================
+   STYLE DES GUIDES « PREMIER PAS » — WeasyPrint (Markdown → HTML → PDF)
+   ============================================================ */
+:root {
+  --bleu: #1f3a5f; --vert: #2e7d5b; --orange: #c05621; --rouge: #b83232;
+  --texte: #1e2329; --doux: #5b6672; --fond: #f4f6f9;
+}
+
+@page {
+  size: A4; margin: 20mm 20mm 20mm 20mm;
+  @top-left  { content: string(guide); font: 600 8pt "Inter", sans-serif; color: var(--doux); }
+  @top-right { content: string(chapitre); font: 7.5pt "Inter", sans-serif; color: var(--doux); }
+  @bottom-left { content: string(version); font: 7pt "Inter", sans-serif; color: var(--doux); }
+  @bottom-right { content: counter(page); font: 600 8pt "Inter", sans-serif; color: var(--bleu); }
+}
+@page couverture { margin: 0; @top-left{content:none} @top-right{content:none} @bottom-left{content:none} @bottom-right{content:none} }
+@page fiche { size: A4; margin: 14mm 15mm 14mm 15mm;
+  @top-left{content:none} @top-right{content:none} @bottom-left{content:none} @bottom-right{content:none} }
+
+html { font-family: "Inter", "DejaVu Sans", sans-serif; font-size: 11pt; color: var(--texte); }
+body { line-height: 1.5; margin: 0; }
+#title-block-header { display: none; }
+p { margin: 0 0 0.65em 0; orphans: 3; widows: 3; }
+strong { color: var(--bleu); }
+a { color: var(--bleu); text-decoration: underline; word-break: break-all; }
+
+.meta-guide   { string-set: guide content(); }
+.meta-version { string-set: version content(); }
+.meta-guide, .meta-version { height: 0; overflow: hidden; font-size: 0; line-height: 0; margin: 0; }
+
+h1 { string-set: chapitre content(); page-break-before: always; font-size: 21pt; line-height: 1.2;
+     color: var(--bleu); margin: 0 0 0.9em 0; padding-bottom: 0.3em; border-bottom: 3px solid var(--vert); }
+h1 .numero { display: block; font-size: 9pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--vert); margin-bottom: 0.2em; }
+h2 { font-size: 14pt; color: var(--bleu); margin: 1.2em 0 0.4em 0; page-break-after: avoid; }
+h3 { font-size: 11.5pt; margin: 1em 0 0.3em 0; page-break-after: avoid; }
+
+ul, ol { padding-left: 1.2em; margin: 0 0 0.8em 0; }
+li { margin-bottom: 0.3em; }
+ol > li::marker { color: var(--vert); font-weight: 700; }
+ul > li::marker { color: var(--vert); }
+
+/* Check-list (bloc ::: checklist) */
+.checklist ul { list-style: none; padding-left: 0; }
+.checklist li { position: relative; padding-left: 1.7em; margin-bottom: 0.45em; }
+.checklist li::before { content: ""; position: absolute; left: 0; top: 0.18em; width: 0.9em; height: 0.9em;
+  border: 1.6px solid var(--vert); border-radius: 3px; background: #fff; }
+
+table { width: 100%; border-collapse: collapse; margin: 0.6em 0 1em 0; font-size: 9.8pt; }
+tr { page-break-inside: avoid; }
+thead { display: table-header-group; }
+th { background: var(--bleu); color: #fff; text-align: left; padding: 5px 6px; font-weight: 600; }
+td { padding: 5px 6px; border-bottom: 1px solid #dde2e8; vertical-align: top; }
+tr:nth-child(even) td { background: var(--fond); }
+.garder-ensemble { page-break-inside: avoid; }
+
+/* Encadrés */
+.encadre { border-left: 5px solid; border-radius: 4px; padding: 0.6em 0.9em 0.25em 0.9em; margin: 1em 0;
+           page-break-inside: avoid; font-size: 10.2pt; }
+.encadre > p:first-child { margin-bottom: 0.35em; }
+.retenir   { border-color: var(--vert);   background: #e9f6ef; }
+.attention { border-color: var(--orange); background: #fdf0e7; }
+.exemple   { border-color: #4a4e8c;       background: #eeeff8; }
+.astuce    { border-color: #2b6cb0;       background: #ebf4fc; }
+.avertissement { border-color: #8a94a0;   background: var(--fond); font-size: 8.8pt; }
+.retenir strong { color: var(--vert); } .attention strong { color: var(--orange); }
+.exemple strong { color: #4a4e8c; } .astuce strong { color: #2b6cb0; }
+
+.source { margin-top: 1.4em; padding-top: 0.5em; border-top: 1px solid #c9d1da; font-size: 7.8pt;
+          color: var(--doux); line-height: 1.4; }
+.source strong { color: var(--doux); }
+.a-verifier { background: #ffe066; color: #000; font-weight: 700; padding: 0 3px; border-radius: 2px; }
+
+/* Couverture */
+.couverture { page: couverture; width: 210mm; height: 297mm; margin: 0; box-sizing: border-box; position: relative;
+  background: var(--bleu); color: #fff; padding: 42mm 20mm 0 20mm; overflow: hidden; }
+.couverture .marque { font-size: 12pt; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #8fd3b0; }
+.couverture .titre { font-size: 36pt; font-weight: 800; line-height: 1.12; margin: 9mm 0 5mm 0; }
+.couverture .sous-titre { font-size: 15pt; line-height: 1.4; opacity: 0.92; max-width: 160mm; }
+.couverture .dessin { position: absolute; left: 10mm; bottom: 42mm; width: 190mm; }
+.couverture .bas { position: absolute; bottom: 16mm; left: 20mm; right: 20mm; font-size: 9pt; opacity: 0.85; line-height: 1.45; }
+
+nav#TOC { page-break-after: always; }
+nav#TOC h1.sommaire { string-set: chapitre "Sommaire"; }
+nav#TOC ul { list-style: none; padding-left: 0; }
+nav#TOC li { margin-bottom: 0.45em; }
+nav#TOC li a { text-decoration: none; color: var(--texte); }
+nav#TOC li a .numero { display: none; }
+nav#TOC li a::after { content: leader('.') target-counter(attr(href), page); color: var(--doux); }
+nav#TOC ul ul { display: none; }
+
+figure { margin: 4mm 0 5mm; page-break-inside: avoid; text-align: center; }
+figure img { width: 88%; height: auto; }
+figcaption { font-size: 8.3pt; color: var(--doux); font-style: italic; margin-top: 1.5mm; }
+
+/* Fiche A4 (checklist gratuite) */
+.fiche { page: fiche; }
+.fiche-entete { page: fiche; background: var(--bleu); color: #fff; border-radius: 6px; padding: 6mm 8mm 5mm 8mm; margin-bottom: 4mm; }
+.fiche-entete .marque { font-size: 9pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8fd3b0; }
+.fiche-entete .titre { font-size: 21pt; font-weight: 800; line-height: 1.15; margin: 2mm 0 1.5mm 0; }
+.fiche-entete .sous-titre { font-size: 10pt; opacity: 0.92; }
+.fiche { font-size: 9.8pt; line-height: 1.4; }
+.fiche h2 { font-size: 12pt; margin: 0.8em 0 0.3em 0; padding: 1.2mm 3mm; background: #e9f6ef; border-radius: 4px; color: var(--vert); }
+.fiche h2 .etape { color: var(--bleu); }
+.fiche .checklist li { margin-bottom: 0.28em; }
+.fiche .encadre { font-size: 9.4pt; }
+.fiche .fin { margin-top: 5mm; padding: 4mm 6mm; border: 2px solid var(--bleu); border-radius: 6px; page-break-inside: avoid; }
+.fiche .fin strong { color: var(--bleu); }
+.fiche .mentions { font-size: 7.6pt; color: var(--doux); margin-top: 3mm; line-height: 1.35; }
+.fiche table td { height: 7mm; }
+.fiche h2 { page-break-after: avoid; }
