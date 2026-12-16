@@ -1,4 +1,4 @@
-# Pack Coiffeur — plan des 3 ebooks (proposition, à valider)
+# Pack Coiffeur — plan des 3 ebooks (validé par Yassine le 16/12/2026)
 
 > Rédigé le 16/12/2026. Persona : **Sofia**, 30 ans, salon de quartier depuis 3 ans, une salariée, veut prendre **une apprentie** (voir `00-strategie/personas.md`).
 > Prix prévu par le cahier des charges : **pack 29 €**. Style : Premier Pas (comme le pack Snack), format A5.
