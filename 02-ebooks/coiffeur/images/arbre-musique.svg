@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : F3094, F39127 — sources-officielles.md C7, C21 -->
+  <rect width="440" height="290" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">De la musique dans ton salon ?</text>
+  <g font-size="13">
+    <rect x="10" y="40" width="290" height="50" rx="10" fill="#e2ecfd"/>
+    <text x="24" y="70" font-weight="700" fill="#17171a">Tu diffuses de la musique (radio, TV…) ?</text>
+    <path d="M300 65 h30" stroke="#8c8a84" stroke-width="3"/>
+    <text x="304" y="58" font-size="11" font-weight="700" fill="#5f5d58">NON</text>
+    <rect x="330" y="40" width="100" height="50" rx="10" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="380" y="70" text-anchor="middle" fill="#17171a">Rien à faire</text>
+    <path d="M150 90 v22" stroke="#237047" stroke-width="3"/>
+    <text x="158" y="106" font-size="11" font-weight="700" fill="#237047">OUI</text>
+    <rect x="10" y="114" width="420" height="58" rx="10" fill="#fff4c9" stroke="#17171a"/>
+    <text x="24" y="138" font-weight="700" fill="#17171a">Déclaration à la Sacem AVANT de diffuser : toujours.</text>
+    <text x="24" y="158" fill="#17171a">Même avec de la musique libre de droits (à cause de la Spré).</text>
+    <path d="M110 172 v22" stroke="#17171a" stroke-width="2"/>
+    <path d="M330 172 v22" stroke="#17171a" stroke-width="2"/>
+    <rect x="10" y="196" width="200" height="70" rx="10" fill="#dcf2e3"/>
+    <text x="24" y="218" font-weight="700" fill="#17171a">Musique « normale »</text>
+    <text x="24" y="238" font-size="12" fill="#17171a">(radio, streaming…)</text>
+    <text x="24" y="256" font-size="12" fill="#17171a">→ Sacem + Spré</text>
+    <rect x="230" y="196" width="200" height="70" rx="10" fill="#ece8fb"/>
+    <text x="244" y="218" font-weight="700" fill="#17171a">Libre de droits</text>
+    <text x="244" y="238" font-size="12" fill="#17171a">ou catalogue hors Sacem</text>
+    <text x="244" y="256" font-size="12" fill="#17171a">→ Spré seulement</text>
+    <text x="10" y="286" font-size="10" fill="#8c8a84">Source : entreprendre.service-public.gouv.fr, fiches F3094 et F39127</text>
+  </g>
+</svg>
