@@ -54,7 +54,7 @@ Sa salariée, Amel, a appris le métier en Espagne et y a travaillé 4 ans. Pour
 
 **Les 3 ans d'expérience** comptent que tu aies été **salariée**, **indépendante** ou **patronne** d'un salon. Pour les prouver, garde tes **fiches de paie** et tes **contrats de travail**.
 
-**Et si le patron n'est pas coiffeur ?** Par exemple, un investisseur qui ouvre un salon et embauche des coiffeuses diplômées. La fiche officielle ne détaille pas ce cas. **[À VÉRIFIER]** auprès de la CMA avant de te lancer.
+**Et si le patron n'est pas coiffeur ?** Par exemple, un investisseur qui ouvre un salon. C'est possible, mais à une condition : le salon doit être sous le **contrôle effectif et permanent** d'une personne qualifiée. Le Code de l'artisanat demande alors que cette personne ait un **BP**, un **brevet de maîtrise** ou un diplôme de niveau égal ou supérieur en coiffure. Un simple CAP ne suffit pas pour ce rôle. Avant de te lancer, demande à ta CMA comment déclarer cette personne.
 
 **Le code de ton activité.** Ton salon est enregistré comme activité **artisanale**, avec le code **96.02A**. En 2027, ce code devient **96.21G**. Tu n'as rien à faire : c'est juste pour que tu le reconnaisses sur tes papiers.
 
@@ -111,5 +111,7 @@ Tu crées ton salon ou tu changes de statut ? Orion t'aide pour la **paperasse a
 
 - Coiffeur en salon : conditions d'accès et d'exercice en France — entreprendre.service-public.gouv.fr, fiche F39127 (vérifiée par le site le 21/02/2026, lue le 16/12/2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F39127
 - Coiffeur à domicile : conditions d'accès et d'exercice — entreprendre.service-public.gouv.fr, fiche F36829 : https://entreprendre.service-public.gouv.fr/vosdroits/F36829
+- Code de l'artisanat, article L121-1 (la coiffure : exercée par une personne qualifiée ou sous son contrôle effectif et permanent) — legifrance.gouv.fr (lu le 16/12/2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047362238
+- Code de l'artisanat, article R121-2 (diplômes exigés pour contrôler un salon) — legifrance.gouv.fr (lu le 16/12/2026) : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006075116/LEGISCTA000047724790/
 - Chambres de métiers et de l'artisanat — l'annuaire du service public : https://lannuaire.service-public.gouv.fr/navigation/chambre_metier
 :::
