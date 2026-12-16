@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100.0 100.0" width="100.0" height="100.0" role="img" aria-label="Premier Pas"><defs><clipPath id="cd"><circle cx="50" cy="50" r="44"/></clipPath></defs>
+<circle cx="50" cy="50" r="44" fill="#fff4c9"/>
+<g clip-path="url(#cd)" stroke="#ffffff" stroke-width="4.5">
+<rect x="14" y="62" width="25" height="50" rx="5" fill="#ff7a59"/>
+<rect x="39" y="45" width="25" height="67" rx="5" fill="#ffd447"/>
+<rect x="64" y="28" width="25" height="84" rx="5" fill="#2f8f5b"/></g>
+<circle cx="26.5" cy="49" r="7" fill="#5b8def" stroke="#ffffff" stroke-width="4"/>
+<circle cx="50" cy="50" r="44" fill="none" stroke="#ffffff" stroke-width="5"/></svg>
