@@ -60,7 +60,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 11/12/2026 — Chaque chapitre : partie « Pourquoi c'est important » + schéma SVG si utile (demande de Yassine).
 - 11/12/2026 — Livrables en plus : **version PowerPoint** de chaque ebook (proposé). DUERP Excel → lien vers l'outil officiel **OiRA** ; Excel paie/heures/congés → « sinon, Orion » (lien suivi).
 - 16/12/2026 — Changement : le pack Snack passe sous la marque **Premier Pas**, au même style que le site (Fraunces + Instrument Sans, fond blanc, couvertures illustrées). Format A5 gardé. Style dans `02-ebooks/_modele/style-premier-pas.css` (appliqué après `style.css`) ; le filtre `chapitre-numero.lua` met « Chapitre N » en pastille sans toucher au texte.
-- 16/12/2026 — Plan du **pack Coiffeur** validé (`02-ebooks/coiffeur/plan-du-pack.md`). Ebook 1 : ch. 1-3 validés (16/12/2026), ch. 4 rédigé.
+- 16/12/2026 — Plan du **pack Coiffeur** validé (`02-ebooks/coiffeur/plan-du-pack.md`). Ebook 1 : ch. 1-3 validés (16/12/2026), ch. 4-8 rédigés. Ebooks 2 (10 ch.) et 3 (8 ch.) rédigés le 16/12/2026 à la demande de Yassine (« fais tous les chapitres »), sans validation chapitre par chapitre. Les 3 ebooks sont assemblés en v0.9 dans `07-export/pdf/coiffeur-*`, à relire par Yassine puis valider par Brahim.
 
 ## Questions ouvertes (Partie J)
 
