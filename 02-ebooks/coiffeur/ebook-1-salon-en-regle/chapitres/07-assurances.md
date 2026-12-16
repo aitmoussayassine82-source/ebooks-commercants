@@ -49,7 +49,7 @@ Sofia a pris une **multirisque professionnelle** qui inclut la **RC pro**. Elle 
 | **Protection juridique** | Peut être incluse dans la multirisque. | Non |
 | **Perte d'exploitation** | Compense une partie du chiffre d'affaires perdu si tu dois fermer. Peut être incluse dans la multirisque. | Non |
 
-**Ton bail** ou ton **propriétaire** peuvent t'imposer une assurance pour le local. **[À VÉRIFIER]** : relis ton bail commercial.
+**Ton bail commercial** : relis-le avant de choisir ton assurance, et regarde s'il contient une clause sur l'assurance du local. Si oui, montre-la à ton assureur.
 
 ## Ce que tu dois faire
 

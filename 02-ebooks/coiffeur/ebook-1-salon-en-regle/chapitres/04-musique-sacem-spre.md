@@ -61,7 +61,7 @@ Elle fait sa déclaration en ligne **avant** d'installer l'enceinte. Elle a donc
 
 **Attention :**
 
-- ces tarifs sont ceux de **2024**. Vérifie le tarif de l'année sur le site de la Sacem avant de déclarer ;
+- ces tarifs sont ceux de **2024**. Sur le site de la Sacem, la page « Salon de coiffure » indique aujourd'hui un tarif **à partir de 221,56 € HT par an** (consultée le 16/12/2026). Fais ton devis en ligne pour connaître ton prix exact ;
 - si tu utilises **une télé et un autre appareil**, les deux forfaits Sacem **s'additionnent** ;
 - les **extras** du week-end comptent dans le nombre d'employés ;
 - après ta déclaration, tu reçois **2 factures** (Sacem et Spré) à payer sous **25 jours**.
@@ -75,7 +75,7 @@ Elle fait sa déclaration en ligne **avant** d'installer l'enceinte. Elle a donc
 - Compter tes **employés en contact avec les clientes**, extras compris.
 - Faire ta **déclaration préalable** à la Sacem, en ligne ou auprès de sa délégation régionale, **avant** de diffuser.
 - Payer les **2 factures** (Sacem et Spré) dans les **25 jours**.
-- Refaire une déclaration si tu **changes d'installation** ou si ton équipe grandit. **[À VÉRIFIER]** : comment la Sacem demande de signaler un changement.
+- Si tu **changes d'installation** ou si ton équipe grandit, mets à jour tes informations dans ton **espace client Sacem** (ou contacte la Sacem) : ton tarif dépend des appareils et du nombre d'employés.
 - Garder ton **contrat** et tes factures dans le classeur du salon.
 :::
 
@@ -119,4 +119,5 @@ Toutes ces petites démarches s'ajoutent les unes aux autres. Orion t'aide pour 
 - Diffuser de la musique dans un commerce (Sacem), partie « Salons de coiffure » — entreprendre.service-public.gouv.fr, fiche F3094 (vérifiée par le site le 12/08/2025, lue le 16/12/2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F3094
 - Coiffeur en salon (partie « Demander une autorisation pour diffuser de la musique ») — entreprendre.service-public.gouv.fr, fiche F39127 : https://entreprendre.service-public.gouv.fr/vosdroits/F39127
 - Sacem : demandes d'autorisation de diffusion de musique — entreprendre.service-public.gouv.fr : https://entreprendre.service-public.gouv.fr/vosdroits/R55115
+- Sacem — autorisation « Salon de coiffure » (consultée le 16/12/2026) : https://www.clients.sacem.fr/autorisations/salon-de-coiffure
 :::

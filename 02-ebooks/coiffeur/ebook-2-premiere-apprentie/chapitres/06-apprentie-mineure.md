@@ -40,7 +40,7 @@ Une jeune de 16 ou 17 ans est encore en croissance. Les journées debout, les ge
 | Repos par semaine | **2 jours consécutifs** |
 | Nuit | Interdite entre **22 h et 6 h** (entre **20 h et 6 h** avant 16 ans) |
 | Jour férié | **Pas de travail** |
-| Dimanche | Interdit, sauf dans certains secteurs. **[À VÉRIFIER]** si la coiffure en fait partie (a-verifier n° 47). |
+| Dimanche | **Interdit** en coiffure (la coiffure ne fait pas partie des secteurs autorisés pour les apprentis mineurs) |
 | Heures sup | Seulement à titre **exceptionnel** (5 h par semaine max), avec l'**accord de l'inspection du travail** et l'avis du **médecin du travail**. |
 
 **Le samedi chez Sofia** : Inès arrive à 9 h, pause déjeuner de 13 h 30 à 14 h, et part à 17 h 30. Ça fait **8 h** de travail, avec une pause après 4 h 30. Son repos : dimanche et lundi, le salon est fermé.
@@ -55,7 +55,7 @@ Une jeune de 16 ou 17 ans est encore en croissance. Les journées debout, les ge
 - Faire un **planning écrit** pour ton apprentie mineure.
 - Vérifier chaque jour : **8 h max**, **pause de 30 min** après 4 h 30.
 - Prévoir **2 jours de repos de suite** chaque semaine.
-- Ne pas la faire travailler **après 22 h**, ni un **jour férié**.
+- Ne pas la faire travailler **après 22 h**, ni un **jour férié**, ni le **dimanche**.
 - Compter les **heures de CFA** dans ses 35 h.
 - Noter ses heures **chaque jour** (chapitre 8).
 :::
@@ -98,4 +98,5 @@ Plannings, déclarations, contrat : Orion t'aide pour la **paperasse administrat
 
 - Contrat d'apprentissage (partie « Temps de travail ») — fiche F2918 (vérifiée par le site le 01/12/2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F2918
 - Repos quotidien du salarié — code.travail.gouv.fr : https://code.travail.gouv.fr/fiche-service-public/repos-quotidien-du-salarie
+- Code du travail R3164-1 (secteurs où un apprenti mineur peut travailler le dimanche) : https://code.travail.gouv.fr/code-du-travail/r3164-1
 :::

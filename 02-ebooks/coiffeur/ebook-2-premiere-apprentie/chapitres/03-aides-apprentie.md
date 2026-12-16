@@ -31,7 +31,7 @@ L'aide réduit fortement le coût de la 1re année. Mais **dès la 2e année**, 
 
 ## Pour ton salon
 
-Le **CAP** et le **BP** coiffure sont, en principe, des diplômes de niveau 3 et 4 : ils entrent dans l'aide de **5 000 €**. **[À VÉRIFIER]** le niveau exact sur la fiche du diplôme (France compétences) avant de compter dessus.
+Le **CAP Métiers de la coiffure** est de **niveau 3** et le **BP Coiffure** de **niveau 4** (fiches officielles de France compétences). Les deux sont donc dans l'aide de **5 000 €** (niveau 4 maximum).
 
 **Exemple** : Inès, 17 ans, commence un CAP chez Sofia.
 
@@ -42,13 +42,20 @@ Le **CAP** et le **BP** coiffure sont, en principe, des diplômes de niveau 3 et
 | Salaire minimum d'Inès (16-17 ans) | 27 % du Smic = **512,28 €** brut/mois | 39 % du Smic = **739,97 €** brut/mois |
 | Aide de l'État | jusqu'à **5 000 €** sur l'année | **aucune** |
 
-**Comment toucher l'aide ?** **[À VÉRIFIER]** : les étapes de la demande et du versement sont décrites sur la fiche F23556. Renseigne-toi aussi auprès de ton **OPCO** (l'organisme qui reçoit le contrat).
+**Comment toucher l'aide ?** Bonne nouvelle : **il n'y a pas de demande à faire**.
+
+1. Tu déclares l'embauche de ton apprentie dans la **DSN** (chapitre 9).
+2. Tu envoies le contrat à ton **OPCO** (chapitre 4).
+3. L'OPCO le transmet au ministère, qui le transmet à l'**Agence de services et de paiement (ASP)**. Tu es prévenue : cela vaut acceptation.
+4. L'aide est versée **automatiquement**, **chaque mois**, **avant** le paiement du salaire, pendant **12 mois maximum**.
+
+Si le contrat dure moins d'un an ou s'arrête avant sa date anniversaire, le 1er et le dernier mois sont calculés au prorata des jours travaillés.
 
 ## Ce que tu dois faire
 
 ::: checklist
 - Vérifier que ton salon a **moins de 250 salariés** (c'est presque toujours le cas).
-- Vérifier le **niveau** du diplôme préparé (CAP, BP…).
+- Vérifier le **niveau** du diplôme préparé (CAP = niveau 3, BP = niveau 4).
 - Lire la fiche **F23556** juste avant de signer : les montants changent souvent.
 - Faire ton budget sur **toute la durée** du contrat, pas seulement la 1re année.
 - Garder une copie du contrat et des échanges avec l'OPCO.
@@ -81,6 +88,8 @@ Demande d'aide, contrat, OPCO : Orion t'aide pour la **paperasse administrative*
 ::: source
 **Sources officielles**
 
-- Aides à l'embauche d'un apprenti — fiche F23556 : https://entreprendre.service-public.gouv.fr/vosdroits/F23556
+- Aides à l'embauche d'un apprenti — fiche F23556 (vérifiée par le site le 22/07/2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F23556
 - Contrat d'apprentissage (salaire) — fiche F2918 : https://entreprendre.service-public.gouv.fr/vosdroits/F2918
+- France compétences — CAP Métiers de la coiffure (RNCP39266, niveau 3) : https://www.francecompetences.fr/recherche/rncp/39266/
+- France compétences — BP Coiffure (RNCP38231, niveau 4) : https://www.francecompetences.fr/recherche/rncp/38231/
 :::

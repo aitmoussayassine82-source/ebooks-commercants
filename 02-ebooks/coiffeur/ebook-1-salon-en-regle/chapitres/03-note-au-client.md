@@ -59,7 +59,7 @@ Chaque fin d'année, elle range ses carnets pleins dans une boîte, avec l'anné
 | Le **mode de paiement** | Carte, espèces… |
 | La **signature** du salon et celle de la cliente | |
 
-**Tu es micro-entrepreneur ?** Tu es en général **sans TVA** (franchise en base). Dans ce cas, ta note n'affiche pas de TVA, et il faut écrire une mention à la place. **[À VÉRIFIER]** : la mention exacte à écrire, à confirmer avec la fiche officielle sur la franchise de TVA ou avec Orion.
+**Tu es en franchise de TVA ?** (c'est le cas de beaucoup de micro-entrepreneurs). Ta note n'affiche pas de TVA. À la place, tu dois écrire cette phrase exacte sur **chaque** note : **« TVA non applicable - article 293 B du CGI »**. Sans elle, tu risques un redressement en cas de contrôle fiscal.
 
 **Et le ticket de caisse ?** Depuis le 1er août 2023, il n'est imprimé **que si la cliente le demande**. Mais attention : le ticket de caisse **ne remplace pas** la note au-dessus de 25 €.
 
@@ -117,4 +117,5 @@ Tu ne retrouves pas ton numéro Siren, ou tu ne sais pas si tu es soumis à la T
 **Sources officielles**
 
 - Coiffeur en salon : conditions d'accès et d'exercice en France (partie « Remettre une note au client ») — entreprendre.service-public.gouv.fr, fiche F39127 (vérifiée par le site le 21/02/2026, lue le 16/12/2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F39127
+- Franchise en base de TVA (mention obligatoire) — fiche F21746 (vérifiée par le site le 01/01/2026) : https://entreprendre.service-public.gouv.fr/vosdroits/F21746
 :::

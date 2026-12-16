@@ -56,7 +56,7 @@ Sofia a son BP et 8 ans de métier : elle peut être maître d'apprentissage. Am
 - Remplir le **Cerfa 10103** (avec sa notice).
 - Faire signer : **toi**, l'**apprentie**, et ses **parents** si elle est mineure.
 - Faire la **DPAE** avant son 1er jour (chapitre 7).
-- Envoyer le contrat à l'**OPCO** au plus tard **5 jours ouvrables** après le début.
+- Envoyer le contrat à l'**OPCO** au plus tard **5 jours ouvrables** après le début. (La fiche sur les aides parle d'un délai de 6 mois pour l'aide, mais la règle du contrat, c'est 5 jours ouvrables : ne prends pas de risque.)
 - Vérifier qu'elle commence au **CFA** dans les **3 mois**.
 - Prévoir sa **visite médicale** (chapitre 7).
 :::

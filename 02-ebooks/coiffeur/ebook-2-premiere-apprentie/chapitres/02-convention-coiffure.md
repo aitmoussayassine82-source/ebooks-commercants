@@ -44,7 +44,21 @@ Le Code du travail fixe les règles pour tout le monde. La convention collective
 | **Salaires** | **4 grilles** de salaires minimum (technique, esthétique-cosmétique, non technique, administrative). |
 | **Prime** | Une **prime d'ancienneté** est prévue. |
 
-**Les montants exacts des salaires** et de la prime d'ancienneté changent avec les accords. **[À VÉRIFIER]** : consulte la grille à jour sur code.travail.gouv.fr avant chaque embauche.
+**La grille des coiffeuses (filière technique)**, salaire brut minimum par mois pour 35 h (code.travail.gouv.fr, page mise à jour le 27/11/2026) :
+
+| Niveau | Emploi | Minimum brut / mois |
+|----|------|----|
+| 1 (échelons 1 à 3) | Coiffeuse débutante, coiffeuse, coiffeuse confirmée | **1 897,35 €** (Smic) |
+| 2, échelon 1 | Coiffeuse qualifiée, technicienne | **1 897,35 €** (Smic) |
+| 2, échelon 2 | Coiffeuse hautement qualifiée, technicienne qualifiée | **1 944 €** |
+| 2, échelon 3 | Coiffeuse très hautement qualifiée, assistante manager | **2 055 €** |
+| 3, échelon 1 | Manager | **2 183 €** |
+
+Quand le minimum de la grille est plus bas que le Smic, c'est le **Smic** qui s'applique. À temps partiel, le minimum se calcule au prorata des heures.
+
+**La prime d'ancienneté** (à partir de 5 ans dans le salon), par mois : **36 €** dès 5 ans, **49 €** dès 7 ans, **64 €** dès 9 ans, **82 €** dès 12 ans, **99 €** dès 15 ans, **117 €** dès 20 ans. Elle doit être sur une **ligne à part** de la fiche de paie. À temps partiel, elle est au prorata.
+
+Ces montants changent avec les accords de la branche : revérifie la page officielle avant chaque embauche.
 
 Sofia a enregistré la page de la convention dans ses favoris. Avant d'embaucher, elle a regardé la grille « technique » pour connaître le salaire minimum d'Amel.
 
@@ -100,4 +114,6 @@ Grille de salaires, primes, fiches de paie : Orion t'aide pour la **paperasse ad
 - Convention collective 2596 — code.travail.gouv.fr : https://code.travail.gouv.fr/convention-collective/2596-coiffure-et-professions-connexes
 - Heures supplémentaires (2596) : https://code.travail.gouv.fr/contribution/2596-heures-supplementaires
 - Fiche de paie — fiche F559 : https://entreprendre.service-public.gouv.fr/vosdroits/F559
+- Salaire minimum (2596), mis à jour le 27/11/2026 : https://code.travail.gouv.fr/contribution/2596-quel-est-le-salaire-minimum
+- Prime d'ancienneté (2596) : https://code.travail.gouv.fr/contribution/2596-quand-le-salarie-a-t-il-droit-a-une-prime-danciennete-quel-est-son-montant
 :::
