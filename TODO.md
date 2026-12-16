@@ -104,6 +104,16 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [x] 🔴 Ebook 2 — Ta première apprentie sans galère : 10 chapitres rédigés, assemblé en v0.9
 - [x] 🔴 Ebook 3 — Document unique et santé au salon : 8 chapitres rédigés, assemblé en v0.9
 - [ ] 🔴 Relecture par Yassine des chapitres non validés (ebook 1 ch. 4-8, ebooks 2 et 3)
-- [ ] 🔴 Régler les points `a-verifier.md` n° 36 à 47
+- [x] 🔴 Régler les points `a-verifier.md` n° 36 à 47 : 9 sur 12 réglés le 16/12/2026 (C31-C38)
+- [ ] 🔴 Yassine : envoyer les questions CMA (n° 36) et mairie (n° 44) → `00-strategie/demande-cma-mairie-coiffeur.md`
+- [ ] 🟢 Revérifier F23556 en janvier 2027 (n° 38, aide exceptionnelle)
 - [ ] 🔴 Validation par Brahim avant toute vente
 - [ ] 🟡 Fichiers Excel du pack Coiffeur (si on garde le même principe que le Snack)
+
+## Marque Premier Pas et réseaux (16/12/2026)
+- [x] Logo : 4 pistes, choix de la piste B « en rond » (pastille + badge) → `00-strategie/logo/final/`, envoyé au Drive
+- [ ] 🔴 Yassine : retoucher le logo et renvoyer la version finale → puis le poser sur le site, les couvertures (Snack + Coiffeur), l'icône du site, et refaire les PDF
+- [x] 3 posts de lancement (bienvenue, services, comment ça marche) → `08-lancement/posts-lancement/` (visuels d'essai)
+- [x] 3 posts conseils Coiffeur → `08-lancement/posts-exemples/` (visuels d'essai)
+- [ ] 🟠 Fixer le prix du pack (site de démo 29 € / décision du 11/12 à 39 €) avant tout post avec un prix
+- [ ] 🟠 Demander à Brahim si on peut citer Orion comme partenaire dans les posts

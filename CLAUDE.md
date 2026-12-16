@@ -62,6 +62,8 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 16/12/2026 — Changement : le pack Snack passe sous la marque **Premier Pas**, au même style que le site (Fraunces + Instrument Sans, fond blanc, couvertures illustrées). Format A5 gardé. Style dans `02-ebooks/_modele/style-premier-pas.css` (appliqué après `style.css`) ; le filtre `chapitre-numero.lua` met « Chapitre N » en pastille sans toucher au texte.
 - 16/12/2026 — Plan du **pack Coiffeur** validé (`02-ebooks/coiffeur/plan-du-pack.md`). Ebook 1 : ch. 1-3 validés (16/12/2026), ch. 4-8 rédigés. Ebooks 2 (10 ch.) et 3 (8 ch.) rédigés le 16/12/2026 à la demande de Yassine (« fais tous les chapitres »), sans validation chapitre par chapitre. Les 3 ebooks sont assemblés en v0.9 dans `07-export/pdf/coiffeur-*`, à relire par Yassine puis valider par Brahim.
 
+- 16/12/2026 — Logo : piste B « en rond » choisie par Yassine (`00-strategie/logo/final/`). Yassine la retouche et renvoie la version finale avant de la poser partout. 3 posts de lancement et 3 posts conseils faits pour visualiser (`08-lancement/`), rien de publié.
+
 ## Questions ouvertes (Partie J)
 
 ~~Tutoiement~~ (fait) · ~~plateforme~~ (Systeme.io) · nom de la collection et marque · couleurs/charte · statut pour encaisser · contrepartie Orion · relecteur réglementaire · testeurs · date de lancement · temps disponible par jour.
