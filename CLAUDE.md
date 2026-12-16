@@ -59,6 +59,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 11/12/2026 — Dans les ebooks : uniquement les règles ✅ de `sources-officielles.md`.
 - 11/12/2026 — Chaque chapitre : partie « Pourquoi c'est important » + schéma SVG si utile (demande de Yassine).
 - 11/12/2026 — Livrables en plus : **version PowerPoint** de chaque ebook (proposé). DUERP Excel → lien vers l'outil officiel **OiRA** ; Excel paie/heures/congés → « sinon, Orion » (lien suivi).
+- 16/12/2026 — Le pack Snack **garde son style actuel** (A5, Inter). Le nouveau style (Fraunces + Instrument Sans, fond blanc, illustrations) reste réservé à Premier Pas.
 
 ## Questions ouvertes (Partie J)
 
