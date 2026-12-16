@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 224" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C12 -->
+  <rect width="440" height="224" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les 4 grands risques d'un salon</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="70" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="61" font-weight="700" font-size="13">Dos, épaules, poignets</text>
+    <text x="22" y="79">debout, bras levés,</text>
+    <text x="22" y="95">gestes répétés</text>
+    <rect x="225" y="40" width="205" height="70" rx="10" fill="#ffe5db"/>
+    <text x="237" y="61" font-weight="700" font-size="13">Allergies</text>
+    <text x="237" y="79">couleurs, décolorations,</text>
+    <text x="237" y="95">shampoings, sprays</text>
+    <rect x="10" y="120" width="205" height="70" rx="10" fill="#fff4c9"/>
+    <text x="22" y="141" font-weight="700" font-size="13">Chutes</text>
+    <text x="22" y="159">eau, cheveux, marches,</text>
+    <text x="22" y="175">passages encombrés</text>
+    <rect x="225" y="120" width="205" height="70" rx="10" fill="#ece8fb"/>
+    <text x="237" y="141" font-weight="700" font-size="13">Stress</text>
+    <text x="237" y="159">longues journées,</text>
+    <text x="237" y="175">clientes difficiles</text>
+
+    <text x="10" y="216" font-size="10" fill="#8c8a84">Source : INRS, Coiffure — les risques du métier</text>
+  </g>
+</svg>

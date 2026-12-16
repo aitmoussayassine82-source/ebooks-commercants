@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 176" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- D12 -->
+  <rect width="440" height="176" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Une ligne de document unique</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="44" width="66" height="30" rx="6" fill="#e2ecfd"/>
+    <text x="16" y="64" font-size="11" font-weight="700" fill="#17171a" text-anchor="start">Zone</text>
+    <rect x="10" y="78" width="66" height="40" rx="6" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="16" y="102" font-size="11" fill="#17171a" text-anchor="start">Coin couleur</text>
+    <rect x="80" y="44" width="76" height="30" rx="6" fill="#ffe5db"/>
+    <text x="86" y="64" font-size="11" font-weight="700" fill="#17171a" text-anchor="start">Risque</text>
+    <rect x="80" y="78" width="76" height="40" rx="6" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="86" y="102" font-size="11" fill="#17171a" text-anchor="start">Allergie</text>
+    <rect x="160" y="44" width="76" height="30" rx="6" fill="#fff4c9"/>
+    <text x="166" y="64" font-size="11" font-weight="700" fill="#17171a" text-anchor="start">Déjà en place</text>
+    <rect x="160" y="78" width="76" height="40" rx="6" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="166" y="102" font-size="11" fill="#17171a" text-anchor="start">Gants</text>
+    <rect x="240" y="44" width="116" height="30" rx="6" fill="#dcf2e3"/>
+    <text x="246" y="64" font-size="11" font-weight="700" fill="#17171a" text-anchor="start">Action</text>
+    <rect x="240" y="78" width="116" height="40" rx="6" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="246" y="102" font-size="11" fill="#17171a" text-anchor="start">Hotte + aération</text>
+    <rect x="360" y="44" width="36" height="30" rx="6" fill="#ece8fb"/>
+    <text x="366" y="64" font-size="11" font-weight="700" fill="#17171a" text-anchor="start">Prio.</text>
+    <rect x="360" y="78" width="36" height="40" rx="6" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="366" y="102" font-size="11" fill="#17171a" text-anchor="start">1</text>
+    <text x="10" y="146" font-size="12" fill="#5f5d58" text-anchor="start">Puis dans le plan d'action : qui s'en occupe, pour quand, fait le…</text>
+
+    <text x="10" y="168" font-size="10" fill="#8c8a84">Exemple inventé · méthode : INRS, document unique</text>
+  </g>
+</svg>

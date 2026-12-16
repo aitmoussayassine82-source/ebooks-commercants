@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 234" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C29, D16 -->
+  <rect width="440" height="234" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les bons réglages au salon</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="70" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="61" font-weight="700" font-size="13">Bac réglable</text>
+    <text x="22" y="79">pour ne pas se pencher</text>
+    <text x="22" y="95">au shampoing</text>
+    <rect x="225" y="40" width="205" height="70" rx="10" fill="#fff4c9"/>
+    <text x="237" y="61" font-weight="700" font-size="13">Fauteuil réglable</text>
+    <text x="237" y="79">hauteur adaptée</text>
+    <text x="237" y="95">à chaque coiffeuse</text>
+    <rect x="10" y="120" width="205" height="70" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="141" font-weight="700" font-size="13">Tabouret à roulettes</text>
+    <text x="22" y="159">réglable, pour</text>
+    <text x="22" y="175">les coupes longues</text>
+    <rect x="225" y="120" width="205" height="70" rx="10" fill="#ece8fb"/>
+    <text x="237" y="141" font-weight="700" font-size="13">Outils légers</text>
+    <text x="237" y="159">faciles à manier,</text>
+    <text x="237" y="175">bien entretenus</text>
+    <text x="10" y="206" font-size="12" fill="#5f5d58" text-anchor="start">+ un siège à disposition et une pause de 20 min dès 6 h de travail.</text>
+
+    <text x="10" y="226" font-size="10" fill="#8c8a84">Sources : INRS (coiffure) · Code du travail R4225-5</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 224" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C29 -->
+  <rect width="440" height="224" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Moins de stress au salon</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="70" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="61" font-weight="700" font-size="13">Organiser</text>
+    <text x="22" y="79">temps réalistes</text>
+    <text x="22" y="95">dans l'agenda</text>
+    <rect x="225" y="40" width="205" height="70" rx="10" fill="#fff4c9"/>
+    <text x="237" y="61" font-weight="700" font-size="13">Équilibrer</text>
+    <text x="237" y="79">charge de travail</text>
+    <text x="237" y="95">et moyens</text>
+    <rect x="10" y="120" width="205" height="70" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="141" font-weight="700" font-size="13">Pauses</text>
+    <text x="22" y="159">respectées,</text>
+    <text x="22" y="175">même les jours de rush</text>
+    <rect x="225" y="120" width="205" height="70" rx="10" fill="#ece8fb"/>
+    <text x="237" y="141" font-weight="700" font-size="13">Former</text>
+    <text x="237" y="159">à la gestion des</text>
+    <text x="237" y="175">clientes mécontentes</text>
+
+    <text x="10" y="216" font-size="10" fill="#8c8a84">Source : INRS, Coiffure — passez à l'action</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 224" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- D1-D3 -->
+  <rect width="440" height="224" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Le document unique en 4 points</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="205" height="70" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="61" font-weight="700" font-size="13">Obligatoire</text>
+    <text x="22" y="79">dès la 1re salariée</text>
+    <text x="22" y="95">(apprentie comprise)</text>
+    <rect x="225" y="40" width="205" height="70" rx="10" fill="#fff4c9"/>
+    <text x="237" y="61" font-weight="700" font-size="13">Contenu</text>
+    <text x="237" y="79">risques par zone</text>
+    <text x="237" y="95">+ actions de prévention</text>
+    <rect x="10" y="120" width="205" height="70" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="141" font-weight="700" font-size="13">Mise à jour</text>
+    <text x="22" y="159">à chaque changement</text>
+    <text x="22" y="175">au salon</text>
+    <rect x="225" y="120" width="205" height="70" rx="10" fill="#ece8fb"/>
+    <text x="237" y="141" font-weight="700" font-size="13">Conservation</text>
+    <text x="237" y="159">40 ans + avis affiché</text>
+    <text x="237" y="175">pour le consulter</text>
+
+    <text x="10" y="216" font-size="10" fill="#8c8a84">Sources : service-public.gouv.fr F35360 · Code du travail R4121-1 à R4121-4</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 262" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C29 -->
+  <rect width="440" height="262" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les 5 réflexes contre les chutes</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="420" height="34" rx="10" fill="#e2ecfd"/>
+    <text x="22" y="62" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">1. Balayer</text>
+    <text x="150" y="62" font-size="12" fill="#17171a" text-anchor="start">après chaque coupe</text>
+    <rect x="10" y="80" width="420" height="34" rx="10" fill="#fff4c9"/>
+    <text x="22" y="102" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">2. Essuyer</text>
+    <text x="150" y="102" font-size="12" fill="#17171a" text-anchor="start">l'eau tout de suite</text>
+    <rect x="10" y="120" width="420" height="34" rx="10" fill="#dcf2e3"/>
+    <text x="22" y="142" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">3. Dégager</text>
+    <text x="150" y="142" font-size="12" fill="#17171a" text-anchor="start">câbles et cartons</text>
+    <rect x="10" y="160" width="420" height="34" rx="10" fill="#ffe5db"/>
+    <text x="22" y="182" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">4. Signaler</text>
+    <text x="150" y="182" font-size="12" fill="#17171a" text-anchor="start">marches et dénivelés</text>
+    <rect x="10" y="200" width="420" height="34" rx="10" fill="#ece8fb"/>
+    <text x="22" y="222" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">5. Chaussures</text>
+    <text x="150" y="222" font-size="12" fill="#17171a" text-anchor="start">fermées, non glissantes, talon &lt; 3 cm</text>
+
+    <text x="10" y="254" font-size="10" fill="#8c8a84">Source : INRS, Coiffure — passez à l'action</text>
+  </g>
+</svg>

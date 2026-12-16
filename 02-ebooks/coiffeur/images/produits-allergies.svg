@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 282" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C29, D17, D18 -->
+  <rect width="440" height="282" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Se protéger des produits, dans l'ordre</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="420" height="38" rx="10" fill="#e2ecfd"/>
+    <text x="30" y="65" font-size="15" font-weight="700" fill="#17171a" text-anchor="middle">1</text>
+    <text x="52" y="57" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Produit moins dangereux</text>
+    <text x="52" y="72" font-size="11" fill="#5f5d58" text-anchor="start">quand c'est possible</text>
+    <rect x="10" y="84" width="420" height="38" rx="10" fill="#fff4c9"/>
+    <text x="30" y="109" font-size="15" font-weight="700" fill="#17171a" text-anchor="middle">2</text>
+    <text x="52" y="101" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Coin dédié + hotte</text>
+    <text x="52" y="116" font-size="11" fill="#5f5d58" text-anchor="start">pour préparer les produits</text>
+    <rect x="10" y="128" width="420" height="38" rx="10" fill="#dcf2e3"/>
+    <text x="30" y="153" font-size="15" font-weight="700" fill="#17171a" text-anchor="middle">3</text>
+    <text x="52" y="145" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Aérer</text>
+    <text x="52" y="160" font-size="11" fill="#5f5d58" text-anchor="start">renouveler l'air du salon</text>
+    <rect x="10" y="172" width="420" height="38" rx="10" fill="#ffe5db"/>
+    <text x="30" y="197" font-size="15" font-weight="700" fill="#17171a" text-anchor="middle">4</text>
+    <text x="52" y="189" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Gants adaptés</text>
+    <text x="52" y="204" font-size="11" fill="#5f5d58" text-anchor="start">fournis gratuitement, portés</text>
+    <rect x="10" y="216" width="420" height="38" rx="10" fill="#ece8fb"/>
+    <text x="30" y="241" font-size="15" font-weight="700" fill="#17171a" text-anchor="middle">5</text>
+    <text x="52" y="233" font-size="13" font-weight="700" fill="#17171a" text-anchor="start">Former et informer</text>
+    <text x="52" y="248" font-size="11" fill="#5f5d58" text-anchor="start">fiches de données de sécurité</text>
+
+    <text x="10" y="274" font-size="10" fill="#8c8a84">Sources : INRS (coiffure) · Code du travail R4412-38, R4321-4</text>
+  </g>
+</svg>

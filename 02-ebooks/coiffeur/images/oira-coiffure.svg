@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- C13, D12 -->
+  <rect width="440" height="210" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les étapes avec OiRA Coiffure</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="44" width="78" height="80" rx="10" fill="#e2ecfd"/>
+    <text x="49" y="70" font-size="16" font-weight="700" fill="#17171a" text-anchor="middle">1</text>
+    <text x="49" y="94" font-size="11" font-weight="700" fill="#17171a" text-anchor="middle">Préparer</text>
+    <text x="49" y="112" font-size="9" fill="#5f5d58" text-anchor="middle">zones + équipe</text>
+    <rect x="96" y="44" width="78" height="80" rx="10" fill="#fff4c9"/>
+    <text x="135" y="70" font-size="16" font-weight="700" fill="#17171a" text-anchor="middle">2</text>
+    <text x="135" y="94" font-size="11" font-weight="700" fill="#17171a" text-anchor="middle">Identifier</text>
+    <text x="135" y="112" font-size="9" fill="#5f5d58" text-anchor="middle">les risques</text>
+    <rect x="182" y="44" width="78" height="80" rx="10" fill="#dcf2e3"/>
+    <text x="221" y="70" font-size="16" font-weight="700" fill="#17171a" text-anchor="middle">3</text>
+    <text x="221" y="94" font-size="11" font-weight="700" fill="#17171a" text-anchor="middle">Évaluer</text>
+    <text x="221" y="112" font-size="9" fill="#5f5d58" text-anchor="middle">fréquence, gravité</text>
+    <rect x="268" y="44" width="78" height="80" rx="10" fill="#ffe5db"/>
+    <text x="307" y="70" font-size="16" font-weight="700" fill="#17171a" text-anchor="middle">4</text>
+    <text x="307" y="94" font-size="11" font-weight="700" fill="#17171a" text-anchor="middle">Agir</text>
+    <text x="307" y="112" font-size="9" fill="#5f5d58" text-anchor="middle">quoi, qui, quand</text>
+    <rect x="354" y="44" width="78" height="80" rx="10" fill="#ece8fb"/>
+    <text x="393" y="70" font-size="16" font-weight="700" fill="#17171a" text-anchor="middle">5</text>
+    <text x="393" y="94" font-size="11" font-weight="700" fill="#17171a" text-anchor="middle">Enregistrer</text>
+    <text x="393" y="112" font-size="9" fill="#5f5d58" text-anchor="middle">ton document unique</text>
+    <rect x="10" y="138" width="420" height="44" rx="10" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="22" y="159" font-weight="700" font-size="13">OiRA Coiffure : gratuit, INRS + Assurance Maladie</text>
+
+    <text x="10" y="202" font-size="10" fill="#8c8a84">Sources : INRS, Coiffure — des solutions pour agir · méthode DUERP</text>
+  </g>
+</svg>
