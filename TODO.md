@@ -64,7 +64,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 ## Phase 5 — Excel Snack
 - [ ] 🟠 Affiche A4 « Quand se laver les mains ? » (promise au ch. 5 de l'ebook 1)
 - [x] 🔴 `commun.py` + fichier 1 `01-releves-temperatures.xlsx` (17/12/2026) — à valider par Yassine
-- [ ] 🔴 Fichiers 2 à 8 (même style que le fichier 1)
+- [x] Fichiers 2 à 8 faits le 17/12/2026 (`03-excel/sortie/snack/`, scripts dans `03-excel/scripts/`) — 0 erreur de formule, testés — **à valider par Yassine**
+- [ ] 🟠 Ebooks Snack : remplacer « Chaque fichier a 3 onglets : Mode d'emploi, À remplir, Exemple rempli » (page « Comment utiliser », 3 ebooks) et les mentions « onglet À remplir » du fichier 08 (ebook 1 ch. 1, 2, 3) par les vrais noms d'onglets — à faire avec la pose du logo final
+- [ ] 🟡 Fichiers 05, 06, 08 : encadré Orion à faire valider par Brahim (texte de `00-strategie/lien-orion.md`)
 - [ ] 🟠 Refaire le PDF de l'ebook 1 Snack (ch. 6 mis à jour pour le fichier 1) — à faire avec la pose du logo final
 - [ ] 🔴 `tests_formules.py` sans erreur
 
