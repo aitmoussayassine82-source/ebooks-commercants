@@ -63,7 +63,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 
 ## Phase 5 — Excel Snack
 - [ ] 🟠 Affiche A4 « Quand se laver les mains ? » (promise au ch. 5 de l'ebook 1)
-- [ ] 🔴 `commun.py`, `generer_snack.py`, 8 fichiers
+- [x] 🔴 `commun.py` + fichier 1 `01-releves-temperatures.xlsx` (17/12/2026) — à valider par Yassine
+- [ ] 🔴 Fichiers 2 à 8 (même style que le fichier 1)
+- [ ] 🟠 Refaire le PDF de l'ebook 1 Snack (ch. 6 mis à jour pour le fichier 1) — à faire avec la pose du logo final
 - [ ] 🔴 `tests_formules.py` sans erreur
 
 ## Phase 6 — Gratuit

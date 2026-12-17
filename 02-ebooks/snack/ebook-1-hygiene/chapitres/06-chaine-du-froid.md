@@ -91,7 +91,7 @@ Et pour un plat gardé **au chaud** avant de le servir : **+63 °C minimum**.
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>01-releves-temperatures.xlsx</strong>, onglet « À remplir ». Tu notes la température, et la case devient <strong>rouge</strong> toute seule si elle dépasse la limite. Une colonne est prévue pour noter ce que tu as fait.</div>
+<div class="fichier">📂 <strong>01-releves-temperatures.xlsx</strong>. Dans l'onglet « Mes frigos », tu choisis ce que contient chaque frigo : la limite se met toute seule. Puis, dans l'onglet du mois, tu notes la température, et la case devient <strong>rouge</strong> toute seule si elle dépasse la limite. Une colonne est prévue pour noter ce que tu as fait. Un onglet « Refroidissement » t'aide aussi pour les produits cuits à l'avance.</div>
 
 ## Les erreurs fréquentes
 
