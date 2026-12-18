@@ -65,3 +65,19 @@ Aucune règle sans source officielle. En cas de doute : `[À VÉRIFIER]`.
 ```bash
 bash 07-export/scripts/assembler-ebook.sh 02-ebooks/snack/ebook-1-hygiene 07-export/pdf/snack-ebook-1-hygiene-v0.9.pdf
 ```
+
+## Version PowerPoint des ebooks (Phase 8)
+
+Le script lit les chapitres Markdown et fait un PowerPoint au style Premier Pas (notes de l'orateur = voix off).
+Besoin de : `npm install pptxgenjs sharp react react-dom react-icons` dans un dossier à part (pas dans le dépôt).
+
+```bash
+NODE_PATH=<dossier>/node_modules node 07-export/scripts/generer-pptx.js 02-ebooks/snack/ebook-1-hygiene 07-export/pptx/snack-ebook-1-hygiene.pptx e1-fin
+```
+
+## Check-lists gratuites (Phase 6)
+
+```bash
+python3 04-gratuit/scripts/generer_checklists.py
+node 04-gratuit/scripts/rendu_pdf.js 04-gratuit/checklist-papiers.html 04-gratuit/checklist-papiers.pdf /tmp/apercu
+```

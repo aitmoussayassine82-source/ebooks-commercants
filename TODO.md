@@ -82,12 +82,13 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] 🔴 Régler : statut pour encaisser, TVA, droit de rétractation → questions prêtes dans `06-legal/questions-comptable.md` (à poser au comptable / Orion)
 - [ ] 🔴 Remplir les [À REMPLIR] (identité, hébergeur, médiateur) une fois le statut choisi
 - [ ] 🟠 Lire L221-28 dans un navigateur (Légifrance bloque la lecture automatique) : a-verifier #50
-- [ ] 🟠 Poser l'avertissement final dans les ebooks (remplace le texte provisoire de `00-debut.md`), les Excel et les check-lists, et la licence à la fin des ebooks
+- [x] 🟠 Avertissement final + licence dans les 6 ebooks (18/12/2026)
+- [ ] 🟠 Aligner l'avertissement court dans l'onglet « Mode d'emploi » des Excel
 
 ## Phase 8 — Export
-- [ ] 🟠 Script Markdown → PDF (couverture, sommaire cliquable, numéros de page)
-- [ ] 🟠 Dimensions + textes pour les couvertures Canva
-- [ ] 🟠 Version PowerPoint de chaque ebook (script pptxgenjs, schémas en PNG, notes = voix off)
+- [x] 🟠 Script Markdown → PDF (couverture, sommaire cliquable, numéros de page) — existait déjà ; 6 PDF refaits le 18/12/2026 avec l'avertissement final et la licence
+- [x] 🟠 Dimensions + textes pour les couvertures Canva — `07-export/couvertures-canva.md` + couvertures PNG dans `07-export/couvertures/` (18/12/2026)
+- [x] 🟠 Version PowerPoint de chaque ebook (script pptxgenjs, schémas en PNG, notes = voix off) — 6 fichiers dans `07-export/pptx/` (18/12/2026), à valider par Yassine
 
 ## Phase 9 — Vente
 - [ ] 🟠 Page de vente, fiche produit, FAQ

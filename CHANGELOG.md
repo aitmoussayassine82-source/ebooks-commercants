@@ -2,6 +2,15 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.25.0] — 18/12/2026 — Export (Phase 8)
+
+### Ajouté
+- `07-export/scripts/generer-pptx.js` : version PowerPoint d'un ebook à partir des chapitres (intercalaires, règle en 3 phrases, schémas, check-lists, erreurs, sources ; notes = voix off). 6 PowerPoint dans `07-export/pptx/`.
+- `07-export/couvertures/` (6 couvertures PNG) et `07-export/couvertures-canva.md` (formats, couleurs, textes).
+
+### Modifié
+- Avertissement final et licence d'utilisation dans les 6 ebooks ; 6 PDF refaits.
+
 ## [0.24.0] — 18/12/2026 — Textes légaux (Phase 7, brouillons)
 
 ### Ajouté
