@@ -2,6 +2,12 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.24.0] — 18/12/2026 — Textes légaux (Phase 7, brouillons)
+
+### Ajouté
+- `06-legal/` : avertissement (version longue et courte), licence d'utilisation (1 établissement), mentions légales, CGV (contenus numériques, case de renoncement à la rétractation), RGPD (règles internes + politique de confidentialité), questions pour le comptable.
+- Sources L1 à L11 (service-public, CNIL, franchise TVA, plafonds micro). a-verifier #50 à #61.
+
 ## [0.23.0] — 18/12/2026 — Les 2 check-lists gratuites (Phase 6)
 
 ### Ajouté

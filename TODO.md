@@ -78,8 +78,11 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] Brahim valide les encadrés Orion des 2 check-lists
 
 ## Phase 7 — Légal
-- [ ] 🔴 Avertissement, CGV, mentions légales, RGPD, licence
-- [ ] 🔴 Régler : statut pour encaisser, TVA, droit de rétractation (avec comptable / Orion)
+- [x] 🔴 Avertissement, CGV, mentions légales, RGPD, licence — brouillons v0.9 dans `06-legal/` (18/12/2026), à relire par Yassine, Brahim et si possible un juriste
+- [ ] 🔴 Régler : statut pour encaisser, TVA, droit de rétractation → questions prêtes dans `06-legal/questions-comptable.md` (à poser au comptable / Orion)
+- [ ] 🔴 Remplir les [À REMPLIR] (identité, hébergeur, médiateur) une fois le statut choisi
+- [ ] 🟠 Lire L221-28 dans un navigateur (Légifrance bloque la lecture automatique) : a-verifier #50
+- [ ] 🟠 Poser l'avertissement final dans les ebooks (remplace le texte provisoire de `00-debut.md`), les Excel et les check-lists, et la licence à la fin des ebooks
 
 ## Phase 8 — Export
 - [ ] 🟠 Script Markdown → PDF (couverture, sommaire cliquable, numéros de page)

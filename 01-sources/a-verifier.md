@@ -53,3 +53,15 @@ Chaque fois qu'un `[À VÉRIFIER]` apparaît dans un fichier, on ajoute une lign
 | 47 | Coiffeur : dimanche et apprentie mineure | Pack Coiffeur, ebook 2, ch. 6 | La coiffure fait-elle partie des secteurs où un apprenti mineur peut travailler le dimanche ? (F2918 : « sauf certains secteurs »). | ✅ Réglé le 16/12/2026 : la coiffure n'est pas dans la liste R3164-1 → dimanche interdit pour l'apprentie mineure (C37). |
 | 48 | Check-list PAPIERS : micro-entrepreneur | Check-list PAPIERS | La fiche F10029 renvoie les micro-entrepreneurs vers une page à part (N31383), pas encore lue. La check-list dit seulement « certaines règles sont différentes ». Lire N31383 et compléter si besoin. | Ouvert |
 | 49 | Check-list PAPIERS : fraîcheur de F10029 | Check-list PAPIERS | La page F10029 est « vérifiée le 01/07/2024 ». Revoir la page avant la mise en ligne. | Ouvert |
+| 50 | Rétractation et téléchargement | CGV art. 6 | Lire L221-28 (Légifrance, dans un navigateur) : accord « préalable exprès » ? renoncement « exprès » ? confirmation dans l'email de commande (L221-13) ? Recopier le texte exact de la case à cocher. | Ouvert |
+| 51 | Rétractation en ligne (19/06/2026) | CGV art. 6 | La fonction « se rétracter en ligne » (F23455) s'applique-t-elle quand la rétractation est exclue (téléchargement) ? | Ouvert |
+| 52 | Garantie légale de conformité du contenu numérique | CGV art. 8 | Texte officiel à recopier (durée, ce qui est couvert). | Ouvert |
+| 53 | Médiateur de la consommation | CGV art. 9 | Choisir un médiateur référencé (liste CECMC sur economie.gouv.fr), comparer les prix. | Ouvert |
+| 54 | Accessibilité du site | Mentions légales | F37351 cite une obligation d'accessibilité depuis le 28/06/2025 : concerne-t-elle une très petite entreprise ? | Ouvert |
+| 55 | Tribunal compétent | CGV art. 12 | Clause à faire écrire par un juriste. | Ouvert |
+| 56 | Contenu gratuit contre email | RGPD, page check-list | Rien de précis trouvé sur la CNIL. On envoie la check-list même sans inscription aux emails (choix prudent). Lire la page CNIL « consentement ». | Ouvert |
+| 57 | Durée de conservation des prospects | RGPD | 3 ans après le dernier contact = choix Premier Pas. Confirmer avec le guide CNIL des durées de conservation. | Ouvert |
+| 58 | Registre des traitements | RGPD | Obligatoire pour une très petite structure qui fait de l'emailing ? Page CNIL à lire. | Ouvert |
+| 59 | Ebook = vente ou service ? | Questions comptable | Classement micro-entreprise (vente de marchandises ou prestation) pour des fichiers téléchargés. Demander au comptable / BOFiP. | Ouvert |
+| 60 | Taux de TVA d'un ebook et d'un pack | Questions comptable | 5,5 % pour un livre numérique ? 20 % pour un pack avec Excel ? Rien trouvé sur une page officielle lue. | Ouvert |
+| 61 | Ventes dans l'UE (OSS) | Questions comptable | Seuil de 10 000 € et guichet OSS : relire F33340 en entier. | Ouvert |
