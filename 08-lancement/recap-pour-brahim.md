@@ -15,9 +15,9 @@
 
 | # | Quoi | Fichier | Taille | Priorité |
 |---|---|---|---|---|
-| 1 | Ebook 1 — Le contrôle d'hygiène | `07-export/pdf/snack-ebook-1-hygiene-v0.9.pdf` | 12 ch., 59 p. | 🔴 |
+| 1 | Ebook 1 — Le contrôle d'hygiène | `07-export/pdf/snack-ebook-1-hygiene-v0.9.pdf` | 12 ch., 90 p. | 🔴 |
 | 2 | Ebook 2 — Ton premier salarié | `07-export/pdf/snack-ebook-2-premier-salarie-v0.9.pdf` | 12 ch., 74 p. | 🔴 (c'est là qu'est Orion) |
-| 3 | Ebook 3 — Le document unique | `07-export/pdf/snack-ebook-3-document-unique-v0.9.pdf` | 9 ch., 44 p. | 🔴 |
+| 3 | Ebook 3 — Le document unique | `07-export/pdf/snack-ebook-3-document-unique-v0.9.pdf` | 9 ch., 58 p. | 🔴 |
 | 4 | 8 fichiers Excel | `03-excel/sortie/snack/` | 8 fichiers | 🟠 |
 | 5 | 2 check-lists gratuites | `04-gratuit/*.pdf` | 2 × 2 p. | 🟠 |
 | 6 | Affiche « lavage des mains » | `02-ebooks/snack/affiches/affiche-lavage-mains.pdf` | 1 p. | 🟡 |
