@@ -2,6 +2,13 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.26.0] — 18/12/2026 — Pack Restaurant : sources et plan
+
+### Ajouté
+- `01-sources/sources-officielles.md` : partie « Pack Restaurant » (R1-R17 hygiène/affichages/licence, RS1-RS22 convention HCR 1979, RD1-RD18 sécurité/DUERP), vérifiée le 18/12/2026.
+- `01-sources/a-verifier.md` : points n° 62 à 81 (dont n° 69 : panneau « espace sans tabac » à corriger dans le pack Snack).
+- `02-ebooks/restaurant/plan-du-pack.md` : plan des 3 ebooks (10 + 10 + 8 chapitres), 9 fichiers Excel, check-lists — à valider par Yassine.
+
 ## [0.25.0] — 18/12/2026 — Export (Phase 8)
 
 ### Ajouté

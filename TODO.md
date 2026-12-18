@@ -121,6 +121,15 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] 🔴 Validation par Brahim avant toute vente
 - [ ] 🟡 Fichiers Excel du pack Coiffeur (si on garde le même principe que le Snack)
 
+## Pack Restaurant (lancé le 18/12/2026)
+- [x] 🔴 Sources Restaurant : R1-R17, RS1-RS22, RD1-RD18 dans `sources-officielles.md` (18/12/2026)
+- [x] 🔴 Plan des 3 ebooks : `02-ebooks/restaurant/plan-du-pack.md` (18/12/2026)
+- [ ] 🔴 **Yassine : valider le plan du pack Restaurant**
+- [ ] 🔴 Yassine / Brahim : accepter ou non les guides DREETS comme source pour la convention HCR (a-verifier n° 70)
+- [ ] 🔴 Yassine : ouvrir dans un navigateur le GBPH Restaurateur, l'arrêté du 21/12/2009, la fiche DGCCRF « Restaurants », la convention HCR sur Légifrance (a-verifier n° 62-63, 67, 71-73, 78)
+- [ ] 🟠 Corriger « interdiction de fumer » → « espace sans tabac » dans les ebooks Snack (a-verifier n° 69)
+- [ ] Rédaction chapitre par chapitre après validation du plan
+
 ## Marque Premier Pas et réseaux (16/12/2026)
 - [x] Logo : 4 pistes, choix de la piste B « en rond » (pastille + badge) → `00-strategie/logo/final/`, envoyé au Drive
 - [ ] 🔴 Yassine : retoucher le logo et renvoyer la version finale → puis le poser sur le site, les couvertures (Snack + Coiffeur), l'icône du site, et refaire les PDF
