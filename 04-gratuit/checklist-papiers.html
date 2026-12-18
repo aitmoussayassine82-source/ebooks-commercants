@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- Généré par 04-gratuit/scripts/generer_checklists.py : ne pas modifier à la main. -->
+<html lang="fr"><head><meta charset="utf-8"><title>PAPIERS — Premier Pas</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Instrument Sans", Arial, sans-serif; color: #17171a; background: #fff; }
+.page { width: 210mm; height: 297mm; padding: 13mm 14mm 9mm; display: flex; flex-direction: column; page-break-after: always; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+header { display: flex; align-items: center; gap: 6mm; margin-bottom: 5mm; }
+.rond { width: 24mm; height: 24mm; flex: none; }
+.gratuit { display: inline-block; background: #17171a; color: #fff; font-size: 8pt; font-weight: 700; letter-spacing: .8pt;
+           text-transform: uppercase; padding: 1mm 2.5mm; border-radius: 3mm; margin-bottom: 2mm; }
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 28pt; line-height: 1.02; letter-spacing: -.4pt; }
+.sous { font-size: 12pt; color: #5d5f66; margin-top: 2mm; line-height: 1.3; }
+.sous b { color: #17171a; }
+.semaine { margin-left: auto; align-self: flex-start; font-size: 9.5pt; color: #5d5f66; border: .4mm solid #17171a; border-radius: 3mm; padding: 2.5mm 3.5mm; line-height: 1.7; white-space: nowrap; }
+.suite { display: flex; justify-content: space-between; align-items: baseline; font-size: 10pt; color: #5d5f66; margin-bottom: 5mm; }
+.suite b { font-family: "Fraunces", Georgia, serif; font-size: 15pt; color: #17171a; }
+.bloc { margin-bottom: 3.6mm; break-inside: avoid; }
+h2 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 15pt; display: flex; align-items: center; gap: 2.5mm; margin-bottom: 2mm; }
+h2 .n { width: 7.5mm; height: 7.5mm; border-radius: 50%; background: #ffd447; font-family: "Instrument Sans", Arial, sans-serif;
+        font-size: 10.5pt; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+ul { list-style: none; background: #f4f2ec; border-radius: 3.5mm; padding: 2mm 4mm; }
+li { display: flex; gap: 3mm; align-items: flex-start; font-size: 10.8pt; line-height: 1.3; padding: 1.1mm 0; border-bottom: .25mm solid #e2ded3; }
+li:last-child { border-bottom: 0; }
+.case { flex: none; width: 4.4mm; height: 4.4mm; border: .45mm solid #17171a; border-radius: 1mm; margin-top: .4mm; background: #fff; }
+.doc { flex: 1; }
+.duree { flex: none; width: 46mm; text-align: right; font-weight: 700; }
+.duree.classeur { font-weight: 400; color: #5d5f66; font-style: italic; }
+.entete { display: flex; font-size: 8.5pt; color: #5d5f66; text-transform: uppercase; letter-spacing: .6pt; padding: 0 4mm 1mm 11.4mm; }
+.entete span:first-child { flex: 1; }
+.encadre { border-radius: 3.5mm; padding: 3.5mm 4.5mm; font-size: 10.5pt; line-height: 1.35; margin-bottom: 4mm; }
+.encadre.jaune { background: #fff4c9; }
+.encadre.vert { background: #dcf2e3; }
+.encadre.trait { border: .5mm solid #17171a; }
+.encadre h3 { font-family: "Fraunces", Georgia, serif; font-size: 13pt; margin-bottom: 1.5mm; }
+.jour { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 5mm; }
+.fin + footer { margin-top: 0; }
+.fin { display: grid; grid-template-columns: 1.25fr 1fr; gap: 4mm; margin-top: auto; margin-bottom: 4mm; }
+.fin .pack { background: #17171a; color: #fff; border-radius: 3.5mm; padding: 4mm 5mm; font-size: 10pt; line-height: 1.38; }
+.fin .pack h3 { font-family: "Fraunces", Georgia, serif; font-size: 14pt; color: #ffd447; margin-bottom: 1.5mm; }
+.fin .orion { background: #ffe5db; border-radius: 3.5mm; padding: 4mm 5mm; font-size: 10pt; line-height: 1.38; }
+.fin .orion h3 { font-family: "Fraunces", Georgia, serif; font-size: 13pt; margin-bottom: 1.5mm; }
+.fin .orion a { color: #17171a; font-weight: 700; }
+footer { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 8mm; font-size: 7.6pt; color: #5d5f66; line-height: 1.38; border-top: .3mm solid #e2ded3; padding-top: 2.5mm; }
+.marque { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 12pt; color: #17171a; display: flex; align-items: center; gap: 2mm; white-space: nowrap; }
+.pastille { width: 4.5mm; height: 4.5mm; border-radius: 50%; background: #ffd447; display: inline-block; }
+.pied { margin-top: auto; display: flex; justify-content: space-between; font-size: 8pt; color: #5d5f66; }
+</style></head><body>
+<div class="page">
+<header><svg class="rond" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ffd447"/>
+<path d="M22 34h22l5 6h29v34a4 4 0 0 1-4 4H26a4 4 0 0 1-4-4z" fill="#fff" stroke="#17171a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M32 30V22h30l8 8v10" fill="none" stroke="#17171a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M36 58h28M36 67h18" stroke="#17171a" stroke-width="4" stroke-linecap="round"/></svg><div><span class="gratuit">Check-list gratuite · Snack</span><h1>PAPIERS</h1><p class="sous">Ce que ton snack doit <b>avoir</b>, et combien de temps le <b>garder</b>. Coche ce que tu as.</p></div></header>
+<div class="bloc"><h2><span class="n">1</span>Hygiène</h2><div class="entete"><span>Document</span><span>À garder</span></div><ul><li><span class="case"></span><span class="doc">Déclaration d'activité à la DDPP (faite avant l'ouverture)</span><span class="duree classeur">au classeur</span></li><li><span class="case"></span><span class="doc">Plan de maîtrise sanitaire, tableau des allergènes à jour</span><span class="duree classeur">au classeur</span></li><li><span class="case"></span><span class="doc">Attestation de formation hygiène</span><span class="duree">3 ans minimum</span></li><li><span class="case"></span><span class="doc">Fiches de températures, d'huile de friture, de nettoyage</span><span class="duree">3 ans minimum</span></li><li><span class="case"></span><span class="doc">Fiches de ce que tu as corrigé (actions correctives)</span><span class="duree">3 ans</span></li><li><span class="case"></span><span class="doc">Contrat et bons de passage du professionnel des nuisibles</span><span class="duree">3 ans</span></li><li><span class="case"></span><span class="doc">Étiquettes et papiers de traçabilité des produits périssables</span><span class="duree">6 mois après la livraison</span></li><li><span class="case"></span><span class="doc">Étiquettes et papiers de traçabilité des autres produits</span><span class="duree">5 ans</span></li></ul></div>
+<div class="bloc"><h2><span class="n">2</span>Salariés</h2><div class="entete"><span>Document</span><span>À garder</span></div><ul><li><span class="case"></span><span class="doc">Accusé de réception de chaque DPAE</span><span class="duree classeur">au classeur</span></li><li><span class="case"></span><span class="doc">Document unique (DUERP) et ses anciennes versions</span><span class="duree">40 ans</span></li><li><span class="case"></span><span class="doc">Registre unique du personnel</span><span class="duree">5 ans après le départ du salarié</span></li><li><span class="case"></span><span class="doc">Doubles des fiches de paie</span><span class="duree">5 ans</span></li><li><span class="case"></span><span class="doc">Contrats de travail, salaires, primes, soldes de tout compte</span><span class="duree">5 ans</span></li><li><span class="case"></span><span class="doc">Déclarations d'accident du travail</span><span class="duree">5 ans</span></li><li><span class="case"></span><span class="doc">Courriers de l'inspection du travail</span><span class="duree">5 ans</span></li><li><span class="case"></span><span class="doc">Documents sur les cotisations sociales</span><span class="duree">3 ans</span></li><li><span class="case"></span><span class="doc">Relevés des horaires des salariés</span><span class="duree">1 an</span></li></ul></div>
+<div class="encadre vert"><b>Un papier, deux règles&nbsp;?</b> Garde-le le plus longtemps. Exemple&nbsp;: un bon de livraison, c'est 3 ans pour l'hygiène (s'il porte la température), mais <b>10 ans</b> pour la compta. Donc 10 ans.</div>
+<footer><div>Check-list d'information générale, <b>à jour au 18/12/2026</b> · v0.9 · page 1/2. Elle ne remplace pas un expert-comptable, un avocat ou l'administration. Les durées sont celles des pages officielles citées&nbsp;: si ta situation est particulière, vérifie avec ton comptable.<br>
+Sources&nbsp;: Durée de conservation des documents d'une entreprise, entreprendre.service-public.gouv.fr (F10029)&nbsp;; Guide de bonnes pratiques d'hygiène de la restauration rapide (2024), p. 84 et 237&nbsp;; Document unique (F35360)&nbsp;; Fiche de paie (F559). Document indépendant de l'administration.</div>
+<div class="marque"><span class="pastille"></span>Premier Pas</div></footer>
+</div>
+<div class="page">
+<div class="suite"><b>PAPIERS</b><span>suite</span></div>
+<div class="bloc"><h2><span class="n">3</span>Comptabilité et impôts</h2><div class="entete"><span>Document</span><span>À garder</span></div><ul><li><span class="case"></span><span class="doc">Livres comptables (livre journal, grand livre…)</span><span class="duree">10 ans après la clôture de l'exercice</span></li><li><span class="case"></span><span class="doc">Factures clients et fournisseurs, bons de commande et de livraison</span><span class="duree">10 ans après la clôture de l'exercice</span></li><li><span class="case"></span><span class="doc">Comptes annuels (bilan, compte de résultat…)</span><span class="duree">10 ans après la clôture de l'exercice</span></li><li><span class="case"></span><span class="doc">Documents des impôts&nbsp;: impôt sur le revenu ou sur les sociétés, TVA, CFE</span><span class="duree">6 ans</span></li></ul></div>
+<div class="bloc"><h2><span class="n">4</span>Banque, contrats, assurances</h2><div class="entete"><span>Document</span><span>À garder</span></div><ul><li><span class="case"></span><span class="doc">Relevés bancaires, talons de chèque</span><span class="duree">5 ans</span></li><li><span class="case"></span><span class="doc">Contrats avec tes fournisseurs, courriers commerciaux</span><span class="duree">5 ans</span></li><li><span class="case"></span><span class="doc">Contrats d'assurance</span><span class="duree">2 ans après la résiliation</span></li><li><span class="case"></span><span class="doc">Statuts de la société (si tu as une société)</span><span class="duree">5 ans après la radiation</span></li></ul></div>
+<div class="encadre jaune"><b>Tu es micro-entrepreneur&nbsp;?</b> Certaines règles sont différentes&nbsp;: il existe une fiche officielle à part sur entreprendre.service-public.gouv.fr. Demande aussi à ton comptable.</div>
+<div class="encadre trait"><b>Le bon réflexe&nbsp;:</b> un classeur par sujet (hygiène, salariés, compta), rangé par année. Chaque année, jette seulement ce qui a <b>dépassé sa durée</b>. « Au classeur » = à avoir et à tenir à jour.</div>
+<div class="fin"><div class="pack"><h3>Le pack Snack de Premier Pas</h3>3 guides courts (contrôle d'hygiène, premier salarié, document unique) + 8 fichiers Excel prêts à remplir (températures, nettoyage, traçabilité, allergènes, planning, congés, document unique, tableau de bord) + l'affiche « Quand se laver les mains&nbsp;? ». Chaque règle avec sa source officielle.</div>
+<div class="orion"><h3>Et pour la paperasse&nbsp;?</h3>Les factures, la paie et les déclarations, c'est le plus lourd à tenir. <b>Orion</b> t'aide à faire tes factures, lit automatiquement tes factures fournisseurs, fait la paie et les déclarations (DSN, Urssaf). 7 jours d'essai gratuit.<br><a href="https://orionfrance.eu/offre?utm_source=gratuit&utm_medium=pdf&utm_campaign=snack&utm_content=checklist-papiers">orionfrance.eu/offre</a></div></div>
+<footer><div>Check-list d'information générale, <b>à jour au 18/12/2026</b> · v0.9 · page 2/2. Elle ne remplace pas un expert-comptable, un avocat ou l'administration. Les durées sont celles des pages officielles citées&nbsp;: si ta situation est particulière, vérifie avec ton comptable.<br>
+Sources&nbsp;: Durée de conservation des documents d'une entreprise, entreprendre.service-public.gouv.fr (F10029)&nbsp;; Guide de bonnes pratiques d'hygiène de la restauration rapide (2024), p. 84 et 237&nbsp;; Document unique (F35360)&nbsp;; Fiche de paie (F559). Document indépendant de l'administration.</div>
+<div class="marque"><span class="pastille"></span>Premier Pas</div></footer>
+</div>
+</body></html>

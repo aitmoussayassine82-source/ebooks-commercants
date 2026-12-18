@@ -2,6 +2,14 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.23.0] — 18/12/2026 — Les 2 check-lists gratuites (Phase 6)
+
+### Ajouté
+- `04-gratuit/checklist-controle-hygiene` (.md, .html, .pdf) : 28 points en 7 parties, « le jour du contrôle », pack Snack + Orion (lien suivi `checklist-controle`).
+- `04-gratuit/checklist-papiers` (.md, .html, .pdf) : 29 documents avec leur durée de conservation, pack Snack + Orion (lien suivi `checklist-papiers`).
+- `04-gratuit/scripts/` : générateur (un seul texte pour le .md et le .html) et rendu PDF A4.
+- Source P1 (fiche F10029, durées de conservation). a-verifier #22 réglé, #48 et #49 ajoutés.
+
 ## [0.22.0] — 18/12/2026 — Les 8 fichiers Excel du pack Snack
 
 ### Ajouté

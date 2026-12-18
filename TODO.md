@@ -71,8 +71,11 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [x] `tests_formules.py` sans erreur (18/12/2026 : 8 fichiers, 9 198 formules, 0 erreur)
 
 ## Phase 6 — Gratuit
-- [ ] 🔴 Check-list « Prêt pour le contrôle d'hygiène »
-- [ ] 🔴 Check-list « PAPIERS »
+- [x] 🔴 Check-list « Prêt pour le contrôle d'hygiène » — faite le 18/12/2026 (`04-gratuit/`, PDF 2 pages, 28 points), à valider par Yassine puis Brahim
+- [x] 🔴 Check-list « PAPIERS » — faite le 18/12/2026 (`04-gratuit/`, PDF 2 pages, 29 documents), à valider par Yassine puis Brahim
+- [ ] Ajouter le lien de la boutique dans l'encadré « pack Snack » quand le pack sera en vente
+- [ ] Lire la fiche micro-entrepreneur N31383 (a-verifier #48) et revoir F10029 avant la mise en ligne (#49)
+- [ ] Brahim valide les encadrés Orion des 2 check-lists
 
 ## Phase 7 — Légal
 - [ ] 🔴 Avertissement, CGV, mentions légales, RGPD, licence
