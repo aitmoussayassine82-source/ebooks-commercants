@@ -1,83 +1,79 @@
-# Pack Restaurant — plan des 3 ebooks (proposition, à valider par Yassine)
+# Pack Restaurant — plan des 3 ebooks (proposition v2, à valider par Yassine)
 
-> Rédigé le 18/12/2026. Persona : **Patrick**, 50 ans, restaurant traditionnel de **40 couverts**, **5 salariés** (cuisine + salle), horaires coupés, heures sup qui s'accumulent (voir `00-strategie/personas.md`).
-> Prix prévu par le cahier des charges : **pack 39 €**. Style : Premier Pas (comme Snack et Coiffeur), format A5, tutoiement.
-> Sources : `01-sources/sources-officielles.md`, partie « Pack Restaurant » (**R1-R17, RS1-RS22, RD1-RD18**) + les règles générales du Snack qui valent aussi pour le restaurant (H1-H24, S1-S13, D1-D21…).
+> Rédigé le 18/12/2026, **v2 sur le modèle Premier Pas de base** (même structure que le pack Snack, demande de Yassine).
+> Persona : **Patrick**, 50 ans, restaurant traditionnel de **40 couverts**, **5 salariés** (cuisine + salle), horaires coupés, heures sup qui s'accumulent (`00-strategie/personas.md`).
+> Prix : **pack 39 €**. Style Premier Pas, format A5, tutoiement. Mêmes encadrés, même structure de chapitre.
+> Sources : `01-sources/sources-officielles.md`, partie « Pack Restaurant » (**R1-R17, RS1-RS22, RD1-RD18**) + règles générales du Snack valables pour le restaurant (H1-H24, S1-S13, D1-D21…).
 
-## Ce qui change par rapport au Snack
+## Ce qu'on adapte (sans changer la structure)
 
-- **Convention collective différente** : **HCR (IDCC 1979)**, pas la restauration rapide (1501). Heures sup **+10 % / +20 % / +50 %** (et non +25 % / +50 %), contingent **360 h** (et non 220 h), 2 jours de repos, jours fériés garantis, congés en plus… → l'ebook 2 est **entièrement réécrit**, rien n'est copié du Snack.
-- **Guide d'hygiène différent** : le guide « restauration rapide » (H25-H32) **ne vaut pas** pour Patrick. Son guide est le GBPH **« Restaurateur »** (2015), pas encore lu (scan). → l'ebook 1 reprend les règles générales ✅ (H1-H24) et laisse de côté les détails du guide tant qu'il n'est pas lu.
-- **L'alcool** : licence restaurant + permis d'exploitation (formation de 20 h, valable 10 ans). Rien de tel au snack.
-- **Beaucoup plus d'affichages** : menu dehors, prix des boissons dehors, 10 bouteilles sans alcool, ivresse/mineurs, eau gratuite, « espace sans tabac »…
-- **Risques du métier** : chutes (sols), coupures, brûlures, port de plateaux, chaleur en cuisine, stress du coup de feu.
+- **Convention HCR (IDCC 1979)** au lieu de la 1501 : tous les chiffres de l'ebook 2 sont refaits (heures sup +10 % / +20 % / +50 %, contingent 360 h, 2 jours de repos, jours fériés, congés en plus).
+- **Guide d'hygiène « Restaurateur »** au lieu du guide restauration rapide : on ne reprend pas H25-H32. Les chapitres 5, 8 et 10 de l'ebook 1 dépendent de sa lecture (a-verifier n° 62).
+- **Exemples** : un restaurant de 40 couverts, une équipe cuisine + salle (au lieu d'un snack).
+- **Ajout propre au restaurant** : un chapitre 13 dans l'ebook 1 sur la licence, le permis d'exploitation et les affichages clients (rien de tel au snack).
 
-## Ebook 1 — Ton restaurant en règle : hygiène, affichages, licence (10 chapitres)
+## Ebook 1 — Contrôle d'hygiène sans stress (13 chapitres)
 
-1. Le contrôle d'hygiène au restaurant : qui, comment, quels résultats affichés (H1-H4, H22, R1)
-2. Les papiers avant d'ouvrir : déclaration DDPP, licence restaurant, permis d'exploitation (H9, R7, R8)
+*Tout ce que le contrôleur va regarder dans ton restaurant, et comment être prêt.*
+
+1. Qui contrôle et comment ça se passe (H1-H3, R1)
+2. Les niveaux de résultat et ce qu'ils signifient (H4, H22)
 3. La formation hygiène obligatoire (H5-H8, H23)
-4. Ton plan de maîtrise sanitaire et le guide « Restaurateur » (H10, H24, R2)
-5. Le froid, la cuisson et le refroidissement (H11, H12, R3) — ⚠️ dépend du point a-verifier n° 62-63
-6. La traçabilité et les fournisseurs (H13, H2)
-7. Les allergènes et l'origine des viandes sur ta carte (H14, H15, H17, R6) + mention « fait maison » (R5)
-8. Tous les affichages du restaurant : menu dehors, boissons, eau, tabac, alcool et mineurs (R9-R13, H20)
-9. Terrasse, musique, déchets et restes à emporter (R14-R17)
-10. La check-list de la veille du contrôle
+4. Le plan de maîtrise sanitaire (H10, H24, R2)
+5. Les bonnes pratiques d'hygiène au quotidien (H18, H19) — ⚠️ n° 62
+6. La chaîne du froid et les relevés (H11, H12, R3) — ⚠️ n° 63
+7. La traçabilité des produits (H13, H2)
+8. Le nettoyage et la désinfection (H2, H19) — ⚠️ n° 62
+9. Les allergènes, l'origine des viandes et le « fait maison » (H14-H17, R5, R6)
+10. Les nuisibles (H2, H19) — ⚠️ n° 62
+11. La check-list de la veille du contrôle
+12. Que faire après un contrôle défavorable (H32)
+13. **En plus pour le restaurant** : licence, permis d'exploitation et affichages clients (R7-R13, H20)
 
-## Ebook 2 — Ton équipe sans galère : la convention HCR (10 chapitres)
+## Ebook 2 — Ton équipe sans galère (12 chapitres)
 
-1. Quelle convention pour ton restaurant : HCR (IDCC 1979) (RS1, RS2, S37)
-2. Embaucher : DPAE, registre, contrat, période d'essai, visite médicale (S1-S8, RS12)
-3. Les extras : quand et comment (S22, RS17)
-4. La durée du travail en HCR : 39 h, maximums, repos (RS3, RS6-RS8)
-5. Les heures sup en HCR : +10 %, +20 %, +50 %, contingent de 360 h (RS4, RS5) + exemple chiffré
-6. Horaires coupés et planning : ce qui est sûr, ce qui ne l'est pas (RS9, S29, RS18) — ⚠️ point n° 73
-7. Repos, dimanche, jours fériés et congés en HCR (RS7, RS13, RS14, RS22, S41)
-8. Les repas des salariés et les pourboires (RS10, RS15, RS16) — ⚠️ points n° 74, 76
-9. Un apprenti ou un jeune en cuisine ou en salle (S36, RS19, RS20, C26, C27)
-10. Salaire, fiche de paie, DSN et les erreurs qui mènent aux prud'hommes (RS11, S31-S33, S40)
+*Tout ce qu'il faut faire pour embaucher et gérer ton équipe de restaurant, convention HCR comprise.*
+(Titre adapté : Patrick a déjà 5 salariés. Sinon on garde « Ton premier salarié sans galère ».)
 
-⚠️ Beaucoup de chiffres de cet ebook viennent des guides **DREETS** (services régionaux du ministère du Travail). Il faut décider si on les accepte comme source (point n° 70).
+1. Choisir le contrat : CDI, CDD, temps partiel, extra (S20-S23, RS17)
+2. Ta convention collective : HCR (RS1, RS2, S37)
+3. Les démarches avant le premier jour (S1, S2)
+4. Le contrat de travail et la période d'essai (S5, S6, RS12)
+5. Le registre du personnel (S4)
+6. Les affichages obligatoires (S9, S10)
+7. La visite médicale (S7, S8)
+8. La mutuelle (S11, RS21)
+9. Planning, heures sup et repos en HCR (RS3-RS9, RS18, S29) — ⚠️ n° 70, 73
+10. Congés payés et jours fériés (S12, S34, RS13, RS22)
+11. Fiche de paie et DSN, avec repas et pourboires (S31, S32, RS10, RS15, RS16) — ⚠️ n° 74, 76
+12. Les erreurs qui coûtent cher (S33, S40, RS18)
 
-## Ebook 3 — Document unique et sécurité au restaurant (8 chapitres)
+## Ebook 3 — Document unique et ergonomie (9 chapitres)
 
-1. Le document unique : obligatoire dès le 1er salarié, sanctions (D1-D6)
-2. Les risques d'un restaurant en chiffres (RD1, RD2)
-3. Les chutes et les sols glissants (RD3, RD4)
-4. Coupures, brûlures et chaleur en cuisine (D20, D21, RD16, RD17)
-5. Le dos : charges, plateaux, plonge (D15, RD5)
-6. Ton local : ERP type N, incendie, hottes, gaz, chambre froide (RD7-RD14, D10) — présenté en **bonnes pratiques** quand aucune obligation n'est trouvée
-7. Faire ton document unique avec l'outil gratuit OiRA « Hôtels, cafés, restaurants » (RD6, D12, D13)
-8. Un document unique de restaurant, ligne par ligne + plan d'action + aides (RD18)
+*Repérer les risques de ton restaurant, protéger ton équipe, et faire ton document unique sans y passer tes nuits.*
 
-## Fichiers Excel (même principe que le Snack)
+1. Le DUERP, c'est quoi (D1-D3)
+2. Les sanctions (D5, D6)
+3. La méthode en 5 étapes (D12, D13)
+4. Les risques d'un restaurant (RD1, RD2, RD16)
+5. L'ergonomie concrète : plateaux, plonge, charges, sols (D15, D16, RD3, RD5)
+6. Les équipements de protection (D17, RD4)
+7. Secours et incendie : ERP type N, hottes, gaz, chambre froide (D9-D11, D19, RD7-RD15) — bonnes pratiques quand rien n'est obligatoire
+8. Le DUERP prérempli + outil OiRA « Hôtels, cafés, restaurants » (RD6)
+9. Plan d'action et suivi (RD18)
 
-On réutilise les scripts du Snack (`03-excel/scripts/`) et on adapte :
+## Fichiers Excel (les 8 du Snack, adaptés)
 
-1. Relevés de températures (frigos, chambre froide, cuisson, refroidissement)
-2. Réception des marchandises et traçabilité
-3. Plan de nettoyage
-4. Tableau des allergènes de la carte (plats + plat du jour)
-5. **Planning HCR** (39 h, 2 jours de repos, maximums 11 h / 11 h 30) — **nouveau**
-6. **Compteur d'heures sup HCR** (+10 % / +20 % / +50 %, contingent 360 h, alerte) — **nouveau, le plus important pour Patrick**
-7. Suivi des congés (2,5 + 0,5 jour par mois) et jours fériés HCR
-8. Suivi des extras (vacations, jours par trimestre)
-9. Liste des documents obligatoires (affichages, licence, permis, registres)
-
-DUERP : lien vers l'outil officiel OiRA. Paie / DSN : « sinon, Orion » (lien suivi `utm_campaign=restaurant`).
+Mêmes 8 fichiers que le Snack (`03-excel/scripts/`), adaptés au restaurant. Le planning et le compteur d'heures passent aux règles **HCR** (39 h, +10 % / +20 % / +50 %, 360 h). DUERP → OiRA ; paie → « sinon, Orion » (`utm_campaign=restaurant`).
 
 ## Check-lists
 
-- « Prêt pour le contrôle d'hygiène — restaurant » (version restaurant de la check-list gratuite)
-- « Tous mes affichages » (à imprimer et cocher, très utile pour un restaurant)
-- Affiche A4 « Quand se laver les mains ? » (reprise du Snack)
+Les 2 check-lists gratuites (contrôle d'hygiène, PAPIERS) en version restaurant + l'affiche « Quand se laver les mains ? ».
 
-## Avant d'écrire : points à régler (voir `a-verifier.md` n° 62 à 81)
+## Points à régler (a-verifier n° 62 à 81)
 
-Les plus importants :
-- **n° 70** : accepte-t-on les guides DREETS comme source pour la convention HCR ? (décision Yassine / Brahim)
-- **n° 62-63** : guide « Restaurateur » et arrêté du 21/12/2009 (refroidissement, plats témoins) → à ouvrir dans un navigateur.
-- **n° 67** : fiche DGCCRF « Restaurants » (amende affichage, eau, doggy bag, vaisselle) → à ouvrir dans un navigateur.
-- **n° 71-73** : textes HCR sur Légifrance (avenants récents, salaires 2026, coupures).
-- **n° 69** : correction « espace sans tabac » à reporter aussi dans le pack Snack.
+- **n° 70** : guides DREETS acceptés comme source pour la convention HCR ? (Yassine / Brahim)
+- **n° 62-63** : guide « Restaurateur » et arrêté du 21/12/2009 → à ouvrir dans un navigateur.
+- **n° 67** : fiche DGCCRF « Restaurants » → à ouvrir dans un navigateur.
+- **n° 71-73** : convention HCR sur Légifrance (avenants récents, salaires 2026, coupures).
+- **n° 69** : « espace sans tabac » à corriger aussi dans le pack Snack.
