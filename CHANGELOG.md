@@ -2,6 +2,12 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.26.0] — 18/12/2026 — Textes de vente (Phase 9, v0.9)
+
+### Ajouté
+- `05-vente/` : page de vente Snack, fiche produit, FAQ (11 questions), emails de bienvenue (J0, J2, J4, J7, J10), emails de lancement (3), 12 posts du premier mois, 4 scripts vidéo voix off, messages de prospection (snack + coiffeur, 2 relances max).
+- `09-suivi/indicateurs.md` : tableau de suivi hebdomadaire.
+
 ## [0.25.0] — 18/12/2026 — Export (Phase 8)
 
 ### Ajouté
