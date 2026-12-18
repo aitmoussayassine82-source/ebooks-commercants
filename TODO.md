@@ -95,7 +95,8 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [x] 🟠 Emails (bienvenue J0→J10, lancement) (18/12/2026)
 - [x] 🟠 12 posts du premier mois, 4 scripts vidéo NotebookLM, prospection (18/12/2026)
 - [x] 🟠 Tableau des indicateurs `09-suivi/indicateurs.md` (18/12/2026)
-- [ ] 🟠 Validation Phase 9 par Yassine, puis Brahim
+- [x] 🟠 Validation Phase 9 par Yassine (18/12/2026)
+- [ ] 🟠 Validation Phase 9 par Brahim
 - [ ] 🟡 Décider : date de fin de l'offre de lancement, prix final, rythme des emails après J10, mises à jour gratuites ?
 
 ## Phase 10 — Validation
