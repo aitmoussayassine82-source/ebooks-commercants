@@ -78,7 +78,7 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] Brahim valide les encadrés Orion des 2 check-lists
 
 ## Phase 7 — Légal
-- [x] 🔴 Avertissement, CGV, mentions légales, RGPD, licence — brouillons v0.9 dans `06-legal/` (18/12/2026), à relire par Yassine, Brahim et si possible un juriste
+- [x] 🔴 Avertissement, CGV, mentions légales, RGPD, licence — brouillons v0.9 dans `06-legal/` (18/12/2026), validés par Yassine le 18/12/2026, à relire par Brahim, le comptable et si possible un juriste
 - [ ] 🔴 Régler : statut pour encaisser, TVA, droit de rétractation → questions prêtes dans `06-legal/questions-comptable.md` (à poser au comptable / Orion)
 - [ ] 🔴 Remplir les [À REMPLIR] (identité, hébergeur, médiateur) une fois le statut choisi
 - [ ] 🟠 Lire L221-28 dans un navigateur (Légifrance bloque la lecture automatique) : a-verifier #50
