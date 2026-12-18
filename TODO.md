@@ -63,12 +63,12 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 
 ## Phase 5 — Excel Snack
 - [ ] 🟠 Affiche A4 « Quand se laver les mains ? » (promise au ch. 5 de l'ebook 1)
-- [x] 🔴 `commun.py` + fichier 1 `01-releves-temperatures.xlsx` (17/12/2026) — à valider par Yassine
-- [x] Fichiers 2 à 8 faits le 17/12/2026 (`03-excel/sortie/snack/`, scripts dans `03-excel/scripts/`) — 0 erreur de formule, testés — **à valider par Yassine**
+- [x] 🔴 `commun.py` + fichier 1 `01-releves-temperatures.xlsx` (17/12/2026) — validé par Yassine
+- [x] Fichiers 2 à 8 faits le 17/12/2026 (`03-excel/sortie/snack/`, scripts dans `03-excel/scripts/`) — 0 erreur de formule, testés — **validés par Yassine le 18/12/2026**
 - [ ] 🟠 Ebooks Snack : remplacer « Chaque fichier a 3 onglets : Mode d'emploi, À remplir, Exemple rempli » (page « Comment utiliser », 3 ebooks) et les mentions « onglet À remplir » du fichier 08 (ebook 1 ch. 1, 2, 3) par les vrais noms d'onglets — à faire avec la pose du logo final
 - [ ] 🟡 Fichiers 05, 06, 08 : encadré Orion à faire valider par Brahim (texte de `00-strategie/lien-orion.md`)
 - [ ] 🟠 Refaire le PDF de l'ebook 1 Snack (ch. 6 mis à jour pour le fichier 1) — à faire avec la pose du logo final
-- [ ] 🔴 `tests_formules.py` sans erreur
+- [x] `tests_formules.py` sans erreur (18/12/2026 : 8 fichiers, 9 198 formules, 0 erreur)
 
 ## Phase 6 — Gratuit
 - [ ] 🔴 Check-list « Prêt pour le contrôle d'hygiène »

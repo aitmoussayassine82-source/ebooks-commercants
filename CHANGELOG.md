@@ -2,6 +2,17 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.22.0] — 18/12/2026 — Les 8 fichiers Excel du pack Snack
+
+### Ajouté
+- `03-excel/scripts/commun.py` (style Premier Pas, onglet « Mode d'emploi » commun) et un script par fichier.
+- 8 fichiers dans `03-excel/sortie/snack/` : relevés de températures, plan de nettoyage, traçabilité et réception, allergènes, planning et heures, suivi des congés, document unique prérempli, tableau de bord. Chacun avec mode d'emploi, sources officielles, avertissement et un exemple inventé (« Chez Karim »).
+- `tests_formules.py` : régénère et vérifie les 8 fichiers (0 erreur).
+- Source S41 (jours fériés, fiche F2405).
+
+### Validé
+- Les 8 fichiers par Yassine (17-18/12/2026). Encadrés Orion (fichiers 05, 06, 08) à faire valider par Brahim.
+
 ## [0.21.0] — 14/12/2026 — Ebook 3 terminé (v0.9)
 
 ### Ajouté
