@@ -2,6 +2,15 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.27.0] — 18/12/2026 — Validation (Phase 10)
+
+### Ajouté
+- `08-lancement/recap-pour-brahim.md` (ce qu'il faut relire, questions pour Orion, points ouverts, feu vert) et `08-lancement/checklist-lancement.md` (cases « relu par »).
+
+### Modifié
+- Ebook 2, ch. 5 : durée de conservation du registre du personnel (5 ans après le départ, F10029) ; PDF refait (74 pages).
+- `a-verifier.md` : n° 5 réglé, n° 3 remplacé par le n° 50.
+
 ## [0.26.0] — 18/12/2026 — Textes de vente (Phase 9, v0.9)
 
 ### Ajouté

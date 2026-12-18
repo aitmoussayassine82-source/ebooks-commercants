@@ -1,5 +1,5 @@
 <!-- Ebook 2 — Ton premier salarié sans galère — Chapitre 5
-     Règles utilisées (✅) : S4. Point ouvert : a-verifier n° 22 (durée de conservation).
+     Règles utilisées (✅) : S4. Durée de conservation : P1 (F10029, R1221-26), réglé le 18/12/2026.
      Version 0.1 — 14/12/2026 — en attente de validation. -->
 
 # Chapitre 5 — Le registre unique du personnel
@@ -51,7 +51,7 @@ Selon les cas, tu ajoutes aussi : CDD, apprenti, stagiaire, temps partiel. Et po
 
 **Papier ou ordinateur ?** Les deux sont possibles. Le registre peut être sous forme **écrite ou électronique**.
 
-**Combien de temps le garder ?** <span class="a-verifier">[À VÉRIFIER : durée de conservation du registre après le départ du salarié]</span> En attendant, **ne jette jamais** une ligne : tu ajoutes simplement la date de sortie.
+**Combien de temps le garder ?** Chaque ligne se garde **5 ans à partir du départ du salarié** (source : service-public.fr, fiche F10029, article R1221-26 du code du travail). **Ne raye jamais** une ligne : tu ajoutes simplement la date de sortie.
 
 **Exemple.** Karim a acheté un cahier à grands carreaux. Première page : les colonnes du tableau. Inès est sur la ligne 1. Le jour où elle partira, il écrira la date de sortie, mais il ne rayera rien.
 

@@ -101,7 +101,9 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 
 ## Phase 10 — Validation
 - [ ] 🔴 Relecture Yassine / Brahim / professionnel
-- [ ] 🔴 `recap-pour-brahim.md` + feu vert
+- [x] 🔴 `08-lancement/recap-pour-brahim.md` + `checklist-lancement.md` (18/12/2026)
+- [ ] 🔴 Feu vert de Brahim (envoyer le récap + les PDF)
+- [ ] 🔴 Régler ou retirer les [À VÉRIFIER] restants (liste dans le récap, partie 4)
 
 ## Phase 11 — Lancement
 - [ ] Mise en ligne, offre de lancement, suivi des indicateurs
