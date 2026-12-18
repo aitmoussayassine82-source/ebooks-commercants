@@ -37,5 +37,5 @@ Tu tiens un **salon de coiffure** et tu veux embaucher ta **première apprentie*
 - Ce qui n'est **pas encore confirmé** par une source officielle est marqué **[À VÉRIFIER]**.
 
 ::: {.encadre .avertissement}
-**Important.** Ce guide est informatif. Il ne remplace pas l'avis d'un professionnel (ton expert-comptable, ton OPCO, le CFA, l'inspection du travail). La réglementation évolue : vérifie les sources citées. Tu restes responsable de son application dans ton salon. *(Texte provisoire, version finale en Phase 7.)*
+**Important.** Ce guide est un document d'**information générale**. Il ne remplace pas l'avis d'un professionnel (ton expert-comptable, ton OPCO, le CFA, l'inspection du travail) ni les réponses de l'administration. Les règles citées viennent de **sources officielles**, indiquées à la fin de chaque chapitre, et sont à jour à la date indiquée en bas des pages. La réglementation change : vérifie les sources avant d'agir. **Tu restes responsable** de l'application des règles dans ton salon. Suivre ce guide ne garantit pas le résultat d'un contrôle. Les exemples sont **inventés** pour illustrer. Premier Pas est un éditeur indépendant : ce guide n'est pas un document de l'administration.
 :::
