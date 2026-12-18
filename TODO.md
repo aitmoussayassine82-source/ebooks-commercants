@@ -62,7 +62,7 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
   - [ ] Ebook 3 : régler les [À VÉRIFIER] (#14 partenariat, #23 portail, #24 friteuse, #34 date amende, #35 ERP) avant la v1.0
 
 ## Phase 5 — Excel Snack
-- [ ] 🟠 Affiche A4 « Quand se laver les mains ? » (promise au ch. 5 de l'ebook 1)
+- [x] Affiche A4 « Quand se laver les mains ? » (18/12/2026, `02-ebooks/snack/affiches/`, PDF + PNG) — à valider par Yassine puis Brahim
 - [x] 🔴 `commun.py` + fichier 1 `01-releves-temperatures.xlsx` (17/12/2026) — validé par Yassine
 - [x] Fichiers 2 à 8 faits le 17/12/2026 (`03-excel/sortie/snack/`, scripts dans `03-excel/scripts/`) — 0 erreur de formule, testés — **validés par Yassine le 18/12/2026**
 - [ ] 🟠 Ebooks Snack : remplacer « Chaque fichier a 3 onglets : Mode d'emploi, À remplir, Exemple rempli » (page « Comment utiliser », 3 ebooks) et les mentions « onglet À remplir » du fichier 08 (ebook 1 ch. 1, 2, 3) par les vrais noms d'onglets — à faire avec la pose du logo final
