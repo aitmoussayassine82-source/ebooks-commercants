@@ -80,6 +80,10 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - **UTM** : petits paramètres ajoutés à un lien pour savoir d'où vient un visiteur.
 - **RGPD** : règlement européen sur les données personnelles (ici : les emails collectés).
 
+## Agents et commandes Claude Code
+
+- `.claude/agents/` : verificateur-sources, redacteur, relecteur. `.claude/skills/` : /nouveau-pack, /chapitre, /excel, /export, /mise-a-jour, /fin-de-phase. Guide PC Windows : `00-strategie/claude-code-windows.md`.
+
 ## Outils techniques
 
 - PDF : pandoc + WeasyPrint. Modèle : `02-ebooks/_modele/modele-page.html` + `style.css`. Commande dans `README.md`.
