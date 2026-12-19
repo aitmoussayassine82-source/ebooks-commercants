@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 365" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- D9, D10, D19, D21 -->
+  <rect width="440" height="365" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Secours et incendie : l'essentiel</text>
+  <rect x="15" y="42" width="197" height="115" rx="8" fill="#dcf2e3" stroke="#237047" stroke-width="2"/>
+  <text x="113.5" y="79.5" font-size="11.5" font-weight="700" fill="#237047" text-anchor="middle">Trousse de secours</text>
+  <text x="113.5" y="95.5" font-size="11.5" fill="#17171a" text-anchor="middle">Adaptée aux brûlures</text>
+  <text x="113.5" y="111.5" font-size="11.5" fill="#17171a" text-anchor="middle">et aux coupures</text>
+  <text x="113.5" y="127.5" font-size="11.5" fill="#17171a" text-anchor="middle">Facile d'accès</text>
+  <rect x="228" y="42" width="197" height="115" rx="8" fill="#ffe5db" stroke="#c8361f" stroke-width="2"/>
+  <text x="326.5" y="79.5" font-size="11.5" font-weight="700" fill="#c8361f" text-anchor="middle">Extincteurs</text>
+  <text x="326.5" y="95.5" font-size="11.5" fill="#17171a" text-anchor="middle">6 L eau pulvérisée / 200 m²</text>
+  <text x="326.5" y="111.5" font-size="11.5" fill="#17171a" text-anchor="middle">Au moins 1 par niveau</text>
+  <text x="326.5" y="127.5" font-size="11.5" fill="#17171a" text-anchor="middle">+ adaptés (électricité…)</text>
+  <rect x="15" y="172" width="197" height="115" rx="8" fill="#ffe5db" stroke="#b4461f" stroke-width="2"/>
+  <text x="113.5" y="209.5" font-size="11.5" font-weight="700" fill="#b4461f" text-anchor="middle">Friteuse</text>
+  <text x="113.5" y="225.5" font-size="11.5" fill="#17171a" text-anchor="middle">Couvercle ou couverture</text>
+  <text x="113.5" y="241.5" font-size="11.5" fill="#17171a" text-anchor="middle">anti-feu à côté</text>
+  <text x="113.5" y="257.5" font-size="11.5" fill="#17171a" text-anchor="middle">Jamais sans surveillance</text>
+  <rect x="228" y="172" width="197" height="115" rx="8" fill="#e2ecfd" stroke="#17171a" stroke-width="2"/>
+  <text x="326.5" y="209.5" font-size="11.5" font-weight="700" fill="#17171a" text-anchor="middle">Consignes</text>
+  <text x="326.5" y="225.5" font-size="11.5" fill="#17171a" text-anchor="middle">Évacuation, qui appeler</text>
+  <text x="326.5" y="241.5" font-size="11.5" fill="#17171a" text-anchor="middle">15 · 18 · 112</text>
+  <text x="326.5" y="257.5" font-size="11.5" fill="#17171a" text-anchor="middle">Montrées le 1er jour</text>
+  <rect x="15" y="305" width="410" height="34" rx="6" fill="#c8361f"/>
+  <text x="220" y="327" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Feu d'huile : jamais d'eau. Couper, couvrir, sortir, appeler le 18.</text>
+
+  <text x="10" y="357" font-size="9.5" fill="#8c8a84">Sources : Code du travail R4224-14, R4227-28, R4227-29, R4227-37 · inrs.fr (ED 6490)</text>
+</svg>

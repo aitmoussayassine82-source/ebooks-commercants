@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : GBPH restauration rapide 2024, p. 122 (plan de rangement) — sources-officielles.md H27 -->
+  <rect width="440" height="330" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Ranger ton frigo : le propre en haut</text>
+  <rect x="10" y="40" width="300" height="236" rx="12" fill="#fbfbf8" stroke="#17171a" stroke-width="2.5"/>
+  <g font-size="12.5" fill="#17171a">
+    <rect x="22" y="52" width="276" height="44" rx="7" fill="#dcf2e3" stroke="#237047"/>
+    <text x="34" y="71" font-weight="700" fill="#237047">1. Produits prêts</text>
+    <text x="34" y="88" font-size="11.5">sandwichs, wraps, salades préparées</text>
+    <rect x="22" y="104" width="276" height="44" rx="7" fill="#ffffff" stroke="#8c8a84"/>
+    <text x="34" y="123" font-weight="700">2. Produits entamés et décongelés</text>
+    <text x="34" y="140" font-size="11.5">étiquetés avec la date d'ouverture</text>
+    <rect x="22" y="156" width="276" height="44" rx="7" fill="#ffffff" stroke="#8c8a84"/>
+    <text x="34" y="175" font-weight="700">3. Produits en décongélation</text>
+    <text x="34" y="192" font-size="11.5">dans un bac, pour que l'eau ne coule pas</text>
+    <rect x="22" y="208" width="276" height="56" rx="7" fill="#ffe5db" stroke="#b4461f"/>
+    <text x="34" y="227" font-weight="700" fill="#b4461f">4. Produits bruts et en vrac</text>
+    <text x="34" y="244" font-size="11.5">produits laitiers, légumes lavés,</text>
+    <text x="34" y="258" font-size="11.5">seaux de sauce, boissons sans carton</text>
+  </g>
+  <g fill="#17171a" font-size="12" text-anchor="middle">
+    <text x="372" y="66" font-weight="700" fill="#237047">Le plus</text>
+    <text x="372" y="82" font-weight="700" fill="#237047">« propre »</text>
+    <path d="M372 96 v130" stroke="#3a5bbf" stroke-width="4"/>
+    <path d="M362 216 l10 14 l10 -14 z" fill="#3a5bbf"/>
+    <text x="372" y="160" font-size="11" fill="#3a5bbf" transform="rotate(-90 384 160)">le froid descend</text>
+    <text x="372" y="250" font-weight="700" fill="#b4461f">Le plus</text>
+    <text x="372" y="266" font-weight="700" fill="#b4461f">« sale »</text>
+  </g>
+  <rect x="10" y="286" width="420" height="26" rx="7" fill="#e2ecfd"/>
+  <text x="20" y="304" font-size="12" fill="#17171a"><tspan font-weight="700" fill="#3a5bbf">Un seul frigo ?</tspan> Règle-le sur la température la plus basse.</text>
+  <text x="10" y="326" font-size="9.5" fill="#8c8a84">Source : guide officiel de bonnes pratiques d'hygiène de la restauration rapide (2024)</text>
+</svg>

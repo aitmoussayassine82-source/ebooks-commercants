@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Version restaurant (18/12/2026), adaptée de arbre-formation-hygiene.svg.
+       Sources : F32189, DRAAF Normandie (02/02/2026) — sources-officielles.md H5, H6, H23 ; R1 (restauration traditionnelle visée) -->
+  <rect width="440" height="420" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Ton restaurant : qui est formé à l'hygiène ?</text>
+  <g font-size="13">
+    <!-- Q1 -->
+    <rect x="10" y="40" width="290" height="58" rx="10" fill="#e2ecfd"/>
+    <text x="24" y="64" font-weight="700" fill="#17171a">Quelqu'un de ton équipe a-t-il suivi</text>
+    <text x="24" y="84" font-weight="700" fill="#17171a">la formation hygiène (14 h) ?</text>
+    <path d="M300 69 h30" stroke="#237047" stroke-width="3"/>
+    <text x="304" y="62" font-size="11" font-weight="700" fill="#237047">OUI</text>
+    <rect x="330" y="44" width="100" height="50" rx="10" fill="#dcf2e3" stroke="#237047"/>
+    <text x="380" y="66" text-anchor="middle" font-weight="700" fill="#237047">Formation</text>
+    <text x="380" y="84" text-anchor="middle" font-weight="700" fill="#237047">faite ✓</text>
+    <path d="M150 98 v22" stroke="#b4461f" stroke-width="3"/>
+    <text x="158" y="114" font-size="11" font-weight="700" fill="#b4461f">NON</text>
+    <!-- Q2 -->
+    <rect x="10" y="122" width="290" height="58" rx="10" fill="#e2ecfd"/>
+    <text x="24" y="146" font-weight="700" fill="#17171a">Quelqu'un a-t-il un diplôme du secteur</text>
+    <text x="24" y="166" font-weight="700" fill="#17171a">(cuisine, restauration…) ?</text>
+    <path d="M300 151 h30" stroke="#237047" stroke-width="3"/>
+    <text x="304" y="144" font-size="11" font-weight="700" fill="#237047">OUI</text>
+    <rect x="330" y="122" width="100" height="58" rx="10" fill="#fbfbf8" stroke="#8c8a84"/>
+    <text x="380" y="146" text-anchor="middle" font-size="12" fill="#17171a">Vérifie qu'il est</text>
+    <text x="380" y="164" text-anchor="middle" font-size="12" fill="#17171a">dans la liste</text>
+    <path d="M150 180 v22" stroke="#b4461f" stroke-width="3"/>
+    <text x="158" y="196" font-size="11" font-weight="700" fill="#b4461f">NON</text>
+    <!-- Q3 -->
+    <rect x="10" y="204" width="290" height="78" rx="10" fill="#e2ecfd"/>
+    <text x="24" y="228" font-weight="700" fill="#17171a">Quelqu'un a-t-il 3 ans d'expérience</text>
+    <text x="24" y="248" font-weight="700" fill="#17171a">comme gestionnaire ou exploitant</text>
+    <text x="24" y="268" font-weight="700" fill="#17171a">dans le secteur alimentaire ?</text>
+    <path d="M300 243 h30" stroke="#237047" stroke-width="3"/>
+    <text x="304" y="236" font-size="11" font-weight="700" fill="#237047">OUI</text>
+    <rect x="330" y="214" width="100" height="58" rx="10" fill="#dcf2e3" stroke="#237047"/>
+    <text x="380" y="238" text-anchor="middle" font-weight="700" fill="#237047">Dispensé ✓</text>
+    <text x="380" y="258" text-anchor="middle" font-size="11" fill="#17171a">garde les preuves</text>
+    <path d="M150 282 v22" stroke="#b4461f" stroke-width="3"/>
+    <text x="158" y="298" font-size="11" font-weight="700" fill="#b4461f">NON</text>
+    <!-- Action -->
+    <rect x="10" y="306" width="420" height="80" rx="10" fill="#ffe5db" stroke="#b4461f"/>
+    <text x="24" y="332" font-weight="700" fill="#b4461f">À faire : inscris une personne à la formation</text>
+    <text x="24" y="352" fill="#17171a">14 h minimum, chez un organisme autorisé par la DRAAF.</text>
+    <text x="24" y="372" fill="#17171a">Sans date limite de validité : une seule fois suffit.</text>
+  </g>
+  <text x="10" y="410" font-size="9.5" fill="#8c8a84">Sources : service-public (F32189) · DRAAF Normandie (02/02/2026)</text>
+</svg>

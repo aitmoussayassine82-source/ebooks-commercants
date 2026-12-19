@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Sources : F34201 (service-public), page Alim'confiance du ministère de l'Agriculture — sources-officielles.md H4 -->
+  <rect width="440" height="340" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Après le contrôle : ce qui est publié</text>
+  <text x="10" y="44" font-size="12" fill="#5d5f66">Sur Alim'confiance, visible par tous pendant 1 an</text>
+  <g font-size="13">
+    <rect x="10" y="60" width="420" height="58" rx="9" fill="#dcf2e3"/>
+    <rect x="10" y="60" width="12" height="58" rx="6" fill="#237047"/>
+    <text x="36" y="84" font-weight="700" fill="#237047">Très satisfaisant</text>
+    <text x="36" y="104" fill="#17171a">Tout est conforme (ou presque).</text>
+
+    <rect x="10" y="126" width="420" height="58" rx="9" fill="#eef5e6"/>
+    <rect x="10" y="126" width="12" height="58" rx="6" fill="#6a9a3a"/>
+    <text x="36" y="150" font-weight="700" fill="#4f7a26">Satisfaisant</text>
+    <text x="36" y="170" fill="#17171a">Avertissement, mais pas de sanction.</text>
+
+    <rect x="10" y="192" width="420" height="58" rx="9" fill="#ffe5db"/>
+    <rect x="10" y="192" width="12" height="58" rx="6" fill="#b4461f"/>
+    <text x="36" y="216" font-weight="700" fill="#b4461f">À améliorer</text>
+    <text x="36" y="236" fill="#17171a">Mise en demeure de corriger + nouveau contrôle.</text>
+
+    <rect x="10" y="258" width="420" height="58" rx="9" fill="#ffe5db"/>
+    <rect x="10" y="258" width="12" height="58" rx="6" fill="#c8361f"/>
+    <text x="36" y="282" font-weight="700" fill="#c8361f">À corriger de manière urgente</text>
+    <text x="36" y="302" fill="#17171a">Danger pour les clients : fermeture possible.</text>
+  </g>
+  <text x="10" y="334" font-size="9.5" fill="#8c8a84">Sources : service-public.gouv.fr (F34201) · agriculture.gouv.fr (Alim'confiance)</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <rect width="440" height="210" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les 3 gestes du froid, chaque jour</text>
+  <g text-anchor="middle">
+    <circle cx="75" cy="95" r="44" fill="#e2ecfd" stroke="#3a5bbf" stroke-width="3"/>
+    <text x="75" y="90" font-size="24" font-weight="800" fill="#3a5bbf">1</text>
+    <text x="75" y="113" font-size="14" font-weight="700" fill="#17171a">Mesurer</text>
+    <circle cx="220" cy="95" r="44" fill="#dcf2e3" stroke="#237047" stroke-width="3"/>
+    <text x="220" y="90" font-size="24" font-weight="800" fill="#237047">2</text>
+    <text x="220" y="113" font-size="14" font-weight="700" fill="#17171a">Noter</text>
+    <circle cx="365" cy="95" r="44" fill="#ffe5db" stroke="#b4461f" stroke-width="3"/>
+    <text x="365" y="90" font-size="24" font-weight="800" fill="#b4461f">3</text>
+    <text x="365" y="113" font-size="14" font-weight="700" fill="#17171a">Réagir</text>
+    <g font-size="12.5" fill="#17171a">
+      <text x="75" y="166">Lis le thermomètre</text><text x="75" y="183">de chaque frigo</text>
+      <text x="220" y="166">Date, heure,</text><text x="220" y="183">température, initiales</text>
+      <text x="365" y="166">Trop chaud ? Note</text><text x="365" y="183">ce que tu as fait</text>
+    </g>
+  </g>
+  <g stroke="#8c8a84" stroke-width="3" fill="none">
+    <path d="M126 95 h44 m-9 -7 l9 7 l-9 7"/><path d="M271 95 h44 m-9 -7 l9 7 l-9 7"/>
+  </g>
+</svg>

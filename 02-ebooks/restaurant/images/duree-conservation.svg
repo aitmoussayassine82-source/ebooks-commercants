@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : GBPH restauration rapide 2024, p. 84 et p. 237 — sources-officielles.md H25, H28 -->
+  <rect width="440" height="290" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Combien de temps garder tes papiers ?</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="44" width="90" height="62" rx="9" fill="#dcf2e3" stroke="#237047"/>
+    <text x="55" y="80" text-anchor="middle" font-size="18" font-weight="700" fill="#237047">6 mois</text>
+    <text x="114" y="64" font-weight="700">Étiquettes et bons des produits frais</text>
+    <text x="114" y="81" font-size="11.5">date limite de moins de 3 mois ou sans date</text>
+    <text x="114" y="97" font-size="11.5">(viande, légumes…), à partir de la livraison</text>
+    <rect x="10" y="118" width="90" height="62" rx="9" fill="#e2ecfd" stroke="#3a5bbf"/>
+    <text x="55" y="154" text-anchor="middle" font-size="18" font-weight="700" fill="#3a5bbf">3 ans</text>
+    <text x="114" y="138" font-weight="700">Tes fiches de contrôle</text>
+    <text x="114" y="155" font-size="11.5">températures, nettoyage, huile, bons de</text>
+    <text x="114" y="171" font-size="11.5">livraison avec température, actions correctives</text>
+    <rect x="10" y="192" width="90" height="62" rx="9" fill="#ffe5db" stroke="#b4461f"/>
+    <text x="55" y="228" text-anchor="middle" font-size="18" font-weight="700" fill="#b4461f">5 ans</text>
+    <text x="114" y="212" font-weight="700">Les autres produits</text>
+    <text x="114" y="229" font-size="11.5">épicerie, conserves, boissons…</text>
+    <text x="114" y="245" font-size="11.5">à partir de la livraison</text>
+  </g>
+  <text x="10" y="282" font-size="9.5" fill="#8c8a84">Source : guide officiel restauration rapide (2024), p. 84 et 237</text>
+</svg>

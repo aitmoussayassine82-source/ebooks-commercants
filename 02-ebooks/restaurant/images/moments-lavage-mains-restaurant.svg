@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : GBPH Restaurateur 2015, p. 13-14 ; F32189 — sources-officielles.md H18, RG3, RG4. Pas de dégradé. -->
+  <rect width="440" height="330" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Quand se laver les mains ?</text>
+  <text x="10" y="44" font-size="12" fill="#5d5f66">Au minimum, à chacun de ces moments</text>
+  <g font-size="12.5" fill="#17171a">
+    <g transform="translate(10,58)"><rect width="205" height="52" rx="8" fill="#e2ecfd"/><circle cx="22" cy="26" r="13" fill="#3a5bbf"/><text x="22" y="31" fill="#fff" font-weight="700" text-anchor="middle">1</text><text x="44" y="22">En arrivant, et en</text><text x="44" y="38">reprenant après une pause</text></g>
+    <g transform="translate(225,58)"><rect width="205" height="52" rx="8" fill="#ffe5db"/><circle cx="22" cy="26" r="13" fill="#b4461f"/><text x="22" y="31" fill="#fff" font-weight="700" text-anchor="middle">2</text><text x="44" y="31">Après les toilettes</text></g>
+    <g transform="translate(10,118)"><rect width="205" height="52" rx="8" fill="#e2ecfd"/><circle cx="22" cy="26" r="13" fill="#3a5bbf"/><text x="22" y="31" fill="#fff" font-weight="700" text-anchor="middle">3</text><text x="44" y="22">Après s'être mouché, avoir</text><text x="44" y="38">toussé, touché nez, cheveux</text></g>
+    <g transform="translate(225,118)"><rect width="205" height="52" rx="8" fill="#ffe5db"/><circle cx="22" cy="26" r="13" fill="#b4461f"/><text x="22" y="31" fill="#fff" font-weight="700" text-anchor="middle">4</text><text x="44" y="22">Après les poubelles,</text><text x="44" y="38">les déchets, les emballages</text></g>
+    <g transform="translate(10,178)"><rect width="205" height="52" rx="8" fill="#ffe5db"/><circle cx="22" cy="26" r="13" fill="#b4461f"/><text x="22" y="31" fill="#fff" font-weight="700" text-anchor="middle">5</text><text x="44" y="22">Après les produits bruts :</text><text x="44" y="38">œufs en coquille, épluchage</text></g>
+    <g transform="translate(225,178)"><rect width="205" height="52" rx="8" fill="#dcf2e3"/><circle cx="22" cy="26" r="13" fill="#237047"/><text x="22" y="31" fill="#fff" font-weight="700" text-anchor="middle">6</text><text x="44" y="22">Avant les tâches et</text><text x="44" y="38">les produits sensibles</text></g>
+  </g>
+  <rect x="10" y="240" width="420" height="52" rx="8" fill="#dcf2e3"/>
+  <text x="22" y="261" font-size="12.5" font-weight="700" fill="#237047">Comment ? Eau tiède, savon liquide, 20 secondes de savon,</text>
+  <text x="22" y="280" font-size="12.5" font-weight="700" fill="#237047">rinçage, puis essuie-mains en papier jetable.</text>
+  <text x="10" y="318" font-size="9.5" fill="#8c8a84">Sources : guide officiel « Restaurateur » (2015), p. 13-14 ; service-public (F32189)</text>
+</svg>

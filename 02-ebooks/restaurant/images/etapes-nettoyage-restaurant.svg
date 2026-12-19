@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : GBPH Restaurateur (version novembre 2015), p. 16-18 — sources-officielles.md RG18 (reco. du guide).
+       Adapté de etapes-nettoyage.svg (Snack), qui citait le guide restauration rapide (H29, interdit pour le restaurant).
+       Version 0.1 — 18/12/2026. -->
+  <rect width="440" height="330" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Nettoyer et désinfecter : les 4 étapes</text>
+  <g font-size="12.5" fill="#17171a">
+    <g>
+      <circle cx="30" cy="60" r="16" fill="#8c8a84"/><text x="30" y="65" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+      <text x="56" y="56" font-weight="700">Débarrasser</text><text x="56" y="72" font-size="11.5">enlever les aliments de la zone, démonter si besoin</text>
+    </g>
+    <g>
+      <circle cx="30" cy="110" r="16" fill="#b4461f"/><text x="30" y="115" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+      <text x="56" y="106" font-weight="700" fill="#b4461f">Prélaver</text><text x="56" y="122" font-size="11.5">enlever les restes et le plus gros de la saleté</text>
+    </g>
+    <g>
+      <circle cx="30" cy="160" r="16" fill="#237047"/><text x="30" y="165" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+      <text x="56" y="156" font-weight="700" fill="#237047">Laver et désinfecter</text><text x="56" y="172" font-size="11.5">en respectant le TACT (voir en bas)</text>
+    </g>
+    <g>
+      <circle cx="30" cy="210" r="16" fill="#3a5bbf"/><text x="30" y="215" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+      <text x="56" y="206" font-weight="700" fill="#3a5bbf">Rincer</text><text x="56" y="222" font-size="11.5">enlever les restes de produit</text>
+    </g>
+  </g>
+  <path d="M30 76 v18 M30 126 v18 M30 176 v18" stroke="#d9d6cf" stroke-width="3"/>
+  <rect x="10" y="244" width="420" height="58" rx="8" fill="#ffe5db"/>
+  <text x="22" y="266" font-size="12.5" fill="#17171a"><tspan font-weight="700" fill="#c8361f">TACT :</tspan> Température · Action mécanique (frotter)</text>
+  <text x="22" y="286" font-size="12.5" fill="#17171a">· Concentration (la dose) · Temps d'action. Suis la notice du produit.</text>
+  <text x="10" y="322" font-size="9.5" fill="#8c8a84">Source : guide officiel « Restaurateur » (version novembre 2015), p. 16-18.</text>
+</svg>

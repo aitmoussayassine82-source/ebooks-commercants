@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Pack Restaurant, ebook 1, ch. 7. Schéma d'illustration (pas de chiffre).
+       Ce que tu gardes : sources-officielles.md H13 (F32189). Créé le 18/12/2026. -->
+  <defs>
+    <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5d5f66"/>
+    </marker>
+    <marker id="fleche-rouge" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b4461f"/>
+    </marker>
+  </defs>
+  <rect width="440" height="300" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Remonter le chemin d'un produit</text>
+
+  <!-- 4 étapes -->
+  <rect x="10" y="44" width="92" height="66" rx="8" fill="#fbfbf8" stroke="#d9d6cf"/>
+  <text x="56" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#17171a">Fabricant</text>
+  <text x="56" y="84" text-anchor="middle" font-size="10" fill="#5d5f66">fabrique</text>
+  <text x="56" y="97" text-anchor="middle" font-size="10" fill="#5d5f66">le lot</text>
+
+  <rect x="119" y="44" width="92" height="66" rx="8" fill="#fbfbf8" stroke="#d9d6cf"/>
+  <text x="165" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#17171a">Fournisseur</text>
+  <text x="165" y="84" text-anchor="middle" font-size="10" fill="#5d5f66">te livre, avec</text>
+  <text x="165" y="97" text-anchor="middle" font-size="10" fill="#5d5f66">un bon de livraison</text>
+
+  <rect x="228" y="44" width="92" height="66" rx="8" fill="#fbfbf8" stroke="#b4461f" stroke-width="2"/>
+  <text x="274" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#b4461f">Ton restaurant</text>
+  <text x="274" y="84" text-anchor="middle" font-size="10" fill="#5d5f66">reçoit, range,</text>
+  <text x="274" y="97" text-anchor="middle" font-size="10" fill="#5d5f66">cuisine</text>
+
+  <rect x="337" y="44" width="92" height="66" rx="8" fill="#fbfbf8" stroke="#d9d6cf"/>
+  <text x="383" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#17171a">L'assiette</text>
+  <text x="383" y="84" text-anchor="middle" font-size="10" fill="#5d5f66">servie</text>
+  <text x="383" y="97" text-anchor="middle" font-size="10" fill="#5d5f66">en salle</text>
+
+  <line x1="103" y1="77" x2="117" y2="77" stroke="#5d5f66" stroke-width="2" marker-end="url(#fleche)"/>
+  <line x1="212" y1="77" x2="226" y2="77" stroke="#5d5f66" stroke-width="2" marker-end="url(#fleche)"/>
+  <line x1="321" y1="77" x2="335" y2="77" stroke="#5d5f66" stroke-width="2" marker-end="url(#fleche)"/>
+
+  <!-- Retour en arrière -->
+  <line x1="383" y1="124" x2="56" y2="124" stroke="#b4461f" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#fleche-rouge)"/>
+  <text x="220" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#b4461f">Un lot pose problème ? Tes papiers disent si tu l'as reçu, et quand.</text>
+
+  <!-- Ce que tu gardes -->
+  <rect x="10" y="160" width="420" height="108" rx="8" fill="#fbfbf8" stroke="#d9d6cf"/>
+  <text x="24" y="182" font-size="12.5" font-weight="700" fill="#17171a">Ce que tu gardes (service-public)</text>
+  <circle cx="30" cy="201" r="4" fill="#b4461f"/>
+  <text x="42" y="205" font-size="11" fill="#17171a">Les coordonnées de tes fournisseurs</text>
+  <circle cx="30" cy="224" r="4" fill="#b4461f"/>
+  <text x="42" y="228" font-size="11" fill="#17171a">Tes fiches de réception (ce que tu as reçu, et quand)</text>
+  <circle cx="30" cy="247" r="4" fill="#b4461f"/>
+  <text x="42" y="251" font-size="11" fill="#17171a">Tes fiches de non-conformité (produits refusés ou jetés)</text>
+
+  <text x="10" y="290" font-size="9.5" fill="#8c8a84">Source : service-public (F32189) ; règlement (CE) 178/2002. Schéma simplifié.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Sources : GBPH Restaurateur (version novembre 2015), p. 27-29 — sources-officielles.md RG21, RG22 (reco. du guide) ;
+       F32189 (poubelles à couvercle et à pédale) — H19.
+       Adapté de barrieres-nuisibles.svg (Snack), qui citait le guide restauration rapide (H31, interdit pour le restaurant).
+       Version 0.1 — 18/12/2026. -->
+  <rect width="440" height="300" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">3 barrières contre les nuisibles</text>
+  <g font-size="12" fill="#17171a">
+    <rect x="10" y="40" width="420" height="68" rx="10" fill="#e2ecfd" stroke="#3a5bbf"/>
+    <circle cx="38" cy="74" r="16" fill="#3a5bbf"/><text x="38" y="79" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+    <text x="64" y="64" font-size="13" font-weight="700" fill="#3a5bbf">Les empêcher d'entrer</text>
+    <text x="64" y="82">portes et fenêtres fermées (ou moustiquaires),</text>
+    <text x="64" y="98">trous bouchés, siphons en place</text>
+    <rect x="10" y="118" width="420" height="68" rx="10" fill="#dcf2e3" stroke="#237047"/>
+    <circle cx="38" cy="152" r="16" fill="#237047"/><text x="38" y="157" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+    <text x="64" y="142" font-size="13" font-weight="700" fill="#237047">Ne rien leur laisser</text>
+    <text x="64" y="160">rien posé au sol, poubelles à couvercle,</text>
+    <text x="64" y="176">livraisons contrôlées</text>
+    <rect x="10" y="196" width="420" height="68" rx="10" fill="#ffe5db" stroke="#b4461f"/>
+    <circle cx="38" cy="230" r="16" fill="#b4461f"/><text x="38" y="235" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+    <text x="64" y="220" font-size="13" font-weight="700" fill="#b4461f">Surveiller et réagir vite</text>
+    <text x="64" y="238">traces repérées et signalées sans délai,</text>
+    <text x="64" y="254">pièges et appâts notés sur un plan</text>
+  </g>
+  <text x="10" y="290" font-size="9.5" fill="#8c8a84">Sources : guide officiel « Restaurateur » (nov. 2015), p. 27-29 ; service-public F32189</text>
+</svg>

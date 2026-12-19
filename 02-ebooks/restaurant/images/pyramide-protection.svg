@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- D13, D17 -->
+  <rect width="440" height="350" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">D'abord le danger, ensuite le gant</text>
+  <rect x="30.0" y="42" width="380" height="48" rx="8" fill="#fbfbf8" stroke="#237047" stroke-width="2"/>
+  <text x="220" y="62" font-size="12.5" font-weight="700" fill="#237047" text-anchor="middle">1. Supprimer le danger</text>
+  <text x="220" y="79" font-size="11" fill="#17171a" text-anchor="middle">Ex. : supprimer une marche</text>
+  <rect x="55.0" y="100" width="330" height="48" rx="8" fill="#fbfbf8" stroke="#237047" stroke-width="2"/>
+  <text x="220" y="120" font-size="12.5" font-weight="700" fill="#237047" text-anchor="middle">2. Réduire à la source</text>
+  <text x="220" y="137" font-size="11" fill="#17171a" text-anchor="middle">Ex. : friteuse à vidange automatique</text>
+  <rect x="80.0" y="158" width="280" height="48" rx="8" fill="#fbfbf8" stroke="#17171a" stroke-width="2"/>
+  <text x="220" y="178" font-size="12.5" font-weight="700" fill="#17171a" text-anchor="middle">3. Protéger tout le monde</text>
+  <text x="220" y="195" font-size="11" fill="#17171a" text-anchor="middle">Ex. : main courante, chariot</text>
+  <rect x="105.0" y="216" width="230" height="48" rx="8" fill="#fbfbf8" stroke="#b4461f" stroke-width="2"/>
+  <text x="220" y="236" font-size="12.5" font-weight="700" fill="#b4461f" text-anchor="middle">4. Protéger la personne (EPI)</text>
+  <text x="220" y="253" font-size="11" fill="#17171a" text-anchor="middle">Ex. : gants, tablier</text>
+  <rect x="30.0" y="274" width="380" height="48" rx="8" fill="#fbfbf8" stroke="#5b4bb7" stroke-width="2"/>
+  <text x="220" y="294" font-size="12.5" font-weight="700" fill="#5b4bb7" text-anchor="middle">5. Former et informer</text>
+  <text x="220" y="311" font-size="11" fill="#17171a" text-anchor="middle">À l'embauche et à chaque changement</text>
+
+  <text x="10" y="342" font-size="9.5" fill="#8c8a84">Source : Code du travail L4121-2 (principes généraux de prévention) · inrs.fr</text>
+</svg>

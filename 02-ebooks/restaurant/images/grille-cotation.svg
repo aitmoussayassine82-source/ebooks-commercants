@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 288" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- D12 — proposition du guide -->
+  <rect width="440" height="288" fill="#ffffff"/>
+  <text x="10" y="22" font-size="16" font-weight="700" fill="#17171a">Gravité × fréquence : la grille proposée</text>
+  <text x="210" y="44" font-size="12" font-weight="700" fill="#17171a" text-anchor="middle">Fréquence →</text>
+  <text x="40" y="162" font-size="12" font-weight="700" fill="#17171a" text-anchor="middle" transform="rotate(-90 40 162)">← Gravité</text>
+  <text x="135.0" y="57" font-size="11" fill="#17171a" text-anchor="middle">1</text>
+  <text x="185.0" y="57" font-size="11" fill="#17171a" text-anchor="middle">2</text>
+  <text x="235.0" y="57" font-size="11" fill="#17171a" text-anchor="middle">3</text>
+  <text x="285.0" y="57" font-size="11" fill="#17171a" text-anchor="middle">4</text>
+  <text x="98" y="91.0" font-size="11" fill="#17171a" text-anchor="middle">4</text>
+  <rect x="110" y="62" width="47" height="47" rx="4" fill="#fff4c9"/>
+  <text x="134.0" y="91.0" font-size="14" font-weight="700" fill="#b06a00" text-anchor="middle">4</text>
+  <rect x="160" y="62" width="47" height="47" rx="4" fill="#fff4c9"/>
+  <text x="184.0" y="91.0" font-size="14" font-weight="700" fill="#b06a00" text-anchor="middle">8</text>
+  <rect x="210" y="62" width="47" height="47" rx="4" fill="#ffe5db"/>
+  <text x="234.0" y="91.0" font-size="14" font-weight="700" fill="#c8361f" text-anchor="middle">12</text>
+  <rect x="260" y="62" width="47" height="47" rx="4" fill="#ffe5db"/>
+  <text x="284.0" y="91.0" font-size="14" font-weight="700" fill="#c8361f" text-anchor="middle">16</text>
+  <text x="98" y="141.0" font-size="11" fill="#17171a" text-anchor="middle">3</text>
+  <rect x="110" y="112" width="47" height="47" rx="4" fill="#dcf2e3"/>
+  <text x="134.0" y="141.0" font-size="14" font-weight="700" fill="#237047" text-anchor="middle">3</text>
+  <rect x="160" y="112" width="47" height="47" rx="4" fill="#fff4c9"/>
+  <text x="184.0" y="141.0" font-size="14" font-weight="700" fill="#b06a00" text-anchor="middle">6</text>
+  <rect x="210" y="112" width="47" height="47" rx="4" fill="#ffe5db"/>
+  <text x="234.0" y="141.0" font-size="14" font-weight="700" fill="#c8361f" text-anchor="middle">9</text>
+  <rect x="260" y="112" width="47" height="47" rx="4" fill="#ffe5db"/>
+  <text x="284.0" y="141.0" font-size="14" font-weight="700" fill="#c8361f" text-anchor="middle">12</text>
+  <text x="98" y="191.0" font-size="11" fill="#17171a" text-anchor="middle">2</text>
+  <rect x="110" y="162" width="47" height="47" rx="4" fill="#dcf2e3"/>
+  <text x="134.0" y="191.0" font-size="14" font-weight="700" fill="#237047" text-anchor="middle">2</text>
+  <rect x="160" y="162" width="47" height="47" rx="4" fill="#fff4c9"/>
+  <text x="184.0" y="191.0" font-size="14" font-weight="700" fill="#b06a00" text-anchor="middle">4</text>
+  <rect x="210" y="162" width="47" height="47" rx="4" fill="#fff4c9"/>
+  <text x="234.0" y="191.0" font-size="14" font-weight="700" fill="#b06a00" text-anchor="middle">6</text>
+  <rect x="260" y="162" width="47" height="47" rx="4" fill="#fff4c9"/>
+  <text x="284.0" y="191.0" font-size="14" font-weight="700" fill="#b06a00" text-anchor="middle">8</text>
+  <text x="98" y="241.0" font-size="11" fill="#17171a" text-anchor="middle">1</text>
+  <rect x="110" y="212" width="47" height="47" rx="4" fill="#dcf2e3"/>
+  <text x="134.0" y="241.0" font-size="14" font-weight="700" fill="#237047" text-anchor="middle">1</text>
+  <rect x="160" y="212" width="47" height="47" rx="4" fill="#dcf2e3"/>
+  <text x="184.0" y="241.0" font-size="14" font-weight="700" fill="#237047" text-anchor="middle">2</text>
+  <rect x="210" y="212" width="47" height="47" rx="4" fill="#dcf2e3"/>
+  <text x="234.0" y="241.0" font-size="14" font-weight="700" fill="#237047" text-anchor="middle">3</text>
+  <rect x="260" y="212" width="47" height="47" rx="4" fill="#fff4c9"/>
+  <text x="284.0" y="241.0" font-size="14" font-weight="700" fill="#b06a00" text-anchor="middle">4</text>
+  <rect x="330" y="92" width="14" height="14" rx="3" fill="#ffe5db" stroke="#c8361f"/>
+  <text x="350" y="103" font-size="10.5" fill="#c8361f" font-weight="700">9 à 16</text>
+  <text x="350" y="117" font-size="10" fill="#17171a">priorité haute</text>
+  <rect x="330" y="128" width="14" height="14" rx="3" fill="#fff4c9" stroke="#b06a00"/>
+  <text x="350" y="139" font-size="10.5" fill="#b06a00" font-weight="700">4 à 8</text>
+  <text x="350" y="153" font-size="10" fill="#17171a">à traiter bientôt</text>
+  <rect x="330" y="164" width="14" height="14" rx="3" fill="#dcf2e3" stroke="#237047"/>
+  <text x="350" y="175" font-size="10.5" fill="#237047" font-weight="700">1 à 3</text>
+  <text x="350" y="189" font-size="10" fill="#17171a">à surveiller</text>
+  <text x="10" y="282" font-size="9.5" fill="#8c8a84">Grille proposée par ce guide (méthode libre : inrs.fr, F35360)</text>
+</svg>
