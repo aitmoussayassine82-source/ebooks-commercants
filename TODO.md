@@ -124,11 +124,16 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 ## Pack Restaurant (lancé le 18/12/2026)
 - [x] 🔴 Sources Restaurant : R1-R17, RS1-RS22, RD1-RD18 dans `sources-officielles.md` (18/12/2026)
 - [x] 🔴 Plan des 3 ebooks : `02-ebooks/restaurant/plan-du-pack.md` (18/12/2026)
-- [ ] 🔴 **Yassine : valider le plan du pack Restaurant**
+- [x] 🔴 Yassine : plan du pack Restaurant validé (18/12/2026, « oui vasy »)
 - [ ] 🔴 Yassine / Brahim : accepter ou non les guides DREETS comme source pour la convention HCR (a-verifier n° 70)
 - [ ] 🔴 Yassine : ouvrir dans un navigateur le GBPH Restaurateur, l'arrêté du 21/12/2009, la fiche DGCCRF « Restaurants », la convention HCR sur Légifrance (a-verifier n° 62-63, 67, 71-73, 78)
 - [ ] 🟠 Corriger « interdiction de fumer » → « espace sans tabac » dans les ebooks Snack (a-verifier n° 69)
-- [ ] Rédaction chapitre par chapitre après validation du plan
+- [x] 🔴 Ebook 1 « Contrôle d'hygiène sans stress » : guide Restaurateur lu (RG1-RG24), 13 chapitres rédigés et relus, fin de l'ebook, couverture (19/12/2026)
+- [ ] 🔴 PDF final de l'ebook 1 : WeasyPrint ne marche pas sur ce PC (bibliothèques GTK manquantes). Aperçu fait avec Chrome (sans numéros de page dans le sommaire). À refaire avec WeasyPrint (voir README).
+- [ ] 🔴 Yassine : relire l'ebook 1 Restaurant, puis Brahim valide
+- [ ] 🔴 Points ouverts de l'ebook 1 : a-verifier n° 63-67, 82-91 (réchauffage, blessure, bois, surgelés, durées de conservation, désinfectant, licence…)
+- [ ] 🟠 Retirer de `02-ebooks/restaurant/images/` les copies Snack non utilisées avant publication
+- [ ] Ebooks 2 (équipe, HCR) et 3 (document unique), Excel Restaurant (sans « 10 °C » ni « 3 ans »), affiche lavage des mains Restaurant
 
 ## Marque Premier Pas et réseaux (16/12/2026)
 - [x] Logo : 4 pistes, choix de la piste B « en rond » (pastille + badge) → `00-strategie/logo/final/`, envoyé au Drive

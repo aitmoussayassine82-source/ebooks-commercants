@@ -7,7 +7,9 @@
      produits ménagers « non autorisés », serpillières / chiffons / spirales inox, schéma en 5 étapes, durée de 3 ans des fiches.
      Schéma : etapes-nettoyage-restaurant.svg (4 étapes du guide Restaurateur, RG18).
      Point ouvert : durée de conservation des fiches de nettoyage pour le restaurant (même point que ch. 4 et 7).
-     Version 0.1 — 18/12/2026 — rédigé sans validation chapitre par chapitre (demande de Yassine). -->
+     Version 0.1 — 18/12/2026 — rédigé sans validation chapitre par chapitre (demande de Yassine).
+     Version 0.2 — Corrigé après relecture le 19/12/2026 (poubelles « tampon » p. 25, aliments protégés p. 16,
+     numéro d'homologation [À VÉRIFIER], URL F34201 de H4, fichier Excel sans fonction promise, conseils signalés). -->
 
 # Chapitre 8 — Le nettoyage et la désinfection
 
@@ -27,13 +29,13 @@ Le mardi suivant, le contrôleur regarde sous les fourneaux, les joints de la ch
 - au pire, la **fermeture de l'établissement** ;
 - et surtout : des microbes qui passent d'une planche, d'un couteau ou d'une trancheuse à l'assiette de tes clients.
 
-**La bonne nouvelle** : un plan d'une page, les bons produits, et une fiche cochée chaque jour. Le guide officiel des restaurateurs te donne même des exemples tout prêts.
+**La bonne nouvelle** : le guide officiel des restaurateurs te donne des exemples à adapter. Notre conseil : un plan d'une page, les bons produits, et une fiche cochée chaque jour.
 
 ## La règle en 3 phrases
 
 1. Le contrôleur peut te demander tes **fiches de nettoyage et de désinfection**, **datées et signées**, et les **fiches techniques** de tes produits d'entretien.
 2. Le guide officiel des restaurateurs recommande un **plan de nettoyage et de désinfection** : quoi, avec quel produit et quelle dose, comment, quand, et qui.
-3. Il recommande aussi des **produits faits pour le contact alimentaire**, et de **ne jamais nettoyer en présence d'aliments**.
+3. Il recommande aussi des **produits faits pour le contact alimentaire**, et de **ne pas nettoyer quand des aliments sont là, ou alors de bien les protéger**.
 
 ## Pourquoi c'est important
 
@@ -41,13 +43,13 @@ Le **nettoyage** enlève la saleté que tu vois : gras, miettes, sauce. La **dé
 
 Dans un restaurant, tout va vite pendant le service. Une planche qui a servi pour la volaille crue peut servir ensuite pour la salade. Si elle n'a pas été bien nettoyée et désinfectée entre les deux, les microbes passent.
 
-C'est pour ça que le guide officiel des restaurateurs donne une méthode **en 4 étapes**, toujours dans le même ordre :
+C'est pour ça que le guide officiel des restaurateurs donne une **méthode en 4 étapes** (le prélavage sert surtout quand c'est très sale) :
 
 ![Nettoyer et désinfecter : les 4 étapes](../../images/etapes-nettoyage-restaurant.svg)
 
 ## Pour ton restaurant
 
-**Le guide officiel des restaurateurs.** Ce chapitre s'appuie sur le guide de bonnes pratiques d'hygiène « Restaurateur » (version de novembre 2015), validé officiellement. Il vise les restaurants traditionnels, les pizzerias, les crêperies, les cafés-brasseries. Comme tous ces guides, il est d'**application volontaire** (chapitre 4). Quand on écrit « le guide recommande », c'est une **bonne pratique conseillée**, pas un texte de loi.
+**Le guide officiel des restaurateurs.** Ce chapitre s'appuie sur le guide de bonnes pratiques d'hygiène « Restaurateur » (version de novembre 2015), validé officiellement. Il vise la restauration commerciale : restaurants traditionnels, pizzerias, crêperies, cafés-brasseries, « à l'exclusion des chaînes ». Comme tous ces guides, il est d'**application volontaire** (chapitre 4). Quand on écrit « le guide recommande », c'est une **bonne pratique conseillée**, pas un texte de loi.
 
 ::: garder-ensemble
 **Ton plan de nettoyage.** Le guide recommande qu'il dise : **quoi** (la surface ou le matériel), **quel produit et quelle dose**, **comment**, **quand**, et **qui**. Le guide donne des **fréquences d'exemple**. Il précise qu'elles sont **à personnaliser** selon ton restaurant et tes produits. En voici une partie :
@@ -75,7 +77,7 @@ C'est pour ça que le guide officiel des restaurateurs donne une méthode **en 4
 **Les bons produits.** Le guide recommande :
 
 - pour le **nettoyant** (détergent) : la mention **« apte au contact alimentaire »** sur l'étiquette ;
-- pour le **désinfectant** : un **numéro d'homologation** sur l'étiquette. L'**eau de Javel** est une exception : elle n'a pas de numéro ;
+- pour le **désinfectant** : le guide (2015) parle d'un **numéro d'homologation** sur l'étiquette <span class="a-verifier">[À VÉRIFIER : mention actuelle sur l'étiquette d'un désinfectant]</span>. En cas de doute, demande la fiche technique à ton fournisseur. L'**eau de Javel** est une exception : d'après le guide, elle n'a pas de numéro ;
 - la **fiche technique** et la **fiche de données de sécurité** de chaque produit, gardées dans ton restaurant. Demande-les à ton fournisseur. Le contrôleur peut demander les fiches techniques ;
 - les produits **rangés à part**, dans une zone réservée, loin des aliments.
 
@@ -90,16 +92,16 @@ C'est pour ça que le guide officiel des restaurateurs donne une méthode **en 4
 
 **Le matériel.** Le guide **déconseille** les **éponges**, les **raclettes en mousse** et le **matériel en bois**.
 
-**Pas de nettoyage à côté des aliments.** Le guide recommande de ne pas nettoyer ni désinfecter quand des aliments sont là. C'est l'étape 1 : **débarrasser**. Range la mise en place au froid avant de sortir les produits.
+**Pas de nettoyage à côté des aliments.** Le guide recommande de ne pas nettoyer ni désinfecter quand des aliments sont là, ou alors de bien les protéger. C'est l'étape 1 : **débarrasser**. Range la mise en place au froid avant de sortir les produits.
 
 **Hotte, friteuse, bac à graisse.** Le contrôleur peut te demander l'**entretien de tes hottes** et le **contrôle de tes huiles de friture**. Un **bac à graisse** est **obligatoire**. Les **huiles de friture usagées** doivent être collectées par un **organisme agréé**. Le guide recommande de **garder le bon d'enlèvement**.
 
 **Les poubelles et les déchets.** Tes poubelles doivent avoir un **couvercle** et une **pédale**. Le guide recommande aussi :
 
 - un **sac** dans chaque poubelle ;
-- les poubelles de cuisine **vidées au minimum à la fin de chaque demi-journée** ;
-- **nettoyées et désinfectées au moins à chaque fin de journée** ;
-- vidées dans les poubelles de rue (de voirie) **au moins chaque jour** ;
+- si tu as de **petites poubelles près des plans de travail**, vide-les dans la poubelle de la cuisine **au minimum à la fin de chaque demi-journée** ;
+- les poubelles **nettoyées et désinfectées au moins à chaque fin de journée** ;
+- les poubelles de cuisine vidées dans les poubelles de rue (de voirie) **au moins chaque jour** ;
 - une **zone réservée** aux poubelles de voirie.
 
 Et depuis le **1er janvier 2024**, tous les professionnels doivent **trier à la source leurs biodéchets** (les restes et déchets alimentaires).
@@ -123,21 +125,21 @@ Et depuis le **1er janvier 2024**, tous les professionnels doivent **trier à la
 - Avoir des **poubelles à couvercle et à pédale**.
 - **Trier tes biodéchets** à la source.
 - **Bonne pratique (guide)** : écrire ton **plan de nettoyage** (quoi, produit et dose, comment, quand, qui), à partir des exemples du guide.
-- **Bonne pratique (guide)** : un nettoyant **« apte au contact alimentaire »** et un désinfectant avec **numéro d'homologation** (ou de l'eau de Javel).
+- **Bonne pratique (guide)** : un nettoyant **« apte au contact alimentaire »** et, pour le désinfectant, le **numéro d'homologation** dont parle le guide (2015) ; en cas de doute, demande la fiche technique à ton fournisseur.
 - **Bonne pratique (guide)** : suivre les **4 étapes** (débarrasser, prélaver, laver et désinfecter, rincer) et le **TACT**.
-- **Bonne pratique (guide)** : ne jamais nettoyer **en présence d'aliments**.
+- **Bonne pratique (guide)** : ne pas nettoyer **quand des aliments sont là**, ou alors bien les **protéger**.
 - **Bonne pratique (guide)** : ranger les produits **à part**, loin des aliments.
 - **Bonne pratique (guide)** : remplacer les **éponges** et les raclettes en mousse.
 :::
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>02-plan-nettoyage.xlsx</strong>. Onglet « Mon plan » pour remplir les colonnes (quoi, produit et dose, comment, quand, qui), onglet « À cocher » pour la semaine. Le fichier calcule ton <strong>taux de réalisation</strong> : tu vois tout de suite ce qui a été oublié.</div>
+<div class="fichier">📂 <strong>02-plan-nettoyage.xlsx</strong>. Tu peux y noter ton plan (quoi, produit et dose, comment, quand, qui) et cocher ce qui est fait chaque jour.</div>
 
 ## Les erreurs fréquentes
 
 - **Nettoyer pendant que les aliments sont dehors**, juste à côté. Les produits et les éclaboussures finissent dedans.
-- **Prendre n'importe quel produit.** Regarde l'étiquette : « apte au contact alimentaire » pour le nettoyant, numéro d'homologation pour le désinfectant.
+- **Prendre n'importe quel produit.** Regarde l'étiquette : « apte au contact alimentaire » pour le nettoyant. Pour le désinfectant, le guide (2015) parle d'un numéro d'homologation ; en cas de doute, demande la fiche technique à ton fournisseur.
 - **Doser « au pif ».** La dose est écrite sur la notice : suis-la.
 - **Oublier ce qu'on ne voit pas** : sous les fourneaux, les joints de la chambre froide, les filtres de la hotte.
 - **Une fiche remplie d'avance** pour toute la semaine. Elle ne prouve rien.
@@ -149,13 +151,14 @@ Et depuis le **1er janvier 2024**, tous les professionnels doivent **trier à la
 - Tes **fiches de nettoyage et de désinfection**, datées et signées.
 - Les **fiches techniques** de tes produits d'entretien.
 - L'**entretien de tes hottes** et le **contrôle de tes huiles de friture**.
-- La **propreté réelle** : sols, dessous des appareils, chambre froide, hotte, poubelles.
+
+Il peut aussi regarder la **propreté réelle** : sols, dessous des appareils, chambre froide, hotte, poubelles.
 :::
 
 ::: {.encadre .cinq-minutes}
 **✅ En 5 minutes**
 
-Va voir tes produits d'entretien. Lis les étiquettes. Ton nettoyant porte-t-il « apte au contact alimentaire » ? Ton désinfectant a-t-il un numéro d'homologation ? S'il manque quelque chose, note-le sur ta liste de commandes.
+Va voir tes produits d'entretien. Lis les étiquettes. Ton nettoyant porte-t-il « apte au contact alimentaire » ? Pour ton désinfectant, si tu ne trouves pas le numéro dont parle le guide, ça ne veut pas dire que le produit ne va pas : demande la fiche technique à ton fournisseur. Note sur ta liste ce qui te manque.
 :::
 
 ::: source
@@ -164,5 +167,5 @@ Va voir tes produits d'entretien. Lis les étiquettes. Ton nettoyant porte-t-il 
 - Règles d'hygiène dans un restaurant (documents demandés au contrôle, bac à graisse, poubelles, huiles de friture, biodéchets, sanctions) — entreprendre.service-public.gouv.fr (page vérifiée le 12/03/2024) : https://entreprendre.service-public.gouv.fr/vosdroits/F32189
 - GBPH Restaurateur, version novembre 2015 (validé officiellement, d'application volontaire), p. 5 (champ du guide), p. 16-18 (nettoyage et désinfection : méthode, produits, matériel), p. 19-24 (fréquences indicatives, à personnaliser), p. 25-26 (déchets et poubelles), p. 90 (huiles de friture) — ministère de l'Agriculture : https://agriculture.gouv.fr/telecharger/79464
 - Biodéchets (tri à la source généralisé depuis le 1er janvier 2024) — ecologie.gouv.fr (page du 15/09/2026) : https://www.ecologie.gouv.fr/politiques-publiques/biodechets
-- Résultats des contrôles (Alim'confiance) — entreprendre.service-public.gouv.fr (page vérifiée le 22/08/2025) : https://entreprendre.service-public.gouv.fr/vosdroits/F34201
+- Résultats des contrôles (Alim'confiance) — entreprendre.service-public.gouv.fr (page vérifiée le 22/08/2025) : https://www.service-public.gouv.fr/particuliers/vosdroits/F34201
 :::

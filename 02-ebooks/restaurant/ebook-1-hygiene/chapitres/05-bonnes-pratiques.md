@@ -8,9 +8,13 @@
      Retirés par rapport au Snack (venaient de H26) : gants « pas obligatoires » / latex, torchons interdits,
      alliance lisse seule tolérée, protocole écrit de la marche en avant.
      Points ouverts : personne blessée (H18 dit « ne doit pas manipuler » ; RG2 prévoit pansement étanche + gant) ;
-     bois (H19 « bois brut interdit » / RG24 « billots en bois tolérés ») : non traité ici, voir a-verifier n° 85 et 86.
+     voir a-verifier n° 86 ; bois (H19 « bois brut interdit » / RG24 « billots en bois tolérés ») : non traité ici,
+     voir a-verifier n° 87.
+     Lave-mains : seule « commande non manuelle » est une obligation (H19) ; savon liquide et essuie-mains à usage
+     unique = reco. du guide (RG4). Pas d'exemples de commande (pédale, genou, détecteur) : absents de H19 et RG4.
      Schémas : moments-lavage-mains-restaurant.svg, marche-en-avant-restaurant.svg (créés le 18/12/2026).
-     Version 0.1 — 18/12/2026 — rédigé sans validation chapitre par chapitre (demande de Yassine). -->
+     Version 0.1 — 18/12/2026 — rédigé sans validation chapitre par chapitre (demande de Yassine).
+     Corrigé après relecture le 19/12/2026. -->
 
 # Chapitre 5 — Les bonnes pratiques d'hygiène au quotidien
 
@@ -57,20 +61,20 @@ C'est aussi la logique de la **marche en avant** : le sale (cartons, déchets, �
 
 | Sujet | Le bon réflexe |
 |----|----------|
-| Tenue en cuisine | Tenue propre et coiffe : **obligatoire**. Le guide recommande : pantalon, veste, coiffe, chaussures réservées au travail, et un tablier si besoin. |
+| Tenue en cuisine | Tenue propre et coiffe : **obligatoire**. Le guide recommande : pantalon, veste, coiffe, chaussures spécifiques au travail, et un tablier si besoin. |
 | Tenue en salle | Le guide recommande un **tablier changé à chaque service**. |
 | Vestiaire | Le guide recommande de ranger **à part** la tenue de ville et la tenue de travail, et de séparer le linge sale du linge propre. |
 | Cheveux | Le guide recommande des cheveux **courts ou attachés**. |
-| Mains | Le guide recommande des ongles **les plus courts possible**, soignés, **sans vernis ni faux ongles**. Pas de bijoux, de montre ni de piercing en cuisine (l'alliance et les bijoux cachés sous la tenue sont tolérés). |
+| Mains | Le guide recommande des ongles **les plus courts possible**, soignés, **sans vernis ni faux ongles**. Le guide demande aussi : pas de bijoux, de montre ni de piercing en cuisine (l'alliance et les bijoux cachés sous la tenue sont tolérés). |
 | Gants | Le guide recommande de se laver les mains **avant** de les mettre, et de les changer aussi souvent que nécessaire. |
 | Gastro, vomissements, diarrhée | **Pas de contact avec les aliments.** Le guide demande que la personne le **signale**, et cite comme exemple un **changement de poste**. |
 | Rhume, mal de gorge | Le guide recommande de porter un **masque**. |
-| Coupure, plaie | Service-public : une personne blessée ne doit pas manipuler les aliments. Le guide détaille : plaie nettoyée, désinfectée, **pansement étanche** et **gant**, voire doigtier. Une plaie infectée doit être signalée. [À VÉRIFIER] |
+| Coupure, plaie | Service-public : une personne blessée ne doit pas manipuler les aliments. Le guide, lui, prévoit un **pansement étanche** et un **gant**. <span class="a-verifier">[À VÉRIFIER : comment ces deux règles s'articulent]</span> |
 | Manger, boire, fumer | Le guide l'**interdit** dans la cuisine (sauf pour goûter les plats). Pour goûter : avec un **ustensile**, pas avec les doigts. |
 
 **Bien se laver les mains.** Le guide officiel recommande : eau tiède, savon liquide, **20 secondes** de savon (et un brossage si besoin), rinçage à l'eau tiède, puis un **essuie-mains à usage unique**. Il précise que le savon bactéricide n'est pas obligatoire. Le guide déconseille les séchoirs à air chaud.
 
-**Où mettre le lave-mains ?** Le lave-mains à commande non manuelle (pédale, genou, détecteur) est **obligatoire**. Le guide recommande d'en avoir un **à l'entrée de la cuisine** et un **à la sortie des toilettes**, avec de l'eau potable tiède et une poubelle pour les papiers. Il recommande aussi que les toilettes **ne donnent pas directement** sur la cuisine.
+**Où mettre le lave-mains ?** Le lave-mains à commande non manuelle est **obligatoire**. Le guide recommande d'en avoir un **à l'entrée de la cuisine** et un **à la sortie des toilettes**, avec de l'eau potable tiède et une poubelle pour les papiers. Il recommande aussi que les toilettes **ne donnent pas directement** sur la cuisine.
 
 **La marche en avant, dans l'espace ou dans le temps.** Le guide officiel accepte les deux. Si ta cuisine est petite, tu sépares **dans le temps** : jamais une tâche sale et une tâche propre en même temps au même endroit. Il recommande aussi de **désinfecter le plan de travail** après chaque opération sale (emballages, épluchage, œufs en coquille…).
 
@@ -94,11 +98,12 @@ C'est aussi la logique de la **marche en avant** : le sale (cartons, déchets, �
 - Une **tenue propre** et une **coiffe** pour chaque personne qui manipule les aliments.
 - Le **lavage des mains** aux bons moments : en arrivant, après une pause, après les toilettes, après les déchets, après les produits bruts.
 - **Écarter des aliments** toute personne malade (gastro, grippe) ou blessée.
-- Un **lave-mains à commande non manuelle**, avec savon et essuie-mains jetable.
+- Un **lave-mains à commande non manuelle**.
 - Des **poubelles à couvercle et à pédale**.
 - Une **séparation entre le propre et le sale**.
 - De l'**eau potable**.
 - **Garder les attestations de formation** de ton équipe (le guide officiel le demande).
+- **Bonne pratique (guide officiel)** : savon liquide et essuie-mains à usage unique.
 - **Bonne pratique (guide officiel)** : demander à chacun de te **signaler** une gastro, des vomissements, une plaie infectée.
 - **Bonne pratique (guide officiel)** : ongles courts, sans vernis, et pas de bijoux en cuisine.
 - **Bonne pratique (guide officiel)** : séparer l'envoi et les retours de salle.
@@ -116,16 +121,16 @@ C'est aussi la logique de la **marche en avant** : le sale (cartons, déchets, �
 - **Croire que les gants remplacent le lavage des mains.** Le guide demande de se laver les mains avant de les mettre, et de les changer souvent.
 - **Oublier la salle.** Un serveur qui débarrasse puis touche le pain doit se laver les mains entre les deux.
 - **Porter les assiettes sales et les assiettes prêtes dans le même passage.**
-- **S'essuyer les mains sur son tablier.** Utilise un essuie-mains jetable.
-- **Garder bague, montre ou bracelet** en cuisine.
+- **S'essuyer les mains sur son tablier.** Utilise un essuie-mains à usage unique.
+- **Garder une bague (hors alliance), une montre ou un bracelet** en cuisine.
 
 ::: {.encadre .controleur}
 **🔍 Ce que regarde le contrôleur**
 
 - La **tenue** et la **propreté** de ton équipe, en cuisine et en salle.
-- Le **lave-mains** : à commande non manuelle, avec savon et essuie-mains jetable.
+- Le **lave-mains** : à commande non manuelle.
 - Les **gestes** : lavage des mains, gants, circuit du sale et du propre.
-- Que ton équipe **sait expliquer** ces règles.
+- Que ton équipe **sache expliquer** ces règles.
 :::
 
 ::: {.encadre .sanction}
@@ -137,7 +142,7 @@ Si le contrôleur constate que les bonnes pratiques d'hygiène ne sont pas connu
 ::: {.encadre .cinq-minutes}
 **✅ En 5 minutes**
 
-Va voir ton lave-mains de cuisine. Y a-t-il du savon liquide ? Des essuie-mains jetables ? Une poubelle ? Fais pareil à la sortie des toilettes. S'il manque quelque chose, achète-le aujourd'hui.
+Va voir ton lave-mains de cuisine. Y a-t-il du savon liquide ? Des essuie-mains à usage uniques ? Une poubelle ? Fais pareil à la sortie des toilettes. S'il manque quelque chose, achète-le aujourd'hui.
 :::
 
 ::: source

@@ -2,15 +2,16 @@
   <!-- Sources : GBPH Restaurateur (version novembre 2015), p. 27-29 — sources-officielles.md RG21, RG22 (reco. du guide) ;
        F32189 (poubelles à couvercle et à pédale) — H19.
        Adapté de barrieres-nuisibles.svg (Snack), qui citait le guide restauration rapide (H31, interdit pour le restaurant).
-       Version 0.1 — 18/12/2026. -->
+       Version 0.1 — 18/12/2026.
+       Version 0.2 — Corrigé après relecture le 19/12/2026 (portes / fenêtres : texte du guide p. 27). -->
   <rect width="440" height="300" fill="#ffffff"/>
   <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">3 barrières contre les nuisibles</text>
   <g font-size="12" fill="#17171a">
     <rect x="10" y="40" width="420" height="68" rx="10" fill="#e2ecfd" stroke="#3a5bbf"/>
     <circle cx="38" cy="74" r="16" fill="#3a5bbf"/><text x="38" y="79" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
     <text x="64" y="64" font-size="13" font-weight="700" fill="#3a5bbf">Les empêcher d'entrer</text>
-    <text x="64" y="82">portes et fenêtres fermées (ou moustiquaires),</text>
-    <text x="64" y="98">trous bouchés, siphons en place</text>
+    <text x="64" y="82">portes fermées si possible, fenêtres fermées</text>
+    <text x="64" y="98">ou avec moustiquaire, trous bouchés, siphons en place</text>
     <rect x="10" y="118" width="420" height="68" rx="10" fill="#dcf2e3" stroke="#237047"/>
     <circle cx="38" cy="152" r="16" fill="#237047"/><text x="38" y="157" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
     <text x="64" y="142" font-size="13" font-weight="700" fill="#237047">Ne rien leur laisser</text>

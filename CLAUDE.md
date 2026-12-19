@@ -64,6 +64,8 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 
 - 18/12/2026 — **Pack Restaurant lancé** : sources R1-R17, RS1-RS22 (convention **HCR, IDCC 1979**), RD1-RD18 vérifiées ; plan proposé dans `02-ebooks/restaurant/plan-du-pack.md`, **en attente de validation de Yassine**. H25-H32 (guide restauration rapide) et les règles 1501 ne valent pas pour le restaurant. Yassine choisit d'avancer « par la voie la plus sûre » : plan validé, puis un chapitre à la fois dans l'ordre.
 
+- 19/12/2026 — **Pack Restaurant, ebook 1 rédigé** (13 chapitres + fin, relus, v0.9) à partir du guide officiel « Restaurateur » (RG1-RG24) ; conseils du guide écrits comme recommandations. Le PDF final attend WeasyPrint (en panne sur ce PC : GTK manquant) ; aperçu Chrome seulement.
+
 - 16/12/2026 — Logo : piste B « en rond » choisie par Yassine (`00-strategie/logo/final/`). Yassine la retouche et renvoie la version finale avant de la poser partout. 3 posts de lancement et 3 posts conseils faits pour visualiser (`08-lancement/`), rien de publié.
 
 ## Questions ouvertes (Partie J)

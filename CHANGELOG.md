@@ -2,6 +2,16 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.27.0] — 19/12/2026 — Pack Restaurant : ebook 1 rédigé (v0.9)
+
+### Ajouté
+- `01-sources/gbph-restaurateur/` : guide officiel « Restaurateur » (nov. 2015) et son texte ; règles RG1-RG24 dans `sources-officielles.md`.
+- `02-ebooks/restaurant/ebook-1-hygiene/` : 13 chapitres, début, fin, couverture ; 13 schémas adaptés au restaurant (`-restaurant.svg`).
+- `01-sources/a-verifier.md` : points n° 82 à 91.
+
+### Modifié
+- Après relecture : conseils du guide (application volontaire) écrits comme des recommandations, pas comme des obligations ; aucune règle tirée du guide restauration rapide (H25-H32) ; pas de « 10 °C en 2 h » ni de plats témoins (absents du guide Restaurateur).
+
 ## [0.26.0] — 18/12/2026 — Pack Restaurant : sources et plan
 
 ### Ajouté

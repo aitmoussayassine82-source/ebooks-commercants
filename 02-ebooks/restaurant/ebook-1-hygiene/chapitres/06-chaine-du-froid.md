@@ -10,7 +10,11 @@
      Durée de garde des relevés : aucune RG ne la donne → « ne jette rien », sans chiffre.
      Schémas : schema-temperatures-restaurant.svg, refroidissement-rapide-restaurant.svg (créés le 18/12/2026) ;
      schema-3-gestes-froid.svg (repris tel quel : aucun chiffre).
-     Version 0.1 — 18/12/2026 — rédigé sans validation chapitre par chapitre (demande de Yassine). -->
+     Congelés : seulement les chiffres de RG8 (produits congelés) ; rien sur la température des surgelés achetés
+     (a-verifier n° 88). Tableau « au frais » : libellés de RG8 seulement.
+     Fichier Excel : aucune fonction précise promise (ni seuil, ni durée de garde).
+     Version 0.1 — 18/12/2026 — rédigé sans validation chapitre par chapitre (demande de Yassine).
+     Corrigé après relecture le 19/12/2026. -->
 
 # Chapitre 6 — La chaîne du froid et les relevés de températures
 
@@ -34,13 +38,13 @@ Lundi, le contrôleur passe. Il ouvre la chambre froide, voit la marmite, puis d
 
 ## La règle en 3 phrases
 
-1. Chaque aliment a une **température maximale** de conservation, fixée par la réglementation.
+1. Les aliments périssables ont une **température maximale** de conservation, fixée par la réglementation.
 2. Ta chambre froide doit avoir un **thermomètre**, et le contrôleur peut te demander tes **relevés de températures**.
 3. Un produit décongelé ne doit **jamais être recongelé**.
 
 ## Pourquoi c'est important
 
-Le froid **ralentit** la multiplication des microbes. Il ne les **tue pas**. Dès que la température remonte, ils recommencent à se multiplier, **sans changer l'odeur ni l'aspect** du produit. Ton nez ne suffit pas : il faut un thermomètre, et une trace écrite.
+Le froid **ralentit** la multiplication des microbes. Il ne les **tue pas**. Dès que la température remonte, ils recommencent à se multiplier, **souvent sans changer l'odeur ni l'aspect** du produit. Ton nez ne suffit pas : il faut un thermomètre, et une trace écrite.
 
 Le moment le plus risqué, c'est quand un plat chaud refroidit. Le guide officiel des restaurateurs le dit clairement : « La zone comprise entre 63°C et 10°C est reconnue comme particulièrement critique. » Une marmite qui refroidit lentement reste des heures dans cette zone.
 
@@ -58,17 +62,18 @@ C'est aussi pour ça qu'on ne recongèle jamais : pendant la décongélation, le
 | Plats et préparations faits à l'avance | **+3 °C** |
 | Abats | **+3 °C** |
 | Volaille, lapin | **+4 °C** |
-| Préparations de viande (marinée, assaisonnée) | **+4 °C** |
+| Préparations de viande | **+4 °C** |
 | Viande en morceaux de découpe | **+4 °C** |
-| Œufs liquides (hors UHT) et autres produits très périssables, avec une date limite de consommation | **+4 °C** |
+| Ovoproduits (sauf UHT) | **+4 °C** |
+| Autres produits très périssables (avec date limite de consommation) | **+4 °C** |
 | Autres produits périssables | **+8 °C** |
 :::
 
-**Au congélateur :** −18 °C pour les glaces, la viande hachée, les préparations de viande et le poisson ; −12 °C pour les autres produits.
+**Produits congelés :** −18 °C pour les glaces, la viande hachée, les préparations de viande et les produits de la pêche ; −12 °C pour les autres produits congelés.
 
 **Au chaud :** un plat gardé au chaud avant le service reste à **+63 °C minimum**. Le guide officiel admet une exception pour les préparations qui ne le supportent pas, à justifier au cas par cas.
 
-Pour la **remise en température** d'un plat préparé à l'avance, les chiffres du guide officiel ne sont pas les mêmes d'une page à l'autre. Nous vérifions lequel retenir. [À VÉRIFIER]
+Pour la **remise en température** d'un plat préparé à l'avance, les chiffres du guide officiel ne sont pas les mêmes d'une page à l'autre. Pour réchauffer un plat préparé à l'avance, suis la fiche du guide officiel et note ce que tu fais. <span class="a-verifier">[À VÉRIFIER : température de réchauffage]</span>
 
 ![Les températures maximales à retenir dans un restaurant](../../images/schema-temperatures-restaurant.svg)
 
@@ -78,7 +83,7 @@ Pour la **remise en température** d'un plat préparé à l'avance, les chiffres
 
 **Un produit sorti de son emballage d'origine** (transvasé dans une boîte, par exemple) : le guide recommande de le jeter au-delà de la durée donnée par le fabricant, « ou au-delà de 72 h ».
 
-**Refroidir ce que tu as cuit à l'avance** (fonds, sauces, plats mijotés, légumes cuits…). Service-public dit que le refroidissement doit se faire « le plus rapidement possible pour atteindre la température de 3° ». Le guide officiel recommande de refroidir **en 2 heures** pour descendre **sous 6 °C à cœur**. Pour une grosse pièce qu'on ne peut pas portionner, c'est à toi de fixer ta propre règle.
+**Refroidir ce que tu as cuit à l'avance** (fonds, sauces, plats mijotés, légumes cuits…). Service-public dit que le refroidissement doit se faire « le plus rapidement possible pour atteindre la température de 3° ». Le guide officiel recommande de refroidir **en 2 heures** pour descendre **sous 6 °C à cœur** (au centre du produit), puis de conserver à **+3 °C maximum**. Pour une grosse pièce qu'on ne peut pas portionner, c'est à toi de fixer ta propre règle.
 
 Comment ? Le guide recommande de refroidir **tout de suite après la cuisson** : bain d'eau glacée, eau courante froide, ou cellule de refroidissement. Si l'objectif n'est pas atteint, le guide prévoit de recuire le produit, sinon de le jeter.
 
@@ -104,7 +109,7 @@ Ce ne sont que des exemples : pour tes autres préparations, fixe ta durée et �
 
 **La livraison.** Contrôler la température des produits à la réception, c'est au chapitre 7.
 
-**Exemple.** Chez Patrick, Sophie relève la chambre froide et les deux frigos tous les matins, à l'arrivée, sur la fiche accrochée à la porte. Les plats du lendemain partent en cellule juste après la cuisson. Elle note la température au début et à la fin. Chaque bac porte une étiquette : nom, date de fabrication.
+**Exemple.** Chez Patrick, Sophie relève la chambre froide et les deux frigos tous les matins, à l'arrivée, sur la fiche accrochée à la porte. Les plats du lendemain partent en cellule juste après la cuisson. Chaque bac porte une étiquette : nom, date de fabrication.
 
 > *Patrick et Sophie sont des exemples inventés pour illustrer ce guide.*
 
@@ -118,7 +123,7 @@ Ce ne sont que des exemples : pour tes autres préparations, fixe ta durée et �
 - Garder au chaud à **+63 °C minimum**.
 - Poisson servi cru : **congélation à −20 °C à cœur pendant au moins 24 h** (le guide officiel le présente comme obligatoire).
 - **Noter chaque problème** et ce que tu as fait pour le régler.
-- **Bonne pratique (guide officiel)** : relever la température de chaque frigo **au moins une fois par jour**, avec la date, l'heure et tes initiales.
+- **Bonne pratique (guide officiel)** : relever la température de chaque frigo **au moins une fois par jour**, et noter le relevé. **Notre conseil** : ajoute la date, l'heure et tes initiales.
 - **Bonne pratique (guide officiel)** : refroidir en **2 heures sous 6 °C à cœur**, tout de suite après la cuisson.
 - **Bonne pratique (guide officiel)** : premier entré, premier sorti ; rien par terre ; produits d'entretien à part.
 - **Bonne pratique (guide officiel)** : décongeler au froid, noter la date, utiliser sous 72 h.
@@ -132,7 +137,7 @@ Ce ne sont que des exemples : pour tes autres préparations, fixe ta durée et �
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>01-releves-temperatures.xlsx</strong>. Une ligne par relevé : la date, l'heure, la température et tes initiales. Une colonne est prévue pour noter ce que tu as fait quand quelque chose n'allait pas.</div>
+<div class="fichier">📂 <strong>01-releves-temperatures.xlsx</strong>. Tu peux y noter tes relevés de températures, et ce que tu as fait quand quelque chose n'allait pas.</div>
 
 ## Les erreurs fréquentes
 
@@ -149,7 +154,7 @@ Ce ne sont que des exemples : pour tes autres préparations, fixe ta durée et �
 
 - Tes **relevés de températures** : frigos, chambre froide, cuisson, refroidissement.
 - Le **thermomètre** dans la chambre froide.
-- Les **dates limites** de tes produits, et l'**étiquetage** des produits entamés, décongelés ou faits maison.
+- Les **dates limites** de tes produits et les **étiquettes** de tes préparations.
 - Le **contrôle de tes huiles de friture**.
 :::
 

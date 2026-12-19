@@ -5,7 +5,7 @@ pack: "Pack Restaurant"
 collection: "Premier Pas"
 ebook_numero: 1
 version: "v0.9 (brouillon à valider)"
-date_maj: "18/12/2026"
+date_maj: "19/12/2026"
 auteur: "Nova"
 lang: fr
 utm_campaign: "restaurant"

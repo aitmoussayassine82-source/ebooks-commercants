@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 470" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
-  <!-- Source : tableau DGAL des températures (réf. arrêté du 21/12/2009) ; GBPH Restaurateur 2015, p. 179 — sources-officielles.md H11, RG8. Pas de dégradé. -->
-  <rect width="440" height="470" fill="#ffffff"/>
-  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Au frais : ne jamais dépasser…</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 504" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : tableau DGAL des températures (réf. arrêté du 21/12/2009) ; GBPH Restaurateur 2015, p. 179 — sources-officielles.md H11, RG8. Pas de dégradé.
+       Corrigé après relecture le 19/12/2026 : libellés RG8 ; produits congelés seulement (rien sur les surgelés achetés, a-verifier n° 88). -->
+  <rect width="440" height="490" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Au frais : les maximums à respecter</text>
   <!-- tube : y = 330 - t*26 -->
   <rect x="66" y="58" width="22" height="272" rx="11" fill="#7fb3d5"/>
   <rect x="66" y="58" width="22" height="90" rx="11" fill="#e8a07a"/>
@@ -24,17 +25,20 @@
     <text x="146" y="86"><tspan font-weight="700" fill="#b4461f">+8 °C</tspan>  autres produits périssables</text>
     <text x="146" y="104" font-size="12" fill="#5d5f66">(qui se gardent au frais)</text>
     <text x="146" y="152"><tspan font-weight="700" fill="#3a5bbf">+4 °C</tspan>  volaille, lapin, préparations de</text>
-    <text x="146" y="170">viande, viande en morceaux, produits</text>
-    <text x="146" y="188">avec une date limite de consommation</text>
+    <text x="146" y="170">viande, viande en morceaux, autres</text>
+    <text x="146" y="188">produits très périssables (avec date</text>
+    <text x="146" y="206">limite de consommation)</text>
     <text x="146" y="248"><tspan font-weight="700" fill="#3a5bbf">+3 °C</tspan>  plats préparés à l'avance, abats</text>
     <text x="146" y="266" font-size="12" fill="#5d5f66">(sauces maison, plats du lendemain…)</text>
     <text x="146" y="316"><tspan font-weight="700" fill="#3a5bbf">+2 °C</tspan>  viande hachée, poisson frais</text>
     <text x="146" y="334" font-size="12" fill="#5d5f66">(et décongelé), crustacés cuits</text>
   </g>
-  <rect x="10" y="374" width="420" height="50" rx="8" fill="#e2ecfd"/>
-  <text x="22" y="395" font-size="13" fill="#17171a"><tspan font-weight="700">Congelé :</tspan> −18 °C pour les glaces, la viande hachée, les</text>
-  <text x="22" y="413" font-size="13" fill="#17171a">préparations de viande et le poisson · −12 °C pour les autres</text>
-  <rect x="10" y="430" width="420" height="22" rx="7" fill="#ffe5db"/>
-  <text x="22" y="446" font-size="12.5" fill="#17171a"><tspan font-weight="700" fill="#b4461f">Au chaud :</tspan> +63 °C minimum</text>
-  <text x="10" y="466" font-size="9.5" fill="#8c8a84">Sources : ministère de l'Agriculture (arrêté du 21/12/2009) ; guide officiel « Restaurateur » (2015), p. 179</text>
+  <rect x="10" y="374" width="420" height="68" rx="8" fill="#e2ecfd"/>
+  <text x="22" y="394" font-size="13" fill="#17171a"><tspan font-weight="700">Produits congelés :</tspan> −18 °C pour les glaces, la viande</text>
+  <text x="22" y="412" font-size="13" fill="#17171a">hachée, les préparations de viande et les produits de la</text>
+  <text x="22" y="430" font-size="13" fill="#17171a">pêche · −12 °C pour les autres produits congelés</text>
+  <rect x="10" y="448" width="420" height="22" rx="7" fill="#ffe5db"/>
+  <text x="22" y="464" font-size="12.5" fill="#17171a"><tspan font-weight="700" fill="#b4461f">Au chaud :</tspan> +63 °C minimum</text>
+  <text x="10" y="484" font-size="9.5" fill="#8c8a84">Sources : ministère de l'Agriculture (arrêté du 21/12/2009) ;</text>
+  <text x="10" y="497" font-size="9.5" fill="#8c8a84">guide officiel « Restaurateur » (2015), p. 179</text>
 </svg>

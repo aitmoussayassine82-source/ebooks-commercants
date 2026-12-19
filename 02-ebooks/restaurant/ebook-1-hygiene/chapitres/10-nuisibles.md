@@ -8,7 +8,9 @@
      « pas de poudre ni de granulés », « nettoyer après traitement », « aliment touché = poubelle », durée de 3 ans.
      Schéma : barrieres-nuisibles-restaurant.svg (RG21, RG22, H19).
      Point ouvert : durée de conservation des fiches de passage / contrat pour le restaurant (même point que ch. 4, 7 et 8).
-     Version 0.1 — 18/12/2026 — rédigé sans validation chapitre par chapitre (demande de Yassine). -->
+     Version 0.1 — 18/12/2026 — rédigé sans validation chapitre par chapitre (demande de Yassine).
+     Version 0.2 — Corrigé après relecture le 19/12/2026 (fréquence des traitements p. 28, audit unique p. 28,
+     portes/fenêtres p. 27, citation ultrasons exacte p. 28, URL F34201 de H4, fichier Excel sans fonction promise). -->
 
 # Chapitre 10 — Les nuisibles
 
@@ -33,8 +35,8 @@ Trois semaines plus tard, le contrôleur soulève les sacs de la réserve. Il tr
 ## La règle en 3 phrases
 
 1. Le guide officiel des restaurateurs recommande d'**empêcher les nuisibles d'entrer et de s'installer** : ouvertures fermées ou moustiquaires, trous bouchés, rien posé au sol.
-2. Il prévoit que tu puisses dire **où** sont tes pièges et appâts, **à quelle fréquence** on les vérifie, **quels produits** on utilise et comment, et **qui** s'en occupe.
-3. Le contrôleur peut te demander tes **fiches de dératisation**, **datées et signées**. Garde aussi ton contrat et les fiches de passage du professionnel, si tu en as un.
+2. Il prévoit que tu puisses dire **où** sont tes pièges et appâts, **à quelle fréquence** on traite, **quels produits** on utilise et comment, et **qui** s'en occupe.
+3. Le contrôleur peut te demander tes **fiches de dératisation**, **datées et signées**. Le guide recommande aussi de garder ton contrat et les fiches de passage du professionnel, si tu en as un.
 
 *Nuisibles* : surtout les insectes (mouches, cafards…), les rongeurs (rats, souris) et les oiseaux. *Dératisation* : la lutte contre les rats et les souris.
 
@@ -52,7 +54,7 @@ C'est pour ça qu'on mise d'abord sur la **prévention**, puis sur la **surveill
 
 **Les points faibles d'un restaurant.** Le guide officiel des restaurateurs recommande :
 
-- de garder les **portes et fenêtres fermées**, ou équipées de **moustiquaires** (pense à la porte de la cour et aux fenêtres ouvertes en été) ;
+- de garder les **portes fermées** dans la mesure du possible, et les **fenêtres fermées** ou équipées de **moustiquaires** (pense à la porte de la cour et aux fenêtres ouvertes en été) ;
 - de **boucher les trous**, par exemple autour des tuyaux et des câbles ;
 - de laisser les **paniers siphons** en place dans les grilles d'évacuation ;
 - de **contrôler les livraisons** : cartons abîmés, traces de passage ;
@@ -64,7 +66,7 @@ Ajoute à ça une règle officielle : tes **poubelles** doivent avoir un **couve
 **Toi ou un professionnel ?** Le guide laisse le **choix** :
 
 - **tu t'en occupes toi-même**, avec ton propre plan ;
-- **tu fais appel à un professionnel** : soit avec un **contrat** (il passe régulièrement), soit pour **une seule intervention**.
+- **tu fais appel à un professionnel** : soit avec un **contrat** (il passe régulièrement), soit pour **une seule visite** : il inspecte ton restaurant et te remet un plan, que tu appliques ensuite toi-même.
 
 Avec un contrat, le guide recommande qu'il précise la **fréquence** des passages, les **produits** utilisés et l'**emplacement** des appâts et des pièges.
 
@@ -77,16 +79,18 @@ Avec un contrat, le guide recommande qu'il précise la **fréquence** des passag
 - **pas de plaques insecticides** suspendues **au-dessus des plans de travail** ;
 - les produits contre les nuisibles **jamais rangés avec les aliments**.
 
-**Et les boîtiers à ultrasons ?** Le guide les juge « **assez inefficaces** ». Ne compte pas dessus.
+**Et les boîtiers à ultrasons ?** Le guide explique que les rongeurs s'y habituent : l'usage des ultrasons « s'avère donc **assez inefficace après quelques temps d'utilisation** ». Ne compte pas dessus.
 
 **Ce que tu gardes.** Le guide recommande de garder :
 
 | Si un professionnel s'en occupe | Si tu t'en occupes toi-même |
 |----------------|----------------|
 | Le **contrat** | Les **factures** des appâts |
-| Les **fiches de passage** | Ton **plan** (où sont les pièges et appâts) |
-| | Les **fiches de données de sécurité** des produits |
+| Les **fiches de passage** | Les **fiches de données de sécurité** des produits |
 | | L'**attestation Certibiocide**, si tu utilises des produits professionnels |
+| | Les **factures** de changement des tubes de tes **désinsectiseurs**, si tu en as |
+
+Et dans les deux cas, tu dois pouvoir dire **où** sont les pièges et appâts (voir plus haut : ton plan).
 
 Combien de temps ? Les sources lues ne donnent pas de durée pour un restaurant <span class="a-verifier">[À VÉRIFIER : durée de conservation du contrat et des fiches de passage pour le restaurant]</span>. En attendant, **garde-les**, sans en jeter (chapitre 4).
 
@@ -103,15 +107,15 @@ Combien de temps ? Les sources lues ne donnent pas de durée pour un restaurant 
 - **Bonne pratique (guide)** : **boucher les trous** et poser des **moustiquaires** sur ce qui reste ouvert.
 - **Bonne pratique (guide)** : garder les **paniers siphons** en place.
 - **Bonne pratique (guide)** : **rien au sol**, et contrôler les **livraisons**.
-- **Bonne pratique (guide)** : écrire ton **plan** : où sont les pièges et appâts, fréquence, produits, responsable.
+- **Bonne pratique (guide)** : écrire ton **plan** : où sont les pièges et appâts, fréquence des traitements, produits, responsable.
 - **Bonne pratique (guide)** : **aucun traitement** en présence d'aliments, même emballés, et pas d'appâts là où l'on prépare.
 - **Bonne pratique (guide)** : garder le **contrat et les fiches de passage**, ou les **factures**, les **fiches de données de sécurité** et l'**attestation Certibiocide**.
-- Demander à **toute l'équipe**, cuisine et salle, de **signaler** la moindre trace, tout de suite.
+- **Bonne pratique (guide)** : demander à **toute l'équipe**, cuisine et salle, de **signaler** la moindre trace, tout de suite.
 :::
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, ligne « Nuisibles » : date du dernier passage (du professionnel ou de ta vérification), prochaine visite, et alerte si elle est dépassée.</div>
+<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>. Tu peux y noter la date du dernier passage (du professionnel ou de ta vérification) et celle du prochain.</div>
 
 ## Les erreurs fréquentes
 
@@ -125,9 +129,9 @@ Combien de temps ? Les sources lues ne donnent pas de durée pour un restaurant 
 ::: {.encadre .controleur}
 **🔍 Ce que regarde le contrôleur**
 
-- Les **traces** de nuisibles : crottes, insectes, emballages grignotés.
 - Tes **fiches de dératisation**, datées et signées.
-- L'**état des locaux** : trous, portes, siphons, poubelles, réserve.
+
+Il peut aussi regarder les **traces** de nuisibles (crottes, insectes, emballages grignotés) et l'**état des locaux** (trous, portes, siphons, poubelles, réserve).
 :::
 
 ::: {.encadre .cinq-minutes}
@@ -141,5 +145,5 @@ Prends une lampe. Regarde derrière la chambre froide, sous la plonge et dans le
 
 - Règles d'hygiène dans un restaurant (documents demandés au contrôle, poubelles, sanctions) — entreprendre.service-public.gouv.fr (page vérifiée le 12/03/2024) : https://entreprendre.service-public.gouv.fr/vosdroits/F32189
 - GBPH Restaurateur, version novembre 2015 (validé officiellement, d'application volontaire), p. 5 (champ du guide), p. 27-28 (prévention des nuisibles), p. 28-29 (plan de lutte, prestataire, produits, Certibiocide, documents à garder), p. 66-71 (stockage : produits contre les nuisibles à part) — ministère de l'Agriculture : https://agriculture.gouv.fr/telecharger/79464
-- Résultats des contrôles (Alim'confiance) — entreprendre.service-public.gouv.fr (page vérifiée le 22/08/2025) : https://entreprendre.service-public.gouv.fr/vosdroits/F34201
+- Résultats des contrôles (Alim'confiance) — entreprendre.service-public.gouv.fr (page vérifiée le 22/08/2025) : https://www.service-public.gouv.fr/particuliers/vosdroits/F34201
 :::
