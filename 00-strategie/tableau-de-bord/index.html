@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premier Pas, route du lancement</title>
+<meta name="claude:search" content="Tableau de bord de suivi d'un projet de packs d'ebooks pour commerçants, du travail en cours jusqu'au lancement. On coche les tâches étape par étape, on filtre par personne et on voit l'avancement de chaque pack. Illustré comme une route qui monte vers une boutique ouverte, avec des étapes jalonnées, à la manière d'une feuille de route produit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#111214);--ink:light-dark(#17171a,#f2f1ec);--soft:light-dark(#5d5f66,#a9abb2);--line:light-dark(#e6e4dc,#2a2c31);
+--card:light-dark(#ffffff,#1a1b1f);--sun:#ffd447;--sunT:light-dark(#fff4c9,#3a3217);--coral:#e8603c;--coralT:light-dark(#ffe5db,#3b231b);
+--leaf:#237047;--leafT:light-dark(#dcf2e3,#16301f);--sky:#3b5bdb;--skyT:light-dark(#e2ecfd,#1a2440);--lila:#6c4fd1;--lilaT:light-dark(#ece8fb,#272040);
+--road:light-dark(#2b2c31,#0b0b0d);--hill1:light-dark(#bfe5c9,#1d3a28);--hill2:light-dark(#8fd0a3,#24503a);--skyg:light-dark(#fff4c9,#1c1d2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0;font-weight:700}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:21px}
+.band{padding-block:clamp(26px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button{font:inherit;color:inherit}
+button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+
+/* En-tête */
+header.band{background:var(--skyg);padding-bottom:0}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:14px}
+.brand i{width:34px;height:34px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.brand i b{width:12px;height:12px;border-radius:50%;background:var(--sun)}
+.lead{color:var(--soft);max-width:60ch;margin:12px 0 0}
+.kpis{display:flex;gap:28px;flex-wrap:wrap}
+.kpi b{display:block;font-family:Fraunces,serif;font-size:44px;line-height:1}
+.kpi span{color:var(--soft);font-size:14px}
+#road{display:block;width:100%;height:auto;margin-top:18px}
+#road text{font:600 13px "Instrument Sans",sans-serif;fill:var(--ink)}
+
+/* Prochaines actions */
+.next{background:var(--ink);color:var(--bg)}
+.next .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:24px;align-items:start}
+.next p{color:color-mix(in srgb,var(--bg) 70%,transparent);margin:10px 0 0}
+#next{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;list-style:none;margin:0;padding:0}
+#next li{background:var(--bg);color:var(--ink);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
+#next li small{color:var(--soft)}
+#next li .n{font-family:Fraunces,serif;font-size:30px;line-height:1;color:var(--coral)}
+.mini{align-self:start;border:0;border-radius:999px;padding:10px 16px;min-height:44px;background:var(--sun);color:#17171a;font-weight:700;cursor:pointer}
+
+/* Barre de filtres */
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer;font-weight:600}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.toggle{display:flex;align-items:center;gap:8px;margin-left:auto;min-height:44px;cursor:pointer}
+.toggle input{width:20px;height:20px;accent-color:var(--leaf)}
+
+/* Étapes */
+#steps{display:grid;gap:18px;margin-top:22px}
+.step{display:grid;grid-template-columns:112px minmax(0,1fr);gap:22px;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:22px}
+.step.now{border-color:var(--ink);box-shadow:0 10px 0 -4px var(--sun)}
+.step .pic{border-radius:18px;display:grid;place-items:center;aspect-ratio:1}
+.step .pic svg{width:80%;height:auto}
+.step header{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between}
+.step .why{color:var(--soft);margin:6px 0 10px}
+.meter{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0 12px}
+.meter i{display:block;height:100%;background:var(--leaf);border-radius:9px;transition:width .4s}
+.tag{font-size:13px;font-weight:700;color:var(--soft)}
+ul.tasks{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.task{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 8px;border-radius:12px}
+.task:hover{background:color-mix(in srgb,var(--line) 45%,transparent)}
+.tick{width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);cursor:pointer;display:grid;place-items:center}
+.tick svg{width:22px;opacity:0}
+.task.done .tick{background:var(--leaf);border-color:var(--leaf)}
+.task.done .tick svg{opacity:1}
+.task.done .txt{color:var(--soft);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--soft) 60%,transparent)}
+.who{font-size:13px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.w-toi{background:var(--sunT)}.w-brahim{background:var(--skyT)}.w-compta{background:var(--lilaT)}.w-claude{background:var(--coralT)}.w-duo{background:var(--leafT)}
+.copy{border:0;background:none;color:var(--coral);font-weight:700;cursor:pointer;padding:0 0 0 6px;font-size:14px;min-height:30px}
+.hidden{display:none}
+
+/* Packs */
+.packs{background:var(--sunT)}
+#packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+.pack{background:var(--card);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.pack .head{display:flex;gap:14px;align-items:center}
+.pack .head svg{width:64px;flex:none}
+.pack .big{font-family:Fraunces,serif;font-size:40px;line-height:1}
+.pack .order{font-size:13px;font-weight:700;color:var(--soft)}
+footer{color:var(--soft);font-size:14px}
+#status{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.next .wrap{grid-template-columns:1fr}.step{grid-template-columns:1fr}.step .pic{width:84px}.toggle{margin-left:0}.task{grid-template-columns:44px minmax(0,1fr)}.task .who{grid-column:2;justify-self:start}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <div class="brand"><i><b></b></i>Premier Pas</div>
+  <div class="top">
+   <div>
+    <h1>Ta route jusqu'au lancement</h1>
+    <p class="lead">7 étapes pour mettre en vente le Pack Snack, puis Coiffeur et Restaurant. Coche au fur et à mesure : la route avance avec toi.</p>
+   </div>
+   <div class="kpis">
+    <div class="kpi"><b id="kPct">0 %</b><span>de la route faite</span></div>
+    <div class="kpi"><b id="kToi">0</b><span>tâches pour toi</span></div>
+   </div>
+  </div>
+  <svg id="road" viewBox="0 0 1200 300" role="img" aria-label="La route du lancement en 7 étapes, jusqu'à la boutique ouverte"></svg>
+ </div>
+</header>
+
+<section class="band next">
+ <div class="wrap">
+  <div>
+   <h2>Tes 3 prochaines actions</h2>
+   <p>Calculées tout seul : ce sont les premières tâches non cochées qui dépendent de toi.</p>
+  </div>
+  <ol id="next"></ol>
+ </div>
+</section>
+
+<section class="band" id="route">
+ <div class="wrap">
+  <h2>Les 7 étapes</h2>
+  <div class="bar" role="group" aria-label="Filtrer par personne">
+   <button class="chip" id="f-all" data-f="all" aria-pressed="true">Tout</button>
+   <button class="chip" id="f-toi" data-f="toi" aria-pressed="false">Toi</button>
+   <button class="chip" id="f-brahim" data-f="brahim" aria-pressed="false">Brahim</button>
+   <button class="chip" id="f-compta" data-f="compta" aria-pressed="false">Comptable</button>
+   <button class="chip" id="f-claude" data-f="claude" aria-pressed="false">Claude</button>
+   <label class="toggle"><input type="checkbox" id="hideDone"> Cacher ce qui est fait</label>
+  </div>
+  <div id="steps"></div>
+ </div>
+</section>
+
+<section class="band packs">
+ <div class="wrap">
+  <h2>Où en est chaque pack</h2>
+  <div id="packs"></div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p id="status">Chargement de tes coches…</p>
+  <p>Pour une tâche « Claude », touche « Copier la demande » puis colle-la dans Claude Code. La liste complète reste dans TODO.md du projet. État au 19/12/2026.</p>
+ </div>
+</footer>
+
+<script>
+{
+const W={toi:'Toi',brahim:'Brahim',compta:'Comptable',claude:'Claude',duo:'Toi + Brahim'};
+const ICON={
+ sign:'<svg viewBox="0 0 80 80"><rect x="37" y="14" width="6" height="58" rx="2" fill="#17171a"/><path d="M14 20h40l9 8-9 8H14z" fill="#ffd447" stroke="#17171a" stroke-width="2.5"/><path d="M66 42H26l-9 8 9 8h40z" fill="#fff" stroke="#17171a" stroke-width="2.5"/><ellipse cx="40" cy="73" rx="18" ry="4" fill="#17171a" opacity=".15"/></svg>',
+ doc:'<svg viewBox="0 0 80 80"><path d="M18 8h32l14 14v50H18z" fill="#fff" stroke="#17171a" stroke-width="2.5"/><path d="M50 8v14h14" fill="#ece8fb" stroke="#17171a" stroke-width="2.5"/><path d="M26 32h30M26 40h30M26 48h20" stroke="#5d5f66" stroke-width="3" stroke-linecap="round"/><circle cx="52" cy="60" r="10" fill="#6c4fd1"/><path d="M47 60l4 4 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>',
+ burger:'<svg viewBox="0 0 80 80"><path d="M12 38c0-14 12-24 28-24s28 10 28 24z" fill="#f2a541" stroke="#17171a" stroke-width="2.5"/><path d="M28 24l2 2M40 20l1 3M52 25l-2 2" stroke="#fff4c9" stroke-width="3" stroke-linecap="round"/><path d="M10 42h60l-6 6-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#4cae6d" stroke="#17171a" stroke-width="2"/><rect x="12" y="50" width="56" height="9" rx="4.5" fill="#7a3b1e" stroke="#17171a" stroke-width="2.5"/><path d="M12 62h56c0 7-6 10-12 10H24c-6 0-12-3-12-10z" fill="#f2a541" stroke="#17171a" stroke-width="2.5"/></svg>',
+ shop:'<svg viewBox="0 0 80 80"><rect x="14" y="30" width="52" height="40" fill="#fff" stroke="#17171a" stroke-width="2.5"/><path d="M10 30l6-16h48l6 16z" fill="#e8603c" stroke="#17171a" stroke-width="2.5"/><path d="M10 30c0 5 4 8 8.5 8S27 35 27 30c0 5 4 8 8.5 8S44 35 44 30c0 5 4 8 8.5 8S61 35 61 30c0 5 4 8 9 8" fill="#ffe5db" stroke="#17171a" stroke-width="2"/><rect x="22" y="46" width="14" height="24" fill="#e2ecfd" stroke="#17171a" stroke-width="2"/><rect x="42" y="46" width="18" height="12" rx="2" fill="#ffd447" stroke="#17171a" stroke-width="2"/></svg>',
+ mega:'<svg viewBox="0 0 80 80"><path d="M14 34h10l30-16v44L24 46H14z" fill="#3b5bdb" stroke="#17171a" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 46l6 18h8l-4-16" fill="#fff" stroke="#17171a" stroke-width="2.5" stroke-linejoin="round"/><path d="M62 30c4 3 4 17 0 20M68 24c8 6 8 26 0 32" stroke="#e8603c" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>',
+ hand:'<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="30" fill="#dcf2e3" stroke="#17171a" stroke-width="2.5"/><path d="M26 41l10 10 19-21" stroke="#237047" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 12l4-6M66 20l6-3M70 30h7" stroke="#ffd447" stroke-width="3.5" stroke-linecap="round"/></svg>',
+ rocket:'<svg viewBox="0 0 80 80"><path d="M40 6c13 8 18 22 14 42H26C22 28 27 14 40 6z" fill="#fff" stroke="#17171a" stroke-width="2.5"/><circle cx="40" cy="27" r="7" fill="#3b5bdb" stroke="#17171a" stroke-width="2.5"/><path d="M26 48l-10 10 12-1zM54 48l10 10-12-1z" fill="#e8603c" stroke="#17171a" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 52c2 10 6 18 8 22 2-4 6-12 8-22z" fill="#ffd447" stroke="#17171a" stroke-width="2.5"/></svg>',
+ scissors:'<svg viewBox="0 0 80 80"><circle cx="22" cy="58" r="10" fill="#fff" stroke="#17171a" stroke-width="3"/><circle cx="58" cy="58" r="10" fill="#fff" stroke="#17171a" stroke-width="3"/><path d="M29 51L58 10M51 51L22 10" stroke="#17171a" stroke-width="5" stroke-linecap="round"/><circle cx="40" cy="34" r="3.5" fill="#e8603c"/></svg>',
+ plate:'<svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="26" fill="#fff" stroke="#17171a" stroke-width="2.5"/><circle cx="40" cy="42" r="16" fill="#fff4c9" stroke="#17171a" stroke-width="2"/><path d="M8 20v16M5 20v8c0 3 6 3 6 0v-8M8 36v32" stroke="#17171a" stroke-width="2.5" stroke-linecap="round"/><path d="M72 18c-5 4-5 16 0 18v32" stroke="#17171a" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>'
+};
+const STEPS=[
+ {id:'e1',t:'Les décisions',why:'Sans elles, rien ne peut avancer.',ic:'sign',bg:'var(--sunT)',tasks:[
+  ['d1','Répondre aux questions de départ : statut pour encaisser, relecteur réglementaire, testeurs, date de lancement, temps par jour','toi'],
+  ['d2','Fixer le prix du pack (29 € sur le site de démo, ou 39 € et 27 € au lancement)','toi'],
+  ['d3','Retoucher le logo « en rond » et renvoyer la version finale','toi'],
+  ['d4','Rendez-vous Orion : contrepartie, suivi des liens, double nom, droit de citer Orion (00-strategie/lien-orion.md)','duo']]},
+ {id:'e2',t:'Le légal et le comptable',why:'Pour encaisser en toute tranquillité.',ic:'doc',bg:'var(--lilaT)',tasks:[
+  ['l1','Poser les questions prêtes : statut, TVA, droit de rétractation (06-legal/questions-comptable.md)','compta'],
+  ['l2','Donner identité, hébergeur et médiateur une fois le statut choisi','toi'],
+  ['l3','Remplir les [À REMPLIR] des mentions légales et des CGV','claude'],
+  ['l4','Ouvrir l\'article L221-28 du code de la consommation sur Légifrance (point n° 50)','toi'],
+  ['l5','Valider les textes légaux','brahim']]},
+ {id:'e3',t:'Finir le Pack Snack',why:'Le premier pack vendu : il doit être impeccable.',ic:'burger',bg:'var(--coralT)',tasks:[
+  ['s1','Ouvrir la convention 1501 sur Légifrance : temps partiel, nuit, jours fériés, planning, mutuelle, heures sup','toi'],
+  ['s2','Régler les [À VÉRIFIER] des 3 ebooks Snack','claude'],
+  ['s3','Remplacer « interdiction de fumer » par « espace sans tabac » (point n° 69)','claude'],
+  ['s4','Poser le logo final, mettre les vrais noms d\'onglets Excel, refaire les PDF','claude'],
+  ['s5','Faire réparer WeasyPrint sur le PC (il manque GTK) pour les PDF finaux','toi'],
+  ['s6','Relire les 3 ebooks Snack','toi'],
+  ['s7','Valider les ebooks et les encadrés Orion (Excel 05, 06, 08 et check-lists)','brahim'],
+  ['s8','Passer les ebooks en version 1.0','claude']]},
+ {id:'e4',t:'La boutique Systeme.io',why:'L\'endroit où les commerçants achètent.',ic:'shop',bg:'var(--coralT)',tasks:[
+  ['b1','Écrire la page de vente, la fiche produit et la FAQ','claude'],
+  ['b2','Écrire les emails automatiques (bienvenue J0 à J10, lancement)','claude'],
+  ['b3','Créer le compte, mettre le produit et les fichiers, faire un achat test','toi'],
+  ['b4','Revérifier les tarifs de Systeme.io juste avant le lancement','toi'],
+  ['b5','Ajouter le lien de la boutique dans les check-lists gratuites','claude'],
+  ['b6','Lire la fiche micro-entrepreneur N31383 et revoir F10029 (points n° 48 et 49)','toi']]},
+ {id:'e5',t:'La communication',why:'Faire savoir que le pack existe.',ic:'mega',bg:'var(--skyT)',tasks:[
+  ['c1','Préparer les 12 posts du premier mois et les scripts vidéo','claude'],
+  ['c2','Préparer un message de prospection pour les commerçants','claude'],
+  ['c3','Valider les posts (les 6 premiers sont dans 08-lancement/)','toi'],
+  ['c4','Trouver 3 à 5 gérants de snack testeurs, pour un avis honnête','toi']]},
+ {id:'e6',t:'La validation finale',why:'Le feu vert avant d\'ouvrir.',ic:'hand',bg:'var(--leafT)',tasks:[
+  ['v1','Écrire le récapitulatif pour Brahim (recap-pour-brahim.md)','claude'],
+  ['v2','Donner le feu vert final','brahim']]},
+ {id:'e7',t:'Le lancement',why:'La boutique ouvre.',ic:'rocket',bg:'var(--sunT)',tasks:[
+  ['g1','Mettre en ligne, activer l\'offre de lancement, publier les posts','toi'],
+  ['g2','Suivre chaque semaine les ventes, les visites et les clics vers Orion','duo']]}
+];
+const PACKS=[
+ {id:'snack',t:'Snack',ic:'burger',order:'1er à lancer',tasks:[
+  ['p-s1','3 ebooks rédigés (v0.9)','claude',1],['p-s2','8 fichiers Excel validés','toi',1],['p-s3','Affiche lavage des mains','toi',1],
+  ['p-s4','2 check-lists gratuites','toi',1],['p-s5','PowerPoint et couvertures','claude',1],
+  ['p-s6','Relecture de Yassine','toi'],['p-s7','Validation de Brahim','brahim'],['p-s8','Version 1.0 en vente','toi']]},
+ {id:'coiffeur',t:'Coiffeur',ic:'scissors',order:'2e',tasks:[
+  ['p-c1','3 ebooks rédigés (v0.9)','claude',1],
+  ['p-c2','Relire l\'ebook 1 (ch. 4 à 8) et les ebooks 2 et 3','toi'],
+  ['p-c3','Envoyer les questions à la CMA et à la mairie','toi'],
+  ['p-c4','Fichiers Excel Coiffeur','claude'],['p-c5','Validation de Brahim','brahim']]},
+ {id:'resto',t:'Restaurant',ic:'plate',order:'3e',tasks:[
+  ['p-r1','Sources vérifiées et plan validé','claude',1],['p-r2','Ebook 1 hygiène rédigé (v0.9)','claude',1],
+  ['p-r3','Relire l\'ebook 1','toi'],
+  ['p-r4','Ouvrir l\'arrêté du 21/12/2009, la fiche DGCCRF « Restaurants », la convention HCR','toi'],
+  ['p-r5','Décider des guides DREETS comme source (point n° 70)','duo'],
+  ['p-r6','Ebooks 2 et 3, Excel, affiche','claude'],['p-r7','Validation de Brahim','brahim']]}
+];
+const all=[...STEPS.flatMap(s=>s.tasks),...PACKS.flatMap(p=>p.tasks)];
+const def={};all.forEach(t=>def[t[0]]=!!t[3]);
+let saved={};try{saved=JSON.parse(localStorage.getItem('pp-coches')||'{}')}catch(e){}
+let state={...def,...saved};
+let filter='all',hide=false,db=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const who=w=>`<span class="who w-${w}">${W[w]}</span>`;
+const mine=w=>w==='toi'||w==='duo';
+const check='<svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const row=t=>{const on=state[t[0]];const show=(filter==='all'||t[2]===filter||(filter==='toi'&&t[2]==='duo')||(filter==='brahim'&&t[2]==='duo'))&&!(hide&&on);
+ return `<li class="task${on?' done':''}${show?'':' hidden'}"><button class="tick" id="t-${t[0]}" data-id="${t[0]}" aria-pressed="${on}" aria-label="Cocher : ${esc(t[1])}">${check}</button><span class="txt">${esc(t[1])}${t[2]==='claude'&&!on?` <button class="copy" data-c="${t[0]}">Copier la demande</button>`:''}</span>${who(t[2])}</li>`};
+const pct=ts=>ts.length?Math.round(ts.filter(t=>state[t[0]]).length/ts.length*100):0;
+const cur=()=>{const i=STEPS.findIndex(s=>pct(s.tasks)<100);return i<0?STEPS.length:i};
+
+function road(){
+ const svg=document.getElementById('road'),c=cur(),done=STEPS.flatMap(s=>s.tasks),p=pct(done)/100;
+ const d='M40 250 C 200 250 220 170 360 175 S 560 240 680 190 S 880 100 1000 120 S 1110 90 1130 70';
+ svg.innerHTML=`<circle cx="820" cy="56" r="34" fill="var(--sun)"/>
+ <path d="M0 220 Q 250 120 520 200 T 1200 150 V300 H0z" fill="var(--hill1)"/>
+ <path d="M0 270 Q 300 200 640 250 T 1200 230 V300 H0z" fill="var(--hill2)"/>
+ <path id="rp" d="${d}" fill="none" stroke="var(--road)" stroke-width="26" stroke-linecap="round"/>
+ <path d="${d}" fill="none" stroke="var(--bg)" stroke-width="2.5" stroke-dasharray="14 12"/>
+ <path id="rd" d="${d}" fill="none" stroke="var(--sun)" stroke-width="8" stroke-linecap="round"/>
+ <g transform="translate(1100 8)"><rect x="0" y="22" width="80" height="44" fill="#fff" stroke="#17171a" stroke-width="2.5"/><path d="M-6 22l8-18h76l8 18z" fill="#e8603c" stroke="#17171a" stroke-width="2.5"/><rect x="10" y="36" width="20" height="30" fill="#e2ecfd" stroke="#17171a" stroke-width="2"/><rect x="34" y="33" width="42" height="16" rx="2" fill="#ffd447" stroke="#17171a" stroke-width="2"/><text x="55" y="45" text-anchor="middle" style="font-size:9px;font-weight:700;fill:#17171a">OUVERT</text></g>
+ <g id="ms"></g>`;
+ const rp=svg.querySelector('#rp'),L=rp.getTotalLength(),rd=svg.querySelector('#rd');
+ rd.setAttribute('stroke-dasharray',`${L*p} ${L}`);
+ svg.querySelector('#ms').innerHTML=STEPS.map((s,i)=>{const pt=rp.getPointAtLength(L*(i+.5)/STEPS.length),ok=pct(s.tasks)===100,now=i===c;
+  const up=i%2===0&&i<STEPS.length-1?-1:1;
+  return `<a href="#s-${s.id}"><g transform="translate(${pt.x} ${pt.y})">
+   <circle r="${now?22:17}" fill="${ok?'#237047':now?'#ffd447':'#ffffff'}" stroke="#17171a" stroke-width="3"/>
+   ${ok?'<path d="M-7 0l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>':`<text y="5" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#17171a">${i+1}</text>`}
+   <text y="${up*(now?38:32)+(up>0?8:0)}" text-anchor="middle">${esc(s.t)}</text></g></a>`}).join('');
+}
+
+function render(){
+ document.getElementById('steps').innerHTML=STEPS.map((s,i)=>{const p=pct(s.tasks);return `<article class="step${i===cur()?' now':''}" id="s-${s.id}">
+  <div class="pic" style="background:${s.bg}">${ICON[s.ic]}</div>
+  <div><header><h3>Étape ${i+1} · ${esc(s.t)}</h3><span class="tag">${p===100?'Terminée':i===cur()?'En cours':s.tasks.filter(t=>state[t[0]]).length+' sur '+s.tasks.length}</span></header>
+  <p class="why">${esc(s.why)}</p><div class="meter"><i style="width:${p}%"></i></div>
+  <ul class="tasks">${s.tasks.map(row).join('')}</ul></div></article>`}).join('');
+ document.getElementById('packs').innerHTML=PACKS.map(k=>`<article class="pack"><div class="head">${ICON[k.ic]}<div><span class="order">${esc(k.order)}</span><h3>Pack ${esc(k.t)}</h3></div></div>
+  <div class="big">${pct(k.tasks)} %</div><div class="meter"><i style="width:${pct(k.tasks)}%"></i></div><ul class="tasks">${k.tasks.map(row).join('')}</ul></article>`).join('');
+ const mineOpen=STEPS.flatMap(s=>s.tasks.map(t=>[t[0],t[1],t[2],0,s])).filter(t=>mine(t[2])&&!state[t[0]]);
+ document.getElementById('next').innerHTML=mineOpen.slice(0,3).map((t,i)=>`<li><span class="n">${i+1}</span><span>${esc(t[1])}</span><small>Étape ${STEPS.indexOf(t[4])+1} · ${esc(t[4].t)}</small><button class="mini" data-id="${t[0]}">C'est fait</button></li>`).join('')||'<li>Tout ce qui dépend de toi est fait. Bravo !</li>';
+ const route=STEPS.flatMap(s=>s.tasks);
+ document.getElementById('kPct').textContent=pct(route)+' %';
+ document.getElementById('kToi').textContent=route.filter(t=>mine(t[2])&&!state[t[0]]).length;
+ road();
+}
+
+async function toggle(id){
+ state[id]=!state[id];
+ try{localStorage.setItem('pp-coches',JSON.stringify(Object.fromEntries(Object.entries(state).filter(([k,v])=>v!==def[k]))))}catch(e){}
+ render();
+ if(db){try{await db.doc('coches/'+id).set({done:state[id],at:new Date().toLocaleString('fr-FR')})}catch(e){setStatus('Coche gardée sur cet appareil seulement (enregistrement en ligne refusé).')}}
+}
+const setStatus=t=>document.getElementById('status').textContent=t;
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-id]');if(b){toggle(b.dataset.id);return}
+ const c=e.target.closest('[data-c]');if(c){const t=all.find(x=>x[0]===c.dataset.c);
+  navigator.clipboard.writeText('Claude, pour le projet Premier Pas, fais cette tâche : '+t[1]+'. Respecte les règles de CLAUDE.md.').then(()=>{c.textContent='Copié';setTimeout(()=>c.textContent='Copier la demande',1500)}).catch(()=>{c.textContent='Copie impossible ici'});return}
+ const f=e.target.closest('[data-f]');if(f){filter=f.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===f));render()}
+});
+document.getElementById('hideDone').addEventListener('change',e=>{hide=e.target.checked;render()});
+addEventListener('claude:export',e=>e.detail.setRows('#steps',all.map(t=>({Tâche:t[1],Qui:W[t[2]],Fait:state[t[0]]?'oui':'non'}))));
+
+render();
+setStatus('Tes coches sont gardées sur cet appareil.');
+(async()=>{
+ const timer=setTimeout(()=>setStatus('Tes coches sont gardées sur cet appareil (pas de connexion au stockage en ligne).'),10000);
+ try{
+  db=await window.claude?.use?.('db');
+  if(!db){clearTimeout(timer);setStatus('Tes coches sont gardées sur cet appareil.');return}
+  db.collection('coches').onSnapshot(snap=>{
+   clearTimeout(timer);
+   snap.docs.forEach(d=>{const v=d.data();if(typeof v.done==='boolean')state[d.id]=v.done});
+   render();
+   setStatus('Tes coches sont enregistrées en ligne : tu les retrouves sur tous tes appareils.');
+  },()=>{clearTimeout(timer);setStatus('Tes coches sont gardées sur cet appareil.')});
+ }catch(e){clearTimeout(timer)}
+})();
+}
+</script>
+</body>
+</html>
