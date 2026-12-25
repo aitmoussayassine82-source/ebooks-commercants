@@ -66,6 +66,12 @@ Aucune règle sans source officielle. En cas de doute : `[À VÉRIFIER]`.
 bash 07-export/scripts/assembler-ebook.sh 02-ebooks/snack/ebook-1-hygiene 07-export/pdf/snack-ebook-1-hygiene-v0.9.pdf
 ```
 
+Sans WeasyPrint (PC Windows), avec Chrome et pandoc :
+
+```bash
+uv run --with pypdfium2 --with pillow python -X utf8 07-export/scripts/assembler-ebook-chrome.py 02-ebooks/esthetique/ebook-1-en-regle 07-export/pdf/esthetique-ebook-1-en-regle-v0.9.pdf
+```
+
 ## Version PowerPoint des ebooks (Phase 8)
 
 Le script lit les chapitres Markdown et fait un PowerPoint au style Premier Pas (notes de l'orateur = voix off).

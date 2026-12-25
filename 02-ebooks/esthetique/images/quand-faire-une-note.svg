@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 266" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+<rect width="440" height="266" fill="#ffffff"/>
+<text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Quand faire une note ?</text>
+<g font-size="12.5" fill="#17171a"><rect x="10" y="38" width="420" height="54" rx="10" fill="#dcf2e3"/><text x="24" y="60" font-size="14" font-weight="700">25 € TTC ou plus</text>
+<text x="24" y="80">Note obligatoire, remise avant le paiement.</text>
+<rect x="10" y="102" width="420" height="54" rx="10" fill="#fff4c9"/><text x="24" y="124" font-size="14" font-weight="700">Moins de 25 € TTC</text>
+<text x="24" y="144">Note seulement si la cliente la demande.</text>
+<rect x="10" y="166" width="420" height="72" rx="10" fill="#e2ecfd"/><text x="24" y="188" font-size="14" font-weight="700">Dans les deux cas</text>
+<text x="24" y="208">Deux exemplaires : un pour elle, un pour toi.</text>
+<text x="24" y="226">Tu gardes le tien 2 ans, rangé par date.</text></g>
+<text x="10" y="256" font-size="10" fill="#6b6964">Source : arrêté n° 83-50/A du 3 octobre 1983</text>
+</svg>

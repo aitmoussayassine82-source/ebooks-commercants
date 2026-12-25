@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 302" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+<rect width="440" height="302" fill="#ffffff"/>
+<text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Recevoir chez toi : 3 vérifications</text>
+<g font-size="12.5" fill="#17171a"><rect x="10" y="38" width="420" height="54" rx="10" fill="#fff4c9"/><text x="24" y="60" font-size="14" font-weight="700">1. Ton bail</text>
+<text x="24" y="80">Il permet une activité ? Sinon, accord écrit du propriétaire.</text>
+<rect x="10" y="102" width="420" height="72" rx="10" fill="#e2ecfd"/><text x="24" y="124" font-size="14" font-weight="700">2. Ta copropriété</text>
+<text x="24" y="144">Le règlement l&#x27;interdit ? Tu ne peux pas.</text>
+<text x="24" y="162">Il ne dit rien ? Accord écrit de l&#x27;assemblée.</text>
+<rect x="10" y="184" width="420" height="90" rx="10" fill="#ece8fb"/><text x="24" y="206" font-size="14" font-weight="700">3. Ta mairie</text>
+<text x="24" y="226">Zone tendue, en étage : autorisation pour recevoir.</text>
+<text x="24" y="244">Zone tendue, rez-de-chaussée : possible sans autorisation,</text>
+<text x="24" y="262">si tu travailles seule et sans gêner les voisins.</text></g>
+<text x="10" y="292" font-size="10" fill="#6b6964">Source : service-public.gouv.fr, fiche F39670</text>
+</svg>

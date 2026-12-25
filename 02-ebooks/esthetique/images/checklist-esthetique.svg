@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+<rect width="440" height="220" fill="#ffffff"/>
+<text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Les 6 parties de ta check-list</text>
+<rect x="10" y="40" width="134" height="70" rx="10" fill="#e2ecfd" /><text x="77" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#17171a">1. Mes soins</text><text x="77" y="92" text-anchor="middle" font-size="12" fill="#17171a">diplôme, formations</text>
+<rect x="153" y="40" width="134" height="70" rx="10" fill="#fff4c9" /><text x="220" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#17171a">2. Mes prix</text><text x="220" y="92" text-anchor="middle" font-size="12" fill="#17171a">affichage, notes</text>
+<rect x="296" y="40" width="134" height="70" rx="10" fill="#dcf2e3" /><text x="363" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#17171a">3. Hygiène</text><text x="363" y="92" text-anchor="middle" font-size="12" fill="#17171a">et produits</text>
+<rect x="10" y="120" width="134" height="70" rx="10" fill="#ece8fb" /><text x="77" y="152" text-anchor="middle" font-size="13.5" font-weight="700" fill="#17171a">4. Mon lieu</text><text x="77" y="172" text-anchor="middle" font-size="12" fill="#17171a">bail ou local</text>
+<rect x="153" y="120" width="134" height="70" rx="10" fill="#ffe5db" /><text x="220" y="152" text-anchor="middle" font-size="13.5" font-weight="700" fill="#17171a">5. À domicile</text><text x="220" y="172" text-anchor="middle" font-size="12" fill="#17171a">confirmation écrite</text>
+<rect x="296" y="120" width="134" height="70" rx="10" fill="#fbfbf8" stroke="#8c8a84"/><text x="363" y="152" text-anchor="middle" font-size="13.5" font-weight="700" fill="#17171a">6. Assurances</text><text x="363" y="172" text-anchor="middle" font-size="12" fill="#17171a">et médiateur</text>
+
+<text x="10" y="212" font-size="10" fill="#6b6964">Un tour complet une fois par an, et à chaque nouveau soin.</text>
+</svg>

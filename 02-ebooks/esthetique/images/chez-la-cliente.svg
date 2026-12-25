@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 274" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+<rect width="440" height="274" fill="#ffffff"/>
+<text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Où avez-vous conclu l&#x27;accord ?</text>
+<g font-size="12.5" fill="#17171a"><rect x="10" y="38" width="420" height="90" rx="10" fill="#dcf2e3"/><text x="24" y="60" font-size="14" font-weight="700">À distance, avant ta venue</text>
+<text x="24" y="80">En ligne, par email ou par téléphone</text>
+<text x="24" y="98">→ Confirmation écrite avant le soin</text>
+<text x="24" y="116">→ 14 jours pour changer d&#x27;avis</text>
+<rect x="10" y="138" width="420" height="108" rx="10" fill="#ffe5db"/><text x="24" y="160" font-size="14" font-weight="700">Chez elle, face à face</text>
+<text x="24" y="180">Même si c&#x27;est elle qui t&#x27;a demandé de venir</text>
+<text x="24" y="198">→ Contrat daté et signé</text>
+<text x="24" y="216">→ 14 jours pour changer d&#x27;avis</text>
+<text x="24" y="234">→ Aucun paiement avant 7 jours</text></g>
+<text x="10" y="264" font-size="10" fill="#6b6964">Source : code de la consommation, L221-1 à L221-29. Cas du simple rendez-vous : à vérifier</text>
+</svg>

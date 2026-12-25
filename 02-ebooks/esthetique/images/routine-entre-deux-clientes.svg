@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 376" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+<rect width="440" height="376" fill="#ffffff"/>
+<text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Entre deux clientes : 5 gestes</text>
+<g font-size="12.5" fill="#17171a"><rect x="10" y="38" width="420" height="54" rx="10" fill="#e2ecfd"/><text x="24" y="60" font-size="14" font-weight="700">1. Jeter ce qui est à usage unique</text>
+<text x="24" y="80">Spatules, limes en carton, cotons, gants</text>
+<rect x="10" y="102" width="420" height="54" rx="10" fill="#dcf2e3"/><text x="24" y="124" font-size="14" font-weight="700">2. Nettoyer puis désinfecter les outils</text>
+<text x="24" y="144">D&#x27;abord nettoyer, ensuite désinfecter</text>
+<rect x="10" y="166" width="420" height="54" rx="10" fill="#fff4c9"/><text x="24" y="188" font-size="14" font-weight="700">3. Changer la protection et le linge</text>
+<text x="24" y="208">Une serviette propre par cliente</text>
+<rect x="10" y="230" width="420" height="54" rx="10" fill="#ece8fb"/><text x="24" y="252" font-size="14" font-weight="700">4. Aérer</text>
+<text x="24" y="272">Et aspirer poussières et vapeurs pour les ongles</text>
+<rect x="10" y="294" width="420" height="54" rx="10" fill="#ffe5db"/><text x="24" y="316" font-size="14" font-weight="700">5. Te laver les mains</text>
+<text x="24" y="336">Puis mettre des gants neufs</text></g>
+<text x="10" y="366" font-size="10" fill="#6b6964">Bonnes pratiques (conseils). Gants et aspiration : INRS, Les métiers de la beauté</text>
+</svg>

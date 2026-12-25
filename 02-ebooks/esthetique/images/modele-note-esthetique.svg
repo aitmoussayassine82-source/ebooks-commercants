@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 498" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+<!-- Mentions : arrêté du 03/10/1983 (ES17) -->
+<rect width="440" height="498" fill="#ffffff"/>
+<g font-size="12" fill="#17171a">
+<rect x="20" y="10" width="400" height="478" rx="14" fill="#fbfbf8" stroke="#17171a" stroke-width="2"/>
+<text x="40" y="42" font-size="20" font-weight="700">NOTE</text>
+<text x="400" y="42" text-anchor="end">Date de la note : ……/……/………</text>
+<rect x="40" y="56" width="360" height="62" rx="8" fill="#fff4c9"/>
+<text x="52" y="76" font-weight="700">Mon activité</text>
+<text x="52" y="94" >Nom, adresse, n° Siren</text>
+<text x="52" y="110" >………………………………………………………</text>
+<rect x="40" y="128" width="360" height="62" rx="8" fill="#e2ecfd"/>
+<text x="52" y="148" font-weight="700">La cliente</text>
+<text x="52" y="166" >Nom (sauf si elle refuse) : ………………………………</text>
+<text x="52" y="182" >Date et lieu du soin : ………………………………………</text>
+<text x="52" y="216" font-weight="700">Soin ou produit</text>
+<text x="250" y="216" font-weight="700">Quantité</text>
+<text x="320" y="216" font-weight="700">Prix unitaire</text>
+<path d="M40 224h360" stroke="#17171a"/>
+<text x="52" y="246" >………………………………</text>
+<text x="264" y="246" >……</text>
+<text x="388" y="246" text-anchor="end">……… €</text>
+<text x="52" y="272" >………………………………</text>
+<text x="264" y="272" >……</text>
+<text x="388" y="272" text-anchor="end">……… €</text>
+<text x="52" y="298" >………………………………</text>
+<text x="264" y="298" >……</text>
+<text x="388" y="298" text-anchor="end">……… €</text>
+<text x="52" y="324" >………………………………</text>
+<text x="264" y="324" >……</text>
+<text x="388" y="324" text-anchor="end">……… €</text>
+<path d="M40 338h360" stroke="#17171a"/>
+<text x="52" y="360" >Total hors taxes</text>
+<text x="388" y="360" text-anchor="end">……… €</text>
+<text x="52" y="380" >TVA (ou la mention ci-dessous)</text>
+<text x="388" y="380" text-anchor="end">……… €</text>
+<text x="52" y="404" font-weight="700">Total TTC</text>
+<text x="388" y="404" text-anchor="end" font-weight="700">……… €</text>
+<rect x="40" y="418" width="360" height="34" rx="8" fill="#dcf2e3"/>
+<text x="52" y="439" font-size="11">Franchise de TVA : TVA non applicable - article 293 B du CGI</text>
+<text x="220" y="474" text-anchor="middle" font-size="10">Original pour la cliente · double gardé 2 ans</text>
+</g>
+</svg>

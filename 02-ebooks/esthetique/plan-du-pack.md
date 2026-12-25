@@ -2,7 +2,7 @@
 
 > Rédigé le 25/12/2026. Persona : **Inès**, esthéticienne à son compte, sans salarié (voir `00-strategie/personas.md`).
 > Prix : **pack 29 €**, ebook seul 14 €. Style Premier Pas, format A5, tutoiement.
-> Sources : `01-sources/sources-officielles.md`, lignes **ES1 à ES16**.
+> Sources : `01-sources/sources-officielles.md`, lignes **ES1 à ES32**.
 
 ## Ce qui change par rapport au Coiffeur
 
@@ -12,14 +12,16 @@
 
 ## Ebook 1 — Ton activité esthétique en règle (8 chapitres)
 
-1. Ce que tu as le droit de faire : diplôme, soins permis, soins interdits (ES1 à ES7) → **écrit, à relire**
+> **Écrit en entier le 25/12/2026**, PDF v0.9 de 55 pages. À valider par Brahim. Restent ouverts : n° 93 (ch. 7), 100 (ch. 8), 102.
+
+1. Ce que tu as le droit de faire : diplôme, soins permis, soins interdits (ES1 à ES7)
 2. Tes prix et la note à la cliente (ES12, ES13) + modèle de tarif
-3. Lumière pulsée et laser : formation, affichage, fiche à signer (ES9, ES10) — n° 98
-4. Maquillage permanent et UV : les règles à part (ES8, ES11) — n° 96
-5. Hygiène et produits : les bonnes pratiques — n° 94 et 99
-6. Où travailler : cabine, chez toi, local (ES14) — n° 95
-7. Chez la cliente : ce que dit la loi (ES15) — n° 93, **bloqué tant que la réponse n'est pas sûre**
-8. La check-list « mon activité est en règle » (assurance, médiateur : n° 95)
+3. Lumière pulsée et laser : formation, affichage, fiche à signer (ES9, ES10)
+4. Maquillage permanent et UV : les règles à part (ES8, ES11)
+5. Hygiène et produits : les bonnes pratiques
+6. Où travailler : cabine, chez toi, local (ES14)
+7. Chez la cliente : ce que dit la loi (ES15) — n° 93, **question à poser à la DDPP**
+8. La check-list « mon activité est en règle » (assurance, médiateur : n° 100)
 
 ## Ebook 2 — Ta première salariée ou apprentie (environ 9 chapitres)
 
@@ -44,6 +46,8 @@
 7. Faire ton document unique avec l'outil gratuit de l'INRS, ligne par ligne
 
 ## Fichiers et modèles prévus
+
+> Les modèles sont déjà des pages à recopier à la fin de l'ebook 1. Les versions Excel restent à faire.
 
 - Tableau « ma carte de soins » : soin, permis ou non, formation, date.
 - Modèle de liste de prix et modèle de note.

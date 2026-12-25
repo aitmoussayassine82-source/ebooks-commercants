@@ -1,6 +1,6 @@
 <!-- Ebook 1 Esthétique — Ton activité esthétique en règle — Chapitre 1
      Règles utilisées (✅ dans 01-sources/sources-officielles.md) : ES1 à ES9, ES11.
-     Version 0.1 — 25/12/2026 — en attente de validation. -->
+     Version 0.9 — 25/12/2026 — validé par Yassine le 25/12/2026. -->
 
 # Chapitre 1 — Ce que tu as le droit de faire
 
@@ -86,7 +86,7 @@ Pour la lumière pulsée et le laser, la date limite pour être formée est le *
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>Tableau « Ma carte de soins »</strong>. Une ligne par soin : permis ou non, formation demandée, date de ta formation, date de la remise à niveau.</div>
+<div class="fichier">📂 <strong>Tableau « Ma carte de soins »</strong>, à la fin du guide (« Tes modèles »). Une ligne par soin : permis ou non, formation demandée, date de ta formation, date de la remise à niveau.</div>
 
 ## Les erreurs fréquentes
 

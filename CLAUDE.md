@@ -71,6 +71,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 25/12/2026 — **Prix bas** : ebook 14 €, **tous les packs métier à 29 €**, pas de promo de lancement.
 - 25/12/2026 — **Pack Esthétique lancé** (indépendante, institut, à domicile) : sources ES1-ES16, plan **validé** (25/12/2026) dans `02-ebooks/esthetique/plan-du-pack.md`, chapitre 1 écrit comme exemple, à relire par Yassine et par l'esthéticienne que Yassine connaît, avant le chapitre 2.
 - 25/12/2026 — **Site de démo par métier** : entrée « Quel est ton métier ? », packs Snack et Coiffeur en avant, une check-list gratuite par métier (Snack, Coiffeur, Esthétique, création). Nouveau logo posé sur le site et les couvertures. L'admin n'a plus de lien : taper `#admin`.
+- 25/12/2026 — **Ebook 1 Esthétique écrit en entier** (8 chapitres, 55 pages, v0.9), validé par Yassine, envoyé par email et ajouté au site de démo. Reste : Brahim, a-verifier n° 93, 100, 102. Ebooks 2 et 3 à faire.
 
 ## Questions ouvertes (Partie J)
 
@@ -99,4 +100,5 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - Tableaux : la largeur des colonnes se règle avec le nombre de tirets de la ligne `|----|----------|` (pandoc).
 - Schémas : SVG dans `02-ebooks/<metier>/images/` (pas de dégradés : WeasyPrint 70 ne les affiche pas). Rendu PDF avec `base_url='.'`.
 - Ebook complet : `bash 07-export/scripts/assembler-ebook.sh 02-ebooks/snack/ebook-1-hygiene 07-export/pdf/<nom>.pdf` (début et fin dans `assemblage/`, couverture en HTML passée avant le sommaire).
+- Ebook complet sans WeasyPrint : `07-export/scripts/assembler-ebook-chrome.py` (Chrome, commande dans `README.md`).
 - PowerPoint : pptxgenjs + sharp + react-icons (installés dans le scratchpad, pas dans le dépôt). Ebooks : `07-export/scripts/generer-pptx.js` (commande dans `README.md`).

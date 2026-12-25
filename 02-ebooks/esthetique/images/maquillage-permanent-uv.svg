@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 292" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+<rect width="440" height="292" fill="#ffffff"/>
+<text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Ce qu&#x27;il faut avoir</text>
+<g font-size="12.5" fill="#17171a"><rect x="10" y="38" width="420" height="108" rx="10" fill="#ece8fb"/><text x="24" y="60" font-size="14" font-weight="700">Maquillage permanent</text>
+<text x="24" y="80">Formation d&#x27;hygiène : 21 h, valable 5 ans</text>
+<text x="24" y="98">Déclaration à l&#x27;ARS avant de commencer</text>
+<text x="24" y="116">Une salle réservée et du matériel stérile à usage unique</text>
+<text x="24" y="134">Une information affichée et remise par écrit</text>
+<rect x="10" y="156" width="420" height="108" rx="10" fill="#ffe5db"/><text x="24" y="178" font-size="14" font-weight="700">Cabine UV</text>
+<text x="24" y="198">Attestation de compétence, valable 5 ans</text>
+<text x="24" y="216">Déclaration à la préfecture</text>
+<text x="24" y="234">Contrôle technique tous les 2 ans</text>
+<text x="24" y="252">Interdit aux moins de 18 ans · aucune promotion</text></g>
+<text x="10" y="282" font-size="10" fill="#6b6964">Sources : code de la santé publique (R1311-1 à R1311-13), décret n° 2013-1261</text>
+</svg>

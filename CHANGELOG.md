@@ -2,6 +2,15 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.31.0] — 25/12/2026 — Ebook 1 Esthétique complet + logo en PDF
+
+### Ajouté
+- `02-ebooks/esthetique/ebook-1-en-regle/` : chapitres 2 à 8, début, fin (7 modèles à recopier) et couverture. PDF v0.9 de 55 pages dans `07-export/pdf/`, brouillon à valider par Brahim.
+- `sources-officielles.md` : ES17-ES32. `a-verifier.md` : n° 100 à 102.
+- `00-strategie/logo/final/logo-premier-pas.pdf` : le logo en 5 pages.
+- `07-export/scripts/assembler-ebook-chrome.py` : fabrique un ebook PDF avec Chrome, sans WeasyPrint.
+- Site : guide « Ton activité esthétique en règle » (14 €), tuile métier, quiz, bas de page.
+
 ## [0.30.0] — 25/12/2026 — Site de démo par métier + nouveau logo
 
 ### Ajouté

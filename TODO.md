@@ -144,20 +144,23 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 ## Pack Esthétique (lancé le 25/12/2026)
 - [x] Sources de départ ES1-ES16
 - [x] Plan du pack validé par Yassine (25/12/2026)
-- [ ] 🔴 Yassine valide le chapitre 1 (`02-ebooks/esthetique/ebook-1-en-regle/chapitres/`)
-- [ ] 🔴 a-verifier n° 93 à 99 avant les chapitres concernés
-- [ ] 🟠 Faire relire le chapitre 1 par l'esthéticienne que Yassine connaît
-- [ ] Ebook 1, puis ebooks 2 et 3, Excel, check-list
+- [x] Ebook 1 : 8 chapitres, PDF v0.9 (55 pages) envoyé par email, guide ajouté au site (25/12/2026)
+- [ ] 🔴 Brahim valide l'ebook 1 Esthétique avant toute vente
+- [ ] 🔴 a-verifier n° 93 (question à la DDPP), 97 (avant l'ebook 2), 100 (assurance RC pro), 102 (données de santé)
+- [ ] 🔴 a-verifier n° 101 : corriger le seuil de la note dans le pack Coiffeur, ch. 3
+- [ ] 🟠 Faire relire l'ebook 1 par l'esthéticienne que Yassine connaît
+- [ ] Ebooks 2 et 3, Excel
 
 ## Marque Premier Pas et réseaux (16/12/2026)
 - [x] Logo : 4 pistes, choix de la piste B « en rond » (pastille + badge) → `00-strategie/logo/final/`, envoyé au Drive
 - [x] Logo final : terminé, confirmé par Yassine (25/12/2026)
 - [x] Logo posé sur le site, son icône et les couvertures (25/12/2026)
-- [ ] 🔴 Refaire les PDF et les PowerPoint avec le nouveau logo (WeasyPrint en panne sur ce PC)
+- [x] Logo en PDF (25/12/2026)
+- [ ] 🔴 Refaire les PDF et les PowerPoint avec le nouveau logo (PDF possibles avec `assembler-ebook-chrome.py`)
 - [x] Site de démo : choix du métier, packs Snack et Coiffeur, admin caché, check-list par métier (25/12/2026)
 - [ ] 🔴 Brahim valide les 2 nouvelles check-lists gratuites : Coiffeur et Esthétique (`04-gratuit/`)
 - [ ] 🟠 Choisir l'adresse email de contact à afficher sur le site
-- [ ] 🔴 Refaire les 3 PDF Snack avec les règles corrigées le 25/12/2026 (WeasyPrint en panne sur ce PC) : ceux envoyés par mail sont les anciens
+- [ ] 🔴 Refaire les 3 PDF Snack avec les règles corrigées le 25/12/2026 (possible avec `assembler-ebook-chrome.py`) : ceux envoyés par mail sont les anciens
 - [ ] 🔴 Points Snack encore ouverts : a-verifier n° 13 (SMIC, 1er janvier), 14 (Orion), 23, 24, 32, 51, 52, 53, 55, 92
 - [x] 3 posts de lancement (bienvenue, services, comment ça marche) → `08-lancement/posts-lancement/` (visuels d'essai)
 - [x] 3 posts conseils Coiffeur → `08-lancement/posts-exemples/` (visuels d'essai)
