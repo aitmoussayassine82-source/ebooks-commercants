@@ -6,9 +6,9 @@ Chaque fois qu'un `[À VÉRIFIER]` apparaît dans un fichier, on ajoute une lign
 |---|---|---|---|---|
 | 1 | Statut pour encaisser | Projet (E3) | Quel statut (micro-entreprise ou autre) et quelle déclaration d'activité pour vendre des ebooks ? Voir avec un comptable ou Orion. | Ouvert |
 | 2 | TVA | Projet (E3) | Franchise en base ou non ? Taux applicable à un ebook vendu avec des fichiers Excel ? | Ouvert |
-| 3 | Droit de rétractation | `06-legal/cgv.md` | Conditions pour qu'il ne s'applique pas après téléchargement immédiat avec accord du client (source officielle). | Ouvert |
+| 3 | Droit de rétractation | `06-legal/cgv.md` | Conditions pour qu'il ne s'applique pas après téléchargement immédiat avec accord du client (source officielle). | Remplacé par le n° 50 (18/12/2026) |
 | 4 | Seuils d'heures | Excel planning (D5 #5) | Durées maximales et pause trouvées (S13, 🟡 à relire). Contingent 1501 = 220 h (✅). **Reste : taux de majoration des heures sup en 1501.** | ✅ Réglé le 14/12/2026 (S26 : +25 % / +50 %) |
-| 5 | Durées de conservation | `04-gratuit/checklist-papiers.md` | Durée de conservation de chaque document listé. | Ouvert |
+| 5 | Durées de conservation | `04-gratuit/checklist-papiers.md` | Durée de conservation de chaque document listé. | ✅ Réglé le 18/12/2026 (P1, F10029) |
 | 6 | TVA et plateformes « vendeur officiel » | `00-strategie/plateformes-de-vente.md` | Comment Gumroad / Payhip affichent et prélèvent la TVA pour un acheteur français si le vendeur est en franchise ? | Ouvert |
 | 7 | Factures Systeme.io | `00-strategie/plateformes-de-vente.md` | Systeme.io génère-t-il des factures conformes (numérotation continue, mention « TVA non applicable, art. 293 B du CGI ») ? Sinon, factures via Orion ? | Ouvert |
 | 8 | Frais Stripe France | `00-strategie/plateformes-de-vente.md` | Confirmer 1,5 % + 0,25 € (carte standard EEE) et 2,8 % + 0,25 € (carte pro/premium) sur la page Stripe France. | Ouvert |

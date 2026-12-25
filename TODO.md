@@ -88,16 +88,22 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 ## Phase 8 — Export
 - [x] 🟠 Script Markdown → PDF (couverture, sommaire cliquable, numéros de page) — existait déjà ; 6 PDF refaits le 18/12/2026 avec l'avertissement final et la licence
 - [x] 🟠 Dimensions + textes pour les couvertures Canva — `07-export/couvertures-canva.md` + couvertures PNG dans `07-export/couvertures/` (18/12/2026)
-- [x] 🟠 Version PowerPoint de chaque ebook (script pptxgenjs, schémas en PNG, notes = voix off) — 6 fichiers dans `07-export/pptx/` (18/12/2026), à valider par Yassine
+- [x] 🟠 Version PowerPoint de chaque ebook (script pptxgenjs, schémas en PNG, notes = voix off) — 6 fichiers dans `07-export/pptx/` (18/12/2026), Phase 8 validée par Yassine le 18/12/2026
 
 ## Phase 9 — Vente
-- [ ] 🟠 Page de vente, fiche produit, FAQ
-- [ ] 🟠 Emails (bienvenue J0→J10, lancement)
-- [ ] 🟠 12 posts du premier mois, scripts vidéo NotebookLM, prospection
+- [x] 🟠 Page de vente, fiche produit, FAQ (`05-vente/`, v0.9, 18/12/2026)
+- [x] 🟠 Emails (bienvenue J0→J10, lancement) (18/12/2026)
+- [x] 🟠 12 posts du premier mois, 4 scripts vidéo NotebookLM, prospection (18/12/2026)
+- [x] 🟠 Tableau des indicateurs `09-suivi/indicateurs.md` (18/12/2026)
+- [x] 🟠 Validation Phase 9 par Yassine (18/12/2026)
+- [ ] 🟠 Validation Phase 9 par Brahim
+- [ ] 🟡 Décider : date de fin de l'offre de lancement, prix final, rythme des emails après J10, mises à jour gratuites ?
 
 ## Phase 10 — Validation
 - [ ] 🔴 Relecture Yassine / Brahim / professionnel
-- [ ] 🔴 `recap-pour-brahim.md` + feu vert
+- [x] 🔴 `08-lancement/recap-pour-brahim.md` + `checklist-lancement.md` (18/12/2026)
+- [ ] 🔴 Feu vert de Brahim (envoyer le récap + les PDF)
+- [ ] 🔴 Régler ou retirer les [À VÉRIFIER] restants (liste dans le récap, partie 4)
 
 ## Phase 11 — Lancement
 - [ ] Mise en ligne, offre de lancement, suivi des indicateurs

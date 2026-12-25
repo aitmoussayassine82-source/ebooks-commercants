@@ -19,6 +19,21 @@ Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 - `01-sources/a-verifier.md` : points n° 62 à 81 (dont n° 69 : panneau « espace sans tabac » à corriger dans le pack Snack).
 - `02-ebooks/restaurant/plan-du-pack.md` : plan des 3 ebooks sur le modèle du Snack (13 + 12 + 9 chapitres), 8 fichiers Excel, check-lists — à valider par Yassine.
 
+## [0.27.0] — 18/12/2026 — Validation (Phase 10)
+
+### Ajouté
+- `08-lancement/recap-pour-brahim.md` (ce qu'il faut relire, questions pour Orion, points ouverts, feu vert) et `08-lancement/checklist-lancement.md` (cases « relu par »).
+
+### Modifié
+- Ebook 2, ch. 5 : durée de conservation du registre du personnel (5 ans après le départ, F10029) ; PDF refait (74 pages).
+- `a-verifier.md` : n° 5 réglé, n° 3 remplacé par le n° 50.
+
+## [0.26.0] — 18/12/2026 — Textes de vente (Phase 9, v0.9)
+
+### Ajouté
+- `05-vente/` : page de vente Snack, fiche produit, FAQ (11 questions), emails de bienvenue (J0, J2, J4, J7, J10), emails de lancement (3), 12 posts du premier mois, 4 scripts vidéo voix off, messages de prospection (snack + coiffeur, 2 relances max).
+- `09-suivi/indicateurs.md` : tableau de suivi hebdomadaire.
+
 ## [0.25.0] — 18/12/2026 — Export (Phase 8)
 
 ### Ajouté
