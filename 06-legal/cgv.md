@@ -53,9 +53,9 @@ Un problème pour télécharger ? Écris-nous à [EMAIL] : on t'aide.
 
 **Concrètement, avant de payer**, tu coches une case (non cochée par défaut) :
 
-> ☐ Je demande à recevoir mes fichiers tout de suite, et je reconnais que je **perds mon droit de rétractation** dès que le téléchargement est disponible.
+> ☐ Je demande à recevoir mes fichiers tout de suite, avant la fin du délai de 14 jours, et je reconnais que je **perds mon droit de rétractation** dès que le téléchargement est disponible.
 
-[À VÉRIFIER #50 : texte exact de L221-28 (accord « préalable exprès », renoncement « exprès ») et confirmation de cet accord dans l'email de commande.]
+**Dans l'email de commande**, on te **confirme** cet accord et la perte de ton droit de rétractation (code de la consommation, art. L221-13 et L221-28, 13°).
 
 **Si tu ne coches pas cette case**, [À DÉCIDER : soit la commande n'est pas possible, soit les fichiers sont envoyés après 14 jours — à valider avec un juriste].
 

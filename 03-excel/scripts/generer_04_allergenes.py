@@ -6,7 +6,7 @@ Sources (voir 01-sources/sources-officielles.md) :
 - H30 : allergène utilisé tel quel ou comme ingrédient d'un ingrédient ; sur place par plat ou en
         indiquant où l'info est disponible ; vente à distance avant la fin de l'achat ;
         fiches techniques fournisseurs ; garder une étiquette de chaque lot
-- H16 (à confirmer) : vente à emporter — on ne l'affirme pas, on conseille d'informer tout le monde
+- H35 : vente à emporter — information sur le produit ou juste à côté (R412-13)
 """
 import sys
 from datetime import date
@@ -52,6 +52,7 @@ def mode(wb):
             "• Évite les mélanges : ustensiles dédiés, produits allergènes préparés en dernier, nettoyage entre deux préparations. "
             "Forme ton équipe (cuisine et comptoir).",
             "• Garde une étiquette de chaque lot utilisé.",
+            "• Vente à emporter, sans emballage ou emballé au comptoir : l'information est sur le produit ou juste à côté.",
             ("Notre conseil : affiche la fiche pour tous tes clients, sur place comme à emporter. C'est simple et ça rassure.",
              {"italique": True, "couleur": GRIS}),
         ]),
@@ -138,7 +139,7 @@ def feuille_fiche(wb, exemple=False):
     ecrire(ws, "A2", "● = ce plat contient cet allergène. Questions sur la composition : renseignements au comptoir.",
            11, align="center")
     ws.merge_cells("A3:P3")
-    ecrire(ws, "A3", f'=IF({src}!B4="","Mis à jour le : ……/……/……","Mis à jour le "&TEXT({src}!B4,"dd/mm/yyyy"))',
+    ecrire(ws, "A3", f'=IF({src}!B4="","Mis à jour le : ……/……/……","Mis à jour le "&{date_texte(src + "!B4")})',
            10, couleur=GRIS, align="center")
     ws.column_dimensions["A"].width = 32
     ecrire(ws, "A5", "Plat", 11, True, BLANC, ENCRE, "center")

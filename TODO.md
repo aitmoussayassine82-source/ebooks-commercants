@@ -133,7 +133,7 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [x] 🔴 Yassine : plan du pack Restaurant validé (18/12/2026, « oui vasy »)
 - [ ] 🔴 Yassine / Brahim : accepter ou non les guides DREETS comme source pour la convention HCR (a-verifier n° 70)
 - [ ] 🔴 Yassine : ouvrir dans un navigateur le GBPH Restaurateur, l'arrêté du 21/12/2009, la fiche DGCCRF « Restaurants », la convention HCR sur Légifrance (a-verifier n° 62-63, 67, 71-73, 78)
-- [ ] 🟠 Corriger « interdiction de fumer » → « espace sans tabac » dans les ebooks Snack (a-verifier n° 69)
+- [x] 🟠 Corriger « interdiction de fumer » → « espace sans tabac » dans les ebooks Snack (a-verifier n° 69)
 - [x] 🔴 Ebook 1 « Contrôle d'hygiène sans stress » : guide Restaurateur lu (RG1-RG24), 13 chapitres rédigés et relus, fin de l'ebook, couverture (19/12/2026)
 - [ ] 🔴 PDF final de l'ebook 1 : WeasyPrint ne marche pas sur ce PC (bibliothèques GTK manquantes). Aperçu fait avec Chrome (sans numéros de page dans le sommaire). À refaire avec WeasyPrint (voir README).
 - [ ] 🔴 Yassine : relire l'ebook 1 Restaurant, puis Brahim valide
@@ -143,7 +143,10 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 
 ## Marque Premier Pas et réseaux (16/12/2026)
 - [x] Logo : 4 pistes, choix de la piste B « en rond » (pastille + badge) → `00-strategie/logo/final/`, envoyé au Drive
-- [ ] 🔴 Yassine : retoucher le logo et renvoyer la version finale → puis le poser sur le site, les couvertures (Snack + Coiffeur), l'icône du site, et refaire les PDF
+- [x] Logo final : terminé, confirmé par Yassine (25/12/2026)
+- [ ] 🔴 Poser le logo sur le site, les couvertures (Snack + Coiffeur) et l'icône du site, puis refaire les PDF
+- [ ] 🔴 Refaire les 3 PDF Snack avec les règles corrigées le 25/12/2026 (WeasyPrint en panne sur ce PC) : ceux envoyés par mail sont les anciens
+- [ ] 🔴 Points Snack encore ouverts : a-verifier n° 13 (SMIC, 1er janvier), 14 (Orion), 23, 24, 32, 51, 52, 53, 55, 92
 - [x] 3 posts de lancement (bienvenue, services, comment ça marche) → `08-lancement/posts-lancement/` (visuels d'essai)
 - [x] 3 posts conseils Coiffeur → `08-lancement/posts-exemples/` (visuels d'essai)
 - [ ] 🟠 Fixer le prix du pack (site de démo 29 € / décision du 11/12 à 39 €) avant tout post avec un prix

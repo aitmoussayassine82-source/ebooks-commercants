@@ -39,6 +39,11 @@ def fond(couleur):
     return PatternFill("solid", start_color=couleur, end_color=couleur)
 
 
+def date_texte(x, annee=True):
+    """Date en texte dans une formule : TEXT(x,"dd/mm/yyyy") plante dans un Excel en français (jj/mm/aaaa)."""
+    return f'TEXT(DAY({x}),"00")&"/"&TEXT(MONTH({x}),"00")' + (f'&"/"&YEAR({x})' if annee else "")
+
+
 def ecrire(ws, ref, valeur, taille=11, gras=False, couleur=ENCRE, fond_c=None, align="left",
            vertical="center", wrap=False, italique=False, bord=False, fmt=None):
     c = ws[ref]

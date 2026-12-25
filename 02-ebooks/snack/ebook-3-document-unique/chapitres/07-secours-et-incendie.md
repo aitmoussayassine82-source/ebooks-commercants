@@ -53,11 +53,21 @@ Dans un snack, il y a de l'**huile chaude**, du **gaz** ou de l'**électricité*
 
 > **Sur un feu d'huile, jamais d'eau.** On coupe l'énergie et on étouffe (couvercle, couverture anti-feu) si c'est sans danger. Sinon, on sort et on appelle le 18.
 
-**4. Les consignes en cas d'incendie.** Une **consigne incendie complète** (matériel, responsables, évacuation, numéro des pompiers…) est obligatoire dans les établissements de plus de 50 personnes **ou** là où l'on manipule des **matières inflammables**. Dans les autres, tu dois au moins écrire des **instructions d'évacuation**. La fiche officielle sur les affichages cite aussi les **consignes de sécurité incendie** dans la liste jusqu'à 10 salariés (ebook 2, chapitre 6). Le plus simple : **affiche une consigne courte** dans tous les cas.
+**4. Les consignes en cas d'incendie.** Une **consigne incendie complète** (matériel, responsables, évacuation, numéro des pompiers…) est obligatoire dans les établissements de plus de 50 personnes **ou** là où l'on manipule des **matières inflammables**. Dans les autres, tu dois au moins écrire des **instructions d'évacuation**. 
 
-<span class="a-verifier">[À VÉRIFIER : un snack avec friteuse est-il un établissement « où sont manipulées des matières inflammables » au sens du Code du travail ? (a-verifier n° 24)]</span>
+**Et ton snack, avec sa friteuse ?** Aucun texte officiel que nous avons lu ne cite la friteuse dans ces « matières inflammables ». Mais ton snack **reçoit du public**, et ça suffit pour avoir des obligations. **Notre conseil** : affiche la **consigne complète**. Tu es couvert dans les deux cas.
 
-<span class="a-verifier">[À VÉRIFIER : règles de sécurité incendie propres aux établissements recevant du public (ERP) pour un petit snack (a-verifier n° 35)]</span>
+**Ce que la fiche officielle demande aux petits commerces qui reçoivent du public (« 5e catégorie ») :**
+
+::: checklist
+- Des **consignes affichées bien en vue** : numéro des pompiers, adresse du centre de secours le plus proche, quoi faire tout de suite.
+- Un **système d'alarme** (tu choisis le matériel) que ton équipe sait reconnaître.
+- Un **téléphone** pour appeler les pompiers.
+- Une équipe **formée** à la conduite à tenir et **entraînée** à se servir de l'extincteur.
+- Un **registre de sécurité** : un cahier où tu notes les vérifications.
+:::
+
+Pour savoir ce qui s'applique à **ton** local (catégorie, vérifications, hotte, gaz), demande au **service urbanisme ou sécurité de ta mairie**.
 
 **5. Expliquer à ton salarié.** Le jour de son arrivée : où est la **trousse**, où est l'**extincteur** et comment il marche, où est la **couverture anti-feu**, comment **couper le gaz** et l'électricité, **par où sortir**, **qui appeler**. C'est la « conduite à tenir en cas d'accident ou de sinistre » que la loi te demande de lui apprendre.
 
@@ -109,4 +119,5 @@ Regarde l'étiquette de ton extincteur : date de la dernière vérification ? Pu
 - Formation à la sécurité : conduite à tenir en cas d'accident ou de sinistre (article R4141-3) : https://code.travail.gouv.fr/code-du-travail/r4141-3
 - Prévenir les risques de brûlures (friteuse, trousse adaptée) (ED 6490) — inrs.fr : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6490.pdf
 - Obligations d'affichage — code.travail.gouv.fr : https://code.travail.gouv.fr/fiche-service-public/quelles-sont-les-obligations-daffichage-dans-une-entreprise
+- Sécurité incendie d'un établissement recevant du public (fiche vérifiée le 30/04/2025, lue le 25/12/2026) — entreprendre.service-public.gouv.fr : https://entreprendre.service-public.gouv.fr/vosdroits/F31684
 :::

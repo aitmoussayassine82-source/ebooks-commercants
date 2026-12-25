@@ -4,7 +4,8 @@ Sources (voir 01-sources/sources-officielles.md) :
 - S13 / S28 : 10 h par jour max, 48 h sur une semaine, repos quotidien 11 h, pause 20 min dès 6 h
 - S14 : mineurs (16-18 ans) — repos quotidien 12 h, travail interdit entre 22 h et 6 h (sauf dérogations)
 - S26 : heures sup IDCC 1501 — 36e à 43e heure +25 %, dès la 44e +50 %
-- S23 : temps partiel — heures complémentaires max 1/10 du contrat (1/3 si accord)
+- S43 / S44 : convention 1501 — repos de 12 h si fin après 22 h (minuit en région parisienne), 2 jours de repos par semaine,
+  heures complémentaires : 33 % ou 20 % selon l'article de l'avenant n° 24, on alerte au-delà de 20 %
 - S29 : décompte des heures — enregistrer chaque jour, récapituler chaque semaine
 """
 import sys
@@ -52,12 +53,15 @@ def mode(wb):
             "• Maximum 10 heures de travail par jour (12 h seulement par dérogation ou accord).",
             "• Maximum 48 heures sur une semaine, et 44 heures en moyenne sur 12 semaines.",
             "• Pause de 20 minutes dès 6 heures de travail.",
-            "• Repos de 11 heures de suite entre deux journées (12 heures pour un salarié de 16 à 18 ans).",
-            "• Repos chaque semaine : 35 heures de suite (24 h + 11 h). Le fichier ne le vérifie pas : regarde-le toi-même.",
+            "• Repos de 11 heures de suite entre deux journées. 12 heures pour un salarié de 16 à 18 ans, ou si le salarié "
+            "finit après 22 h (après minuit à Paris et en région parisienne).",
+            "• Repos chaque semaine : 2 jours (convention restauration rapide). Le fichier ne le vérifie pas : regarde-le toi-même.",
+            "• Planning affiché au moins 10 jours avant le début de la semaine.",
             "• Moins de 18 ans : travail interdit entre 22 h et 6 h, sauf dérogations.",
             "• Restauration rapide (convention IDCC 1501) : heures sup de la 36e à la 43e heure à +25 %, "
             "dès la 44e à +50 % (ou en repos : 1 h 15 et 1 h 30).",
-            "• Temps partiel : heures complémentaires limitées à 1/10 des heures du contrat (1/3 si un accord le prévoit).",
+            "• Temps partiel : heures complémentaires seulement si le contrat le prévoit. Par prudence, pas plus de 20 % "
+            "des heures du contrat, et jamais jusqu'à 35 h.",
             "• Si tes salariés n'ont pas tous le même horaire affiché, tu dois noter chaque jour leurs heures "
             "et faire le total chaque semaine. Ce fichier sert à ça.",
             ("Une semaine à cheval sur deux mois, des heures de nuit, un accord d'entreprise : vérifie avec ton comptable "
@@ -66,6 +70,7 @@ def mode(wb):
     ], [
         ("Temps de travail (Code du travail numérique)", "https://code.travail.gouv.fr/themes/temps-de-travail"),
         ("Repos quotidien du salarié (Code du travail numérique)", "https://code.travail.gouv.fr/fiche-service-public/repos-quotidien-du-salarie"),
+        ("Convention restauration rapide (IDCC 1501), Légifrance", "https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635596"),
         ("Restauration rapide (IDCC 1501) : heures supplémentaires", "https://code.travail.gouv.fr/contribution/1501-heures-supplementaires"),
         ("Temps partiel dans le secteur privé (Code du travail numérique)", "https://code.travail.gouv.fr/fiche-service-public/temps-partiel-dun-salarie-dans-le-secteur-prive"),
         ("Décompte des heures, article D3171-8", "https://code.travail.gouv.fr/code-du-travail/d3171-8"),
@@ -139,7 +144,6 @@ def feuille_semaine(wb, n, exemple=False):
         ecrire(ws, f"G{s}", "- 18 ans :", 9, True, BLANC, VERT, "right")
         ecrire(ws, f"H{s}", f'=IF({sal}!E{7 + k}="","Non",{sal}!E{7 + k})', 9, True, BLANC, VERT, "center")
         ecrire(ws, f"I{s}", "", fond_c=VERT)
-        lim = f'IF($H${s}="Oui",12,11)'
         for j in range(7):
             r = s + 1 + j
             ecrire(ws, f"A{r}", f'=IF($C$3="","{JOURS[j]}",$C$3+{j})', 10, bord=True, fmt="[$-40C]dddd dd/mm")
@@ -162,6 +166,9 @@ def feuille_semaine(wb, n, exemple=False):
                 kprev = '""'
             ecrire(ws, f"H{r}", f'=IF(J{r}="","",IF({kprev}="","",ROUND((J{r}-{kprev})*24,2)))',
                    10, align="center", bord=True, fmt="0.0")
+            # shortcut: 12 h dès une fin après 22 h partout (en région parisienne la règle ne joue qu'après minuit)
+            fin_veille = f'MOD(ROUND(N({kprev})*1440,0),1440)' if kprev != '""' else "720"
+            lim = f'IF(OR($H${s}="Oui",{fin_veille}>1320,{fin_veille}<420),12,11)'
             seg = f'MAX(MOD(C{r}-B{r},1),IF(OR(D{r}="",E{r}=""),0,MOD(E{r}-D{r},1)))*24'
             nuit = (f'AND($H${s}="Oui",OR(B{r}<TIME(6,0,0),C{r}>TIME(22,0,0),C{r}<B{r},'
                     f'AND(D{r}<>"",OR(D{r}<TIME(6,0,0),E{r}>TIME(22,0,0),AND(E{r}<>"",E{r}<D{r})))))')
@@ -185,8 +192,8 @@ def feuille_semaine(wb, n, exemple=False):
         ecrire(ws, f"E{u}", "H. complémentaires :", 9, True, align="right")
         ecrire(ws, f"G{u}", f'=IF(D{s}="Temps partiel",MAX(0,MIN(G{t},35)-N(F{s})),0)', 10, True, align="center",
                bord=True, fmt="0.00")
-        ecrire(ws, f"I{u}", f'=IF(AND(D{s}="Temps partiel",N(F{s})>0,G{u}>N(F{s})/10),'
-                            f'"⚠ Plus de 1/10 des heures du contrat (sauf accord qui permet 1/3)","")', 9, True, wrap=True)
+        ecrire(ws, f"I{u}", f'=IF(AND(D{s}="Temps partiel",N(F{s})>0,G{u}>N(F{s})/5),'
+                            f'"⚠ Plus de 20 % des heures du contrat : demande à ton comptable","")', 9, True, wrap=True)
         ws.row_dimensions[s].height = 20
     fin_l = B1 + NB_SAL * BLOC
     regle_alerte(ws, f"I{B1}:I{fin_l}", f"I{B1}")
@@ -233,8 +240,8 @@ def feuille_mois(wb):
         for i in range(NB_SEM):
             n, u = i + 1, s + 9
             ecrire(ws, f"{chr(ord('D') + i)}{r}",
-                   f"=IF(OR(B{r}=\"\",'Semaine {n}'!G{s + 8}=0),\"\",TEXT('Semaine {n}'!B{u},\"0.##\")&\" / \"&"
-                   f"TEXT('Semaine {n}'!D{u},\"0.##\")&\" / \"&TEXT('Semaine {n}'!G{u},\"0.##\"))",
+                   f"=IF(OR(B{r}=\"\",'Semaine {n}'!G{s + 8}=0),\"\",ROUND('Semaine {n}'!B{u},2)&\" / \"&"
+                   f"ROUND('Semaine {n}'!D{u},2)&\" / \"&ROUND('Semaine {n}'!G{u},2))",
                    10, align="center", bord=True)
         ws.row_dimensions[r].height = 22
     ecrire(ws, "B13", "Une semaine à cheval sur deux mois : demande à ton comptable dans quel mois payer ses heures sup.",

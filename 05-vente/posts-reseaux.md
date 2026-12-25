@@ -119,7 +119,7 @@ Tu embauches ton premier salarié ? Avant son premier jour, il y a **la DPAE** (
 ## Post 9 — Vendredi S3 — Les affichages obligatoires
 
 **Texte :**
-Dès que tu as un salarié, certaines infos doivent être **affichées** : inspection du travail, médecin du travail, numéros d'urgence, consignes incendie, horaires, interdiction de fumer et de vapoter, accès au document unique…
+Dès que tu as un salarié, certaines infos doivent être **affichées** : inspection du travail, médecin du travail, numéros d'urgence, consignes incendie, horaires, panneau « espace sans tabac » et interdiction de vapoter, accès au document unique…
 Tu les as ?
 
 **Visuel :** mur de snack illustré avec des petites affiches.

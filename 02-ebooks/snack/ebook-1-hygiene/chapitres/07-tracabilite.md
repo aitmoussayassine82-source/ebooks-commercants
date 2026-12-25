@@ -1,6 +1,6 @@
 <!-- Ebook 1 — Contrôle d'hygiène sans stress — Chapitre 7
      Règles utilisées (✅ dans 01-sources/sources-officielles.md) : H2, H3, H4, H13, H25, H27, H28.
-     Point ouvert : a-verifier #27 (origine des viandes autres que le bœuf).
+     Origine des viandes : H34 ✅ (décret 2002-1465, lu le 25/12/2026).
      Version 0.1 — 12/12/2026 — en attente de validation. -->
 
 # Chapitre 7 — La traçabilité des produits
@@ -64,7 +64,13 @@ Tu n'as **pas** à noter qui sont tes clients.
 
 ![Combien de temps garder tes papiers](../../images/duree-conservation.svg)
 
-**L'origine des viandes.** Le guide officiel te demande de garder une étiquette de chaque lot de viande et d'**afficher l'origine** de façon lisible pour tes clients (par exemple « Origine : France », ou « Né, élevé, abattu en… »). Mets cette affiche à jour dès que tu changes de fournisseur. C'est obligatoire pour le bœuf. Pour le porc, le mouton et la volaille <span class="a-verifier">[À VÉRIFIER : obligation toujours en vigueur]</span>.
+**L'origine des viandes.** Si on peut **manger sur place** chez toi (même si tu fais aussi de l'emporter ou de la livraison), tu dois **afficher l'origine** des viandes de **bœuf, porc, mouton et volaille** que tu sers. C'est un décret, toujours en vigueur le 25/12/2026.
+
+- Tout s'est passé dans le même pays : « **Origine : (nom du pays)** ».
+- Sinon, pour le bœuf : « **Né et élevé : (pays) et abattu : (pays)** ».
+- Sinon, pour le porc, le mouton et la volaille : « **Élevé : (pays) et abattu : (pays)** ».
+
+L'affichage doit être **lisible et visible** : sur une affiche, la carte ou le menu. Ne rien indiquer est puni d'une amende de 5e classe. Garde une étiquette de chaque lot de viande, et mets ton affiche à jour dès que tu changes de fournisseur.
 
 **Exemple.** Le mardi, Karim reçoit ses steaks hachés. Il vérifie la température, les dates, puis range le carton au froid. Il découpe l'étiquette et la colle dans son cahier, à la date du jour. Il agrafe le bon de livraison dans son classeur. Deux minutes, c'est fait.
 
@@ -123,4 +129,5 @@ Prends un classeur et un cahier. Écris sur la première page la liste de tes fo
 - Règles d'hygiène dans un restaurant — entreprendre.service-public.gouv.fr (page vérifiée le 12/03/2024) : https://entreprendre.service-public.gouv.fr/vosdroits/F32189
 - Règlement (CE) n° 178/2002, articles 18 (traçabilité) et 19 (retrait et information), cités par le guide officiel.
 - Résultats des contrôles (Alim'confiance) — entreprendre.service-public.gouv.fr (page vérifiée le 22/08/2025) : https://entreprendre.service-public.gouv.fr/vosdroits/F34201
+- Origine des viandes : décret n° 2002-1465 (lu le 25/12/2026) — Légifrance : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000411003/
 :::

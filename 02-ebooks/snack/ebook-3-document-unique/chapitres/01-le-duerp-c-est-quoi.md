@@ -58,7 +58,7 @@ Le document unique n'est pas « un papier de plus ». C'est le moment où tu **r
 
 **6. Qui peut le consulter ?** Tes salariés et anciens salariés, le service de santé au travail, l'inspection du travail, la Carsat, entre autres. Tu dois **afficher** où et comment le consulter (ebook 2, chapitre 6).
 
-<span class="a-verifier">[À VÉRIFIER : date à partir de laquelle les petites entreprises devront déposer leur document unique sur un portail numérique (a-verifier n° 23)]</span>
+**Et le dépôt en ligne ?** Le Code du travail prévoit que le document unique soit un jour **déposé sur un portail numérique**, même pour les petites entreprises (article L4121-3-1). Mais la fiche officielle sur le document unique, lue le 25/12/2026, **ne parle d'aucun portail**, et nous n'avons trouvé aucune page officielle pour faire ce dépôt. En attendant : garde toutes tes versions, **sur papier ou en fichier**, et envoie chaque mise à jour à ton **service de santé au travail** (c'est obligatoire).
 
 **L'outil officiel gratuit.** L'INRS et l'Assurance Maladie proposent **OiRA « Restauration rapide »** : un outil en ligne qui te pose des questions sur ton snack et t'aide à faire ton document unique et ton plan d'actions.
 
@@ -108,4 +108,5 @@ Prends une feuille. Dessine le plan de ton snack : cuisine, comptoir, salle, plo
 - Mise à jour (article R4121-2 du Code du travail) : https://code.travail.gouv.fr/code-du-travail/r4121-2
 - Conservation 40 ans et consultation (article R4121-4 du Code du travail) : https://code.travail.gouv.fr/code-du-travail/r4121-4
 - Restauration rapide : évaluez les risques (outil OiRA) — inrs.fr : https://www.inrs.fr/metiers/commerce-service/restauration-rapide/restauration-rapide-evaluer.html
+- Conservation, portail et envoi au service de santé au travail : article L4121-3-1 du Code du travail (lu le 25/12/2026) : https://code.travail.gouv.fr/code-du-travail/l4121-3-1
 :::

@@ -89,7 +89,7 @@ def feuille_feries(wb):
     for i in range(40):
         r = 6 + i
         case_a_remplir(ws[f"B{r}"], "dd/mm/yyyy"); case_a_remplir(ws[f"C{r}"], align="left")
-        ecrire(ws, f"D{r}", f'=IF(B{r}="","",TEXT(B{r},"[$-40C]dddd"))', 10, align="center", bord=True)
+        ecrire(ws, f"D{r}", f'=IF(B{r}="","",CHOOSE(WEEKDAY(B{r},2),"lundi","mardi","mercredi","jeudi","vendredi","samedi","dimanche"))', 10, align="center", bord=True)
         if i < len(FERIES):
             ws[f"B{r}"].value, ws[f"C{r}"].value = FERIES[i]
     mise_en_page(ws, paysage=False)
@@ -105,12 +105,12 @@ def feuille_compteurs(wb, exemple=False):
     for c in ("D3:E3", "D4:E4", "D5:E5"):
         ws.merge_cells(c)
     case_a_remplir(ws["D3"], "dd/mm/yyyy"); ws["D3"].value = date(2026, 6, 1)
-    ecrire(ws, "F3", '=IF(D3="","","→ fin le "&TEXT(EDATE(D3,12)-1,"dd/mm/yyyy"))', 10)
+    ecrire(ws, "F3", f'=IF(D3="","","→ fin le "&{date_texte("EDATE(D3,12)-1")})', 10)
     ecrire(ws, "A4", "Calcul à la date du :", 10, True)
     ecrire(ws, "D4", date(2027, 3, 1) if exemple else "=TODAY()", 10, True, fmt="dd/mm/yyyy", align="center")
     ecrire(ws, "A5", "Début de la période de prise :", 10, True)
     case_a_remplir(ws["D5"], "dd/mm/yyyy"); ws["D5"].value = date(2027, 5, 1)
-    ecrire(ws, "F5", '=IF(D5="","","→ à communiquer à tes salariés au plus tard le "&TEXT(EDATE(D5,-2),"dd/mm/yyyy"))', 10, True)
+    ecrire(ws, "F5", f'=IF(D5="","","→ à communiquer à tes salariés au plus tard le "&{date_texte("EDATE(D5,-2)")})', 10, True)
     cols = [("A", "Salarié", 24), ("B", "Date d'entrée", 12), ("C", "Restant de l'an passé (jours)", 11),
             ("D", "Mois comptés", 9), ("E", "Jours gagnés", 9), ("F", "Correction (+/−)", 10),
             ("G", "Fractionnement accordé", 11), ("H", "Jours pris", 9), ("I", "Jours restants", 10),

@@ -30,7 +30,7 @@ Tu tiens un **snack** : burgers, sandwichs, tacos, kebabs, pizzas, sur place ou 
 - **Lis un chapitre à la fois.** Chacun se lit en 5 à 10 minutes.
 - Chaque chapitre commence par **« Ce qui peut t'arriver »** : une scène inventée, mais des conséquences réelles et sourcées.
 - **Coche les check-lists** au fur et à mesure.
-- **Ouvre le fichier Excel** indiqué dans « Le fichier qui t'aide ». Chaque fichier a 3 onglets : « Mode d'emploi », « À remplir », « Exemple rempli ».
+- **Ouvre le fichier Excel** indiqué dans « Le fichier qui t'aide ». Commence par l'onglet « Mode d'emploi », regarde l'exemple, puis remplis les onglets à ton nom.
 - **Les sources officielles** sont en bas de chaque chapitre, avec la date à laquelle elles ont été vérifiées.
 - Ce qui n'est **pas encore confirmé** par une source officielle est surligné **[À VÉRIFIER]**.
 

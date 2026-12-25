@@ -25,8 +25,8 @@
     <text x="240" y="221">Premiers soins</text>
     <rect x="45" y="200" width="165" height="60" fill="#ffffff" stroke="#d9d6cf"/>
     <circle cx="127" cy="200" r="5" fill="#b4461f"/>
-    <text x="55" y="223" font-weight="700" fill="#17171a">Interdiction de</text>
-    <text x="55" y="241" font-weight="700" fill="#17171a">fumer et de vapoter</text>
+    <text x="55" y="223" font-weight="700" fill="#17171a">Espace sans tabac</text>
+    <text x="55" y="241" font-weight="700" fill="#17171a">Vapotage interdit</text>
     <rect x="45" y="275" width="165" height="60" fill="#ffffff" stroke="#d9d6cf"/>
     <circle cx="127" cy="275" r="5" fill="#b4461f"/>
     <text x="55" y="298" font-weight="700" fill="#17171a">Document unique</text>

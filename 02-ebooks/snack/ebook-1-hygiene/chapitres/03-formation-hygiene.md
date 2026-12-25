@@ -70,7 +70,7 @@ Il a aussi inscrit Inès, sa cheffe d'équipe. Ce n'est pas obligatoire, mais si
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, onglet « À remplir ». Note qui est formé, la date de la formation et l'organisme. Une alerte s'affiche si plus personne de formé ne travaille dans ton snack.</div>
+<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, onglet « Formation hygiène ». Note qui est formé, la date de la formation et l'organisme. Une alerte s'affiche si plus personne de formé ne travaille dans ton snack.</div>
 
 ## Les erreurs fréquentes
 

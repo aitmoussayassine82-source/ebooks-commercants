@@ -1,6 +1,6 @@
 <!-- Ebook 1 — Contrôle d'hygiène sans stress — Chapitre 12
      Règles utilisées (✅ dans 01-sources/sources-officielles.md) : H3, H4, H22, H25, H32.
-     Point ouvert : a-verifier #28 (contester, recours, fin d'une fermeture).
+     Observations, recours, fin d'une fermeture : H36 ✅ (L233-1, F2474, F2478, lus le 25/12/2026).
      Version 0.1 — 14/12/2026 — en attente de validation. -->
 
 # Chapitre 12 — Que faire après un contrôle défavorable
@@ -70,7 +70,14 @@ Et **écrire** ce que tu as fait, c'est ta preuve. Au contrôle suivant, c'est e
 > *Exemple inventé, à adapter à ton courrier.*
 :::
 
-**Et si tu n'es pas d'accord ?** Tu peux te demander si tu as le droit de faire des remarques ou de contester la décision, et comment. <span class="a-verifier">[À VÉRIFIER : droit de faire des observations, recours possibles et délais]</span> Nous n'avons pas encore trouvé de source officielle claire sur ce point. En attendant, rapproche-toi de ta **CCI** ou d'un **professionnel du droit**, et surtout : **corrige quand même**, sans attendre.
+**Et si tu n'es pas d'accord ?** Tu as des droits :
+
+- **Faire des observations.** Quand tu reçois une mise en demeure, tu es invité à présenter tes remarques, **par écrit ou à l'oral**, dans le délai indiqué. Tu peux te faire aider ou représenter.
+- **Contester la décision.** Tu as **2 mois** (en métropole) pour écrire à l'administration qui a pris la décision (c'est le « recours gracieux »), ou pour saisir le **tribunal administratif**. Un recours gracieux envoyé à temps fait repartir le délai pour aller au tribunal.
+
+Les voies et délais sont en principe écrits sur la décision : lis-la jusqu'au bout. Pour un vrai désaccord, fais-toi aider par un **professionnel du droit**. Et surtout : **corrige quand même**, sans attendre.
+
+**Combien de temps dure une fermeture ?** Jusqu'à ce que les mesures demandées soient **réalisées**. L'administration peut aussi t'obliger à **afficher la décision**, visible de l'extérieur. Et si tu ne corriges pas dans le délai, elle peut te faire **bloquer une somme d'argent** égale au coût des travaux, ou les **faire faire à tes frais**.
 
 **Et ton résultat sur Alim'confiance ?** Il reste visible pendant **1 an** à partir du contrôle. Tu n'es **pas obligé** d'afficher l'affichette en vitrine. Le meilleur moyen de tourner la page, c'est que le **prochain contrôle** se passe bien.
 
@@ -92,7 +99,7 @@ Et **écrire** ce que tu as fait, c'est ta preuve. Au contrôle suivant, c'est e
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, onglet <strong>« Historique des contrôles »</strong> : date, niveau, remarques du contrôleur, ce que tu as fait, et une case « corrigé ». Tu vois d'un coup d'œil ce qui reste à faire avant la date limite.</div>
+<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, onglet <strong>« Contrôles »</strong> : date, niveau, remarques du contrôleur, ce que tu as fait, et une case « corrigé ». Tu vois d'un coup d'œil ce qui reste à faire avant la date limite.</div>
 
 ## Les erreurs fréquentes
 
@@ -123,4 +130,7 @@ Tu as un courrier de contrôle ? Prends une feuille, trace 4 colonnes : « Probl
 - Résultats des contrôles (Alim'confiance) — entreprendre.service-public.gouv.fr (page vérifiée le 22/08/2025) : https://entreprendre.service-public.gouv.fr/vosdroits/F34201
 - Règles d'hygiène dans un restaurant (sanctions) — entreprendre.service-public.gouv.fr (page vérifiée le 12/03/2024) : https://entreprendre.service-public.gouv.fr/vosdroits/F32189
 - Guide de bonnes pratiques d'hygiène de la restauration rapide (2024), validé officiellement, p. 84 et 239 à 241 (gestion des non-conformités) — ministère de l'Agriculture : https://agriculture.gouv.fr/telecharger/144282
+- Mise en demeure, observations, fermeture : article L233-1 du code rural (lu le 25/12/2026) — Légifrance : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000006167989/
+- Recours gracieux et délais — service-public.gouv.fr : https://www.service-public.gouv.fr/particuliers/vosdroits/F2474
+- Saisir le juge administratif — service-public.gouv.fr : https://www.service-public.gouv.fr/particuliers/vosdroits/F2478
 :::

@@ -1,6 +1,6 @@
 <!-- Ebook 1 — Contrôle d'hygiène sans stress — Chapitre 9
      Règles utilisées (✅ dans 01-sources/sources-officielles.md) : H3, H4, H14, H15, H16, H30.
-     Point ouvert : a-verifier #17 (vente à emporter, à confirmer sur Légifrance R412-14).
+     Vente à emporter : H35 ✅ (R412-12 à R412-16, lus le 25/12/2026).
      Version 0.1 — 13/12/2026 — en attente de validation. -->
 
 # Chapitre 9 — Les allergènes : affichage et information du client
@@ -61,7 +61,7 @@ L'allergène peut aussi arriver **par accident** : un couteau qui a coupé du fr
 - une **mention sur le menu**, à côté de chaque plat ;
 - un **classeur** ou un tableau, disponible sans avoir à le demander, avec une affiche qui dit où il est.
 
-**Et la vente à emporter ?** D'après service-public, l'obligation d'afficher « ne s'applique pas à la restauration à emporter, mais uniquement pour les repas proposés à consommer sur place » <span class="a-verifier">[À VÉRIFIER : texte de loi R412-14]</span>. Mais dans un snack, les mêmes clients mangent sur place **et** emportent. **Notre conseil** : un seul affichage, valable pour tout le monde.
+**Et la vente à emporter ?** Elle a **sa propre règle**. L'affichage général (article R412-14) vise les repas **mangés sur place** : c'est ce que rappelle service-public. Mais pour un produit vendu **sans emballage**, **emballé à la demande du client** ou **emballé d'avance pour être vendu tout de suite**, l'information doit être **sur le produit ou juste à côté**, sans doute possible sur le produit concerné (article R412-13). Dans un snack, les mêmes clients mangent sur place **et** emportent. **Notre conseil** : une étiquette ou une ligne par produit au comptoir, et la fiche complète affichée pour tout le monde.
 
 **Les commandes en ligne et les plateformes de livraison.** Le guide officiel prévoit que le client soit informé **avant la fin de l'achat**, sur le support de vente. Remplis les allergènes dans ta fiche sur la plateforme, plat par plat.
 
@@ -122,4 +122,5 @@ Prends ta sauce la plus vendue. Lis son étiquette. Les allergènes y sont mis e
 - Guide de bonnes pratiques d'hygiène de la restauration rapide (2024), validé officiellement, p. 100-101 (dangers allergènes) et p. 236 (information du client) — ministère de l'Agriculture : https://agriculture.gouv.fr/telecharger/144282
 - Règlement (UE) n° 1169/2011 (« INCO »), annexe II ; code de la consommation, art. R412-12 à R412-16.
 - Résultats des contrôles (Alim'confiance) — entreprendre.service-public.gouv.fr (page vérifiée le 22/08/2025) : https://entreprendre.service-public.gouv.fr/vosdroits/F34201
+- Code de la consommation, articles R412-12 à R412-16 (lu le 25/12/2026) — Légifrance : https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032807842/
 :::

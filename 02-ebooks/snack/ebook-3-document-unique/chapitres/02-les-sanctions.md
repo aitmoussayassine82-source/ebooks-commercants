@@ -1,6 +1,6 @@
 <!-- Ebook 3 — Document unique et ergonomie — Chapitre 2
      Règles utilisées (✅) : D5, D6 (montant), R4741-1 relu le 14/12/2026.
-     À vérifier : date d'entrée en vigueur de l'amende administrative (n° 34).
+     Amende administrative en vigueur depuis le 27/06/2026 : D22 ✅ (L8115-1).
      Version 0.1 — 14/12/2026 — en attente de validation. -->
 
 # Chapitre 2 — Ce que tu risques sans document unique
@@ -37,14 +37,14 @@ L'amende, ce n'est pas le plus grave. Le vrai coût, c'est **l'accident** : un s
 | Pas de document unique, ou pas mis à jour (sanction pénale) | Amende de **5e classe** : jusqu'à **1 500 €** (personne physique), **7 500 €** (société) |
 | Récidive (sanction pénale) | **3 000 €** (personne physique), **15 000 €** (société) |
 | Pas de document unique (sanction administrative, loi du 25/06/2026) | **Avertissement**, ou amende jusqu'à **4 000 € par salarié** concerné |
-| Récidive (sanction administrative) | Montant **doublé** |
+| Récidive (sanction administrative) | Jusqu'à **8 000 €** par salarié dans les **2 ans** après une amende ; **6 000 €** dans l'**année** après un avertissement |
 :::
 
 **Exemple de calcul.** Tu as **2 salariés** et aucun document unique. L'amende administrative peut aller jusqu'à 4 000 € × 2 = **8 000 €**. C'est un maximum : l'inspection du travail peut choisir un avertissement ou une amende plus faible.
 
-D'après l'INRS, l'amende administrative vise l'**absence totale** de document unique, pas un document incomplet. Mais un document vide ou copié n'aide pas ton salarié, et ne te protège pas le jour d'un accident.
+L'amende administrative vise l'**absence** du document unique, pas un document incomplet. C'est écrit dans le Code du travail (article L8115-1). Mais un document vide ou copié n'aide pas ton salarié, et ne te protège pas le jour d'un accident.
 
-<span class="a-verifier">[À VÉRIFIER : date d'entrée en vigueur de l'amende administrative de la loi du 25 juin 2026 (a-verifier n° 34)]</span>
+**Depuis quand ?** Cette amende administrative est **en vigueur depuis le 27 juin 2026**. Elle ne s'ajoute pas à des poursuites pénales : c'est l'un ou l'autre.
 
 **Exemple.** Karim a mis 1 heure à faire son document unique avec l'outil officiel, et 15 minutes à le relire après l'achat de sa nouvelle friteuse. Le jour où l'inspection est passée, il l'a sorti du classeur en 30 secondes.
 
@@ -88,4 +88,5 @@ Ouvre ton agenda et bloque **1 heure** cette semaine : « Faire mon document uni
 - DUERP : des sanctions renforcées (actualité A18908, publiée le 26/06/2026, mise à jour le 03/08/2026) — entreprendre.service-public.gouv.fr : https://entreprendre.service-public.gouv.fr/actualites/A18908
 - Sanction pénale (article R4741-1 du Code du travail) : https://code.travail.gouv.fr/code-du-travail/r4741-1
 - INRS, actualité juridique de juin 2026 : https://www.inrs.fr/dam/inrs/actualitesJuridiques/2026/AJ-Juin-2026.pdf
+- Avertissement et amende administrative : article L8115-1 du Code du travail, version du 27/06/2026 (lu le 25/12/2026) : https://code.travail.gouv.fr/code-du-travail/l8115-1
 :::

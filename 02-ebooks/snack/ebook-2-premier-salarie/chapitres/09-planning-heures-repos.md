@@ -1,6 +1,6 @@
 <!-- Ebook 2 — Ton premier salarié sans galère — Chapitre 9
      Règles utilisées (✅) : S23, S26, S28, S29, S30, S35 ; fiche 1501 « Travail le dimanche » et fiche « Travail de nuit » relues le 14/12/2026.
-     À vérifier : délai de remise du planning (n° 12) ; règles 1501 travail de nuit et jours fériés (n° 21).
+     Planning, repos, temps partiel, nuit, fériés, mineurs : S43 à S45, S47, S48 ✅ (convention 1501 lue sur Légifrance le 25/12/2026).
      Version 0.1 — 14/12/2026 — en attente de validation. -->
 
 # Chapitre 9 — Planning, heures sup et repos
@@ -23,7 +23,7 @@ Six mois plus tard, il part fâché. Il ressort ses messages et ses photos du pl
 ## La règle en 3 phrases
 
 1. Les **heures sup** commencent à la **36e heure** de la semaine et sont **majorées** : +25 %, puis +50 % dès la 44e heure (convention restauration rapide).
-2. Il y a des **limites** à ne jamais dépasser : 10 h par jour, 48 h sur une semaine, une **pause de 20 min** dès 6 h de travail, **11 h** de repos entre deux journées, **35 h** de repos d'affilée par semaine.
+2. Il y a des **limites** à ne jamais dépasser : 10 h par jour, 48 h sur une semaine, une **pause de 20 min** dès 6 h de travail, **11 h** de repos entre deux journées (**12 h** s'il finit tard), et **2 jours de repos** par semaine (ta convention).
 3. Si tes salariés n'ont pas tous le même horaire affiché, tu dois **noter chaque jour** leurs heures et faire un **total chaque semaine**.
 
 ## Pourquoi c'est important
@@ -47,10 +47,11 @@ Plafond : **220 heures sup par an** et par salarié (le « contingent »).
 
 **2. Pour un temps partiel**, on ne parle pas d'heures sup mais d'**heures complémentaires** :
 
-- au maximum **1/10** de la durée prévue au contrat (1/3 si un accord le permet) ;
-- majorées d'au moins **10 %** ; **25 %** au-delà de 1/10 si rien d'autre n'est prévu.
+- possibles seulement si le **contrat le prévoit**, et annoncées au moins **3 jours avant** ;
+- payées **+10 %** jusqu'à 1/10 de la durée du contrat, puis **+25 %** au-delà ;
+- elles ne doivent **jamais** amener le salarié à 35 heures.
 
-<span class="a-verifier">[À VÉRIFIER : règles propres à la convention restauration rapide pour le temps partiel (a-verifier n° 29)]</span>
+Pour le maximum, le texte de la convention n'est pas simple : il parle de **33 %** de la durée du contrat à un endroit, et de **20 %** à un autre. Le plus prudent : **ne dépasse pas 20 %** sans l'avis de ton comptable. Les règles sur les coupures sont au chapitre 1.
 
 **3. Les limites à respecter :**
 
@@ -61,36 +62,53 @@ Plafond : **220 heures sup par an** et par salarié (le « contingent »).
 | Durée sur une semaine | **48 h** maximum |
 | Moyenne sur 12 semaines | **44 h** maximum |
 | Pause | **20 min** dès **6 h** de travail |
-| Repos entre deux journées | **11 h** de suite |
-| Repos par semaine | **35 h** de suite (24 h + 11 h) |
-| Moins de 18 ans | **36 h** de repos de suite par semaine, pas de travail de nuit |
+| Repos entre deux journées | **11 h** de suite ; **12 h** si le salarié finit après 22 h (après minuit à Paris et en région parisienne) |
+| Repos par semaine | **2 jours** |
 :::
 
-Pour un salarié de **moins de 18 ans**, d'autres limites de durée s'appliquent. <span class="a-verifier">[À VÉRIFIER : durées maximales et pauses des moins de 18 ans (a-verifier n° 33)]</span>
+**Les 2 jours de repos.** Si ton snack est ouvert **7 jours sur 7**, ils sont **de suite**, sauf si vous êtes d'accord tous les deux pour faire autrement. Si tu fermes **1 jour par semaine**, tu peux donner 2 journées séparées, ou 1 journée et 2 demi-journées. Un salarié à **temps complet** a aussi au moins **8 week-ends** de repos par an, en plus de ses congés.
 
-**4. Le planning.** Remets un **planning écrit** à ton salarié, à l'avance, et garde-le. Pour un temps partiel, son contrat dit comment ses horaires lui sont communiqués (chapitre 4).
+::: garder-ensemble
+| Salarié de 16 ou 17 ans | Limite |
+|--------------------------------|---------------------------------------|
+| Durée | **8 h** par jour, **35 h** par semaine |
+| Pause | **30 min** de suite, après **4 h 30** de travail au plus |
+| Repos entre deux journées | **12 h** de suite |
+| Repos par semaine | **2 jours de suite** |
+| Nuit | Pas de travail entre **22 h et 6 h** (jusqu'à 23 h 30 en restauration, seulement avec l'autorisation de l'inspection du travail) |
+:::
 
-<span class="a-verifier">[À VÉRIFIER : délai minimum de remise et de modification du planning dans la convention restauration rapide (a-verifier n° 12)]</span>
+**4. Le planning.** Ta convention fixe des délais précis :
+
+- tu **affiches** le planning de la semaine au moins **10 jours** avant son début, avec l'heure de début et de fin de chacun ;
+- ensuite, tu ne peux le changer qu'**avec l'accord du salarié**, au plus tard **3 jours** avant le début de la semaine ;
+- pour un temps partiel, si ses **jours de repos** changent d'une semaine à l'autre, tu les affiches **6 semaines** avant.
+
+Garde chaque planning. C'est ta preuve.
 
 **5. Le relevé des heures.** Si tes salariés n'ont pas tous le même horaire collectif affiché, tu notes **chaque jour** l'heure d'arrivée et de départ (ou le nombre d'heures), et tu fais **le total chaque semaine**.
 
-**6. Le soir et la nuit.** Sans accord collectif, le travail **entre 21 h et 6 h** est du travail de nuit. Ton salarié devient **« travailleur de nuit »** s'il travaille au moins **2 fois par semaine au moins 3 heures** dans cette plage, ou **270 heures** sur 12 mois. Dans ce cas : visite médicale **avant** de commencer (chapitre 7), **8 h** de nuit maximum par jour, et des contreparties en **repos** obligatoires. Un salarié de **moins de 18 ans** ne travaille **pas la nuit**.
+**6. Le soir et la nuit.** Dans ta convention, le travail **entre 22 h et 7 h** est du travail de nuit.
 
-<span class="a-verifier">[À VÉRIFIER : définition du travail de nuit et contreparties prévues par la convention restauration rapide ; règles des jours fériés (a-verifier n° 21)]</span>
+- **Pour tous les salariés** (niveaux I à IV) : **+10 %** pour les heures entre **minuit et 2 h**, **+30 %** entre **2 h et 6 h**.
+- **Après 22 h, sans transport en commun** : tu rembourses le **taxi ou le VTC**, sur justificatif, jusqu'à **22 €** par course (**23 €** en Île-de-France).
+- Ton salarié devient **« travailleur de nuit »** s'il fait au moins **2 fois par semaine au moins 3 heures** dans cette plage, ou **360 heures** sur 12 mois. Dans ce cas : visite médicale **avant** de commencer (chapitre 7), **10 h** par jour maximum, **40 h** par semaine en moyenne sur 12 semaines, et **2 %** de repos en plus par heure de nuit.
 
-**7. Le dimanche.** Les restaurants ont une **dérogation permanente** : ton salarié peut travailler le dimanche. Il garde ses **35 h de repos** d'affilée un autre jour. Un salarié **mineur** qui a travaillé le dimanche a droit à **2 jours de repos de suite**.
+**Les jours fériés.** Après **8 mois** dans ton snack, ton salarié a droit aux jours fériés légaux : tu choisis de les **payer** ou de les **compenser en temps**. Le **1er mai** a sa propre règle, dans le Code du travail : demande à ton comptable avant de faire travailler quelqu'un ce jour-là.
 
-**Exemple.** Karim affiche le planning de la semaine suivante chaque jeudi. Sa salariée note ses heures d'arrivée et de départ sur une feuille près de la caisse, et ils la signent tous les deux le dimanche soir. En fin de mois, Karim reporte le total dans son fichier : les 3 heures sup du mois apparaissent sur la fiche de paie, majorées de 25 %.
+**7. Le dimanche.** Les restaurants ont une **dérogation permanente** : ton salarié peut travailler le dimanche. Il garde ses **2 jours de repos** à d'autres moments de la semaine. Un salarié **mineur** qui a travaillé le dimanche a droit à **2 jours de repos de suite**.
+
+**Exemple.** Chaque jeudi, Karim affiche le planning de la semaine qui commence **11 jours plus tard**. Sa salariée note ses heures d'arrivée et de départ sur une feuille près de la caisse, et ils la signent tous les deux le dimanche soir. En fin de mois, Karim reporte le total dans son fichier : les 3 heures sup du mois apparaissent sur la fiche de paie, majorées de 25 %.
 
 > *Karim est un exemple inventé pour illustrer ce guide.*
 
 ## Ce que tu dois faire
 
 ::: checklist
-- Faire un **planning écrit** et le donner **à l'avance**.
+- Afficher un **planning écrit** au moins **10 jours** avant la semaine.
 - Noter **chaque jour** les heures réelles (arrivée, départ, pauses).
 - Faire le **total chaque semaine** et le faire signer.
-- Vérifier les **limites** : 10 h par jour, 48 h par semaine, 11 h de repos, 35 h de repos par semaine, pause de 20 min.
+- Vérifier les **limites** : 10 h par jour, 48 h par semaine, 11 h ou 12 h de repos entre deux journées, 2 jours de repos par semaine, pause de 20 min.
 - Payer les **heures sup** (+25 %, +50 %) ou les remplacer par du **repos** équivalent.
 - Vérifier si ton salarié du soir est **travailleur de nuit**.
 - Garder plannings et relevés **avec les fiches de paie**.
@@ -105,8 +123,9 @@ Pour un salarié de **moins de 18 ans**, d'autres limites de durée s'appliquent
 - **« Je te les paierai en liquide »** : c'est du travail dissimulé.
 - **Ne pas noter** les heures du rush ou les dépannages.
 - **Oublier la pause** de 20 minutes quand le service dure.
-- **Fermer à 23 h et rouvrir à 9 h** avec le même salarié : il n'a que 10 h de repos.
-- **Faire travailler un mineur** la nuit, ou sans ses 36 h de repos par semaine.
+- **Fermer à 23 h et rouvrir à 9 h** avec le même salarié : il n'a que 10 h de repos, il lui en faut 11 ou 12.
+- **Changer le planning la veille** sans l'accord du salarié.
+- **Faire travailler un mineur** la nuit, ou sans ses 2 jours de repos de suite.
 
 ::: {.encadre .controleur}
 **🔍 Ce que regarde le contrôleur**
@@ -131,4 +150,7 @@ Imprime une feuille avec 7 lignes (lundi à dimanche) et 3 colonnes : arrivée, 
 - Décompte des heures (articles D3171-8 et L3171-2 du Code du travail) : https://code.travail.gouv.fr/code-du-travail/d3171-8
 - Travail de nuit du salarié du secteur privé — code.travail.gouv.fr : https://code.travail.gouv.fr/fiche-service-public/travail-de-nuit-du-salarie-du-secteur-prive
 - Travail le dimanche d'un salarié du secteur privé — code.travail.gouv.fr : https://code.travail.gouv.fr/fiche-service-public/travail-le-dimanche-dun-salarie-du-secteur-prive
+- Convention restauration rapide (IDCC 1501), articles 29 à 40 : planning, repos, nuit, jours fériés (lu le 25/12/2026) — Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635596
+- Temps partiel : avenant n° 24 à la convention 1501 (lu le 25/12/2026) — Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000005672319?idConteneur=KALICONT000005635596
+- Temps de travail des jeunes de moins de 18 ans — code.travail.gouv.fr (ministère du Travail) : https://code.travail.gouv.fr/fiche-ministere-travail/le-temps-de-travail-des-jeunes-de-moins-de-18-ans
 :::

@@ -1,6 +1,6 @@
 <!-- Ebook 2 — Ton premier salarié sans galère — Chapitre 8
      Règles utilisées (✅) : S11 (fiche F33754 relue le 14/12/2026).
-     À vérifier : accord de branche 1501 sur la complémentaire santé ; sanction en l'absence de mutuelle.
+     Accord de branche 1501 : S46 ✅ (25/12/2026). Aucun montant d'amende officiel trouvé : on n'en cite pas.
      Version 0.1 — 14/12/2026 — en attente de validation. -->
 
 # Chapitre 8 — La mutuelle d'entreprise
@@ -17,7 +17,6 @@ Il a raison. Et tu n'avais rien mis en place.
 
 - de ne **pas être en règle** dès le premier jour de ton salarié ;
 - de devoir **régulariser** en urgence, avec un salarié mécontent.
-- <span class="a-verifier">[À VÉRIFIER : sanctions et conséquences précises en l'absence de mutuelle d'entreprise (a-verifier n° 32)]</span>
 
 **La bonne nouvelle** : tu choisis un contrat **une fois**, et c'est réglé pour tous tes salariés. Un assureur ou une mutuelle s'occupe du reste.
 
@@ -43,7 +42,14 @@ La Sécurité sociale ne rembourse pas tout. La mutuelle paie une partie du rest
 
 **2. Ta convention collective peut imposer plus.** Si ta convention collective ou un accord de branche prévoit des garanties ou une cotisation minimales, tu dois les respecter.
 
-<span class="a-verifier">[À VÉRIFIER : régime de complémentaire santé prévu pour la restauration rapide (IDCC 1501) et organisme éventuellement recommandé (a-verifier n° 31)]</span>
+**En restauration rapide, il y a un accord** (3 février 2012). Ce qu'il change pour toi :
+
+- tu choisis **librement ton assureur** ;
+- la cotisation est partagée **50 % toi, 50 % le salarié** ;
+- il fixe des **garanties minimales**, parfois plus hautes que le panier de soins : par exemple, les prothèses dentaires à **200 %** du tarif de la Sécu ;
+- tu remets à chaque salarié une **notice** qui explique ses garanties.
+
+Demande à l'assureur un contrat **conforme à l'accord restauration rapide du 3 février 2012**, et fais-le écrire sur le devis.
 
 **3. Les salariés qui peuvent refuser (à leur demande) :**
 
@@ -98,4 +104,6 @@ Appelle ton assureur ou ta banque et dis : « Je vais embaucher mon premier sala
 **Sources officielles**
 
 - Quelle obligation pour l'employeur en matière de complémentaire santé ? (fiche F33754, vérifiée le 20/01/2026, relue le 14/12/2026) — entreprendre.service-public.gouv.fr : https://entreprendre.service-public.gouv.fr/vosdroits/F33754
+- Accord du 3 février 2012, complémentaire santé en restauration rapide (lu le 25/12/2026) — Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000026277934?idConteneur=KALICONT000005635596
+- Obligation de couverture : article L911-7 du code de la sécurité sociale — Légifrance : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110
 :::

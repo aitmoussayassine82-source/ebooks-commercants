@@ -216,11 +216,11 @@ def feuille_embauche(wb, exemple=False):
                f'IF(D{r}<B{r}-8,"⚠ DPAE faite plus de 8 jours avant. ","")))'
                f'&IF(AND(E{r}="",{a}>B{r}+5),"⚠ Infos du 7e jour à remettre. ","")'
                f'&IF(AND(F{r}="",{a}>EDATE(B{r},1)-5),"⚠ Infos du 1er mois à remettre. ","")'
-               f'&IF(AND(H{r}="",{a}>G{r}-15),IF({a}>G{r},"⚠ Visite en retard (limite "&TEXT(G{r},"dd/mm")&"). ",'
-               f'"⚠ Visite à faire avant le "&TEXT(G{r},"dd/mm")&". "),"")'
+               f'&IF(AND(H{r}="",{a}>G{r}-15),IF({a}>G{r},"⚠ Visite en retard (limite "&{date_texte(f"G{r}", False)}&"). ",'
+               f'"⚠ Visite à faire avant le "&{date_texte(f"G{r}", False)}&". "),"")'
                f'&IF(AND(H{r}<>"",H{r}>G{r}),"⚠ Visite faite en retard. ","")'
                f'&IF(I{r}="","⚠ Mutuelle : adhésion ou dispense ? ","")'
-               f'&IF(AND(K{r}="",{a}>J{r}-10),"⚠ 1re DSN avant le "&TEXT(J{r},"dd/mm")&". ","")'
+               f'&IF(AND(K{r}="",{a}>J{r}-10),"⚠ 1re DSN avant le "&{date_texte(f"J{r}", False)}&". ","")'
                f'&IF(AND(K{r}<>"",K{r}>J{r}),"⚠ DSN envoyée en retard. ","")))')
         ecrire(ws, f"L{r}", f'=IF(B{r}="","",IF(M{r}="","OK",M{r}))', 9, bord=True, wrap=True)
         ws.row_dimensions[r].height = 40
@@ -270,7 +270,7 @@ def feuille_registre(wb):
 AFFICHAGES = ["Adresse et téléphone de l'inspection du travail", "Coordonnées du médecin du travail (service de santé au travail)",
               "Numéros des secours (pompiers, SAMU)", "Service contre les discriminations : 09 69 39 00 00",
               "Consignes incendie et de premiers secours", "Horaires collectifs et repos",
-              "Interdiction de fumer et de vapoter", "Comment consulter le document unique",
+              "Panneau « espace sans tabac » et interdiction de vapoter", "Comment consulter le document unique",
               "Convention collective applicable (par tout moyen)", "Égalité salariale femmes-hommes (par tout moyen)",
               "Harcèlement moral et sexuel (par tout moyen)", "Lutte contre les discriminations (par tout moyen)",
               "Congés payés : période et ordre des départs (par tout moyen)"]

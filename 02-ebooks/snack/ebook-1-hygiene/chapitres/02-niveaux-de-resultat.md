@@ -63,7 +63,7 @@ Voici les 4 niveaux, ce qu'ils veulent dire, et ce qui se passe ensuite.
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, onglet « À remplir ». Note la date du contrôle, le niveau obtenu et chaque remarque. Coche-les quand elles sont corrigées.</div>
+<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, onglet « Contrôles ». Note la date du contrôle, le niveau obtenu et chaque remarque. Coche-les quand elles sont corrigées.</div>
 
 ## Les erreurs fréquentes
 

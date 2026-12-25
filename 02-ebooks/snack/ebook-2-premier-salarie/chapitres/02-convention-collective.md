@@ -1,5 +1,5 @@
 <!-- Ebook 2 — Ton premier salarié sans galère — Chapitre 2
-     Règles utilisées (✅) : S16, S24, S25, S26, S27, S31, S37. Point ouvert : a-verifier n° 11.
+     Règles utilisées (✅) : S16, S24, S25, S26, S27, S31, S37. Champ de la convention : S42 ✅ (25/12/2026).
      Version 0.1 — 14/12/2026 — en attente de validation. -->
 
 # Chapitre 2 — La convention collective : ton deuxième code du travail
@@ -40,7 +40,9 @@ Si tu ne l'appliques pas, tu ne paies pas ce que tu dois. Même sans le vouloir.
 - Le site officiel a un **outil gratuit** : tu tapes le nom de ton entreprise ou ton numéro **SIRET**, et il te propose la convention (code.travail.gouv.fr, rubrique « Trouver sa convention collective »).
 - En cas de doute, demande à ton **expert-comptable** ou au service de renseignement en droit du travail de ta région.
 
-<span class="a-verifier">[À VÉRIFIER : confirmer qu'un snack relève de la convention 1501 et pas de celle des hôtels, cafés, restaurants (IDCC 1979), et le lien avec le code NAF]</span>
+**Est-ce que ton snack relève de la 1501 ?** Son article 1er vise les commerces qui vendent **exclusivement au comptoir** des plats et des boissons, dans des **emballages jetables**, à manger sur place ou à emporter. Il vise aussi ceux qui préparent des plats pour la **livraison immédiate à domicile**.
+
+**Attention** : si tu fais du **service à table**, ou si tu sers dans de la **vaisselle non jetable**, tu ne corresponds plus à cette définition. Une autre convention peut s'appliquer (celle des hôtels, cafés, restaurants : IDCC 1979). Dans ce cas, les chiffres de cet ebook ne sont pas forcément les tiens : fais **confirmer par ton comptable** ou l'administration du travail avant d'embaucher.
 
 **Ce que la convention 1501 change pour toi (exemples) :**
 
@@ -95,4 +97,5 @@ Va sur code.travail.gouv.fr, clique sur « Trouver sa convention collective », 
 - Outil « Trouver sa convention collective » : https://code.travail.gouv.fr/outils/convention-collective
 - Convention collective restauration rapide (IDCC 1501) : https://code.travail.gouv.fr/convention-collective/1501-restauration-rapide · texte sur Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALICONT000005635596
 - Restauration rapide : période d'essai, salaire minimum, heures supplémentaires, primes — code.travail.gouv.fr (fiches « Restauration rapide », vérifiées le 14/12/2026)
+- Convention restauration rapide, article 1er : champ d'application (lu le 25/12/2026) — Légifrance : https://www.legifrance.gouv.fr/conv_coll/id/KALIARTI000005833450?idConteneur=KALICONT000005635596
 :::

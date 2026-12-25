@@ -2,6 +2,22 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.28.0] — 25/12/2026 — Règles du pack Snack vérifiées sur Légifrance + Gantt
+
+### Ajouté
+- `sources-officielles.md` : H33-H36, S42-S48, D22-D24, L12. `a-verifier.md` : n° 92.
+- `00-strategie/gantt/index.html` : planning jusqu'à la boutique automatique.
+
+### Modifié
+- Ebook 1 : amende d'hygiène, origine des viandes, allergènes à emporter, observations et recours.
+- Ebook 2 : repos de 12 h et 2 jours par semaine, planning 10 jours avant, nuit, jours fériés, temps partiel, mineurs, apprenti, mutuelle, « espace sans tabac », exemple de Karim (5 jours au lieu de 6).
+- Ebook 3 : amende en vigueur depuis le 27/06/2026, récidive, portail, incendie.
+- Excel 04, 05, 06, 08 : dates qui affichaient une erreur dans un Excel en français ; planning : alerte à 12 h de repos et à 20 % d'heures complémentaires.
+- CGV art. 6 : confirmation dans l'email de commande.
+
+### À faire
+- Refaire les PDF Snack (WeasyPrint).
+
 ## [0.27.0] — 19/12/2026 — Pack Restaurant : ebook 1 rédigé (v0.9)
 
 ### Ajouté

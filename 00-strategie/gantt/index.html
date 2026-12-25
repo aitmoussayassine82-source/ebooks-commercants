@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premier Pas, planning boutique</title>
+<meta name="claude:search" content="Diagramme de Gantt sur douze semaines pour lancer une boutique d'ebooks qui vend et livre toute seule. Barres colorées par personne, filtre par personne, jalons, schéma de la vente automatique et liste de ce qui reste à faire à la main.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#17171a,#f2f1ec);--soft:light-dark(#5d5f66,#a9abb2);--line:light-dark(#e6e4dc,#2a2c31);--sunT:light-dark(#fff4c9,#2c2715);--leafT:light-dark(#dcf2e3,#16301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,48px);max-width:20ch}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:20px}
+section,header{padding:clamp(28px,4vw,52px) max(16px,calc((100% - 1240px)/2))}
+header{background:var(--sunT)}
+p{margin:10px 0 0;max-width:68ch}.soft{color:var(--soft)}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px 32px;margin:24px 0 0;padding:0;list-style:none}
+.next b{display:block}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.filters button{font:600 15px "Instrument Sans",sans-serif;color:var(--ink);background:none;border:2px solid var(--line);border-radius:99px;min-height:44px;padding:0 16px;cursor:pointer}
+.filters button[aria-pressed=true]{border-color:var(--ink)}
+.filters i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px}
+button:focus-visible{outline:3px solid #3b5bdb;outline-offset:2px}
+.scroll{overflow-x:auto}
+.g{min-width:920px}
+.r{display:grid;grid-template-columns:270px 1fr;border-top:1px solid var(--line);align-items:center}
+.r>:first-child{position:sticky;left:0;background:var(--bg);z-index:2;padding:8px 12px 8px 0;font-size:15px;line-height:1.3;align-self:stretch}
+.w{display:grid;grid-template-columns:repeat(12,1fr);position:relative;font-size:13px;color:var(--soft)}
+.grp>:first-child{font:700 19px Fraunces,serif;padding-top:22px}
+.t{position:relative;height:40px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100%/12))}
+.b{position:absolute;top:6px;height:28px;border-radius:14px;padding:0 10px;font:600 13px/28px "Instrument Sans",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now{position:absolute;top:0;bottom:0;width:2px;background:#e8603c;z-index:1}
+.claude{background:#6c4fd1;color:#fff}.yassine{background:#ffd447;color:#17171a}.brahim{background:#237047;color:#fff}.duo{background:#3b5bdb;color:#fff}.go{background:#e8603c;color:#17171a}
+.r[hidden]{display:none}
+.auto{background:var(--leafT)}
+.chain{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:20px}
+.chain b{display:block;font:700 19px/1.15 Fraunces,serif;border-top:4px solid #237047;padding-top:12px;margin-bottom:6px}
+.hand{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:22px}
+.hand ul{margin:10px 0 0;padding-left:20px}.hand li{margin:6px 0}
+@media(max-width:600px){.g{min-width:760px}.r{grid-template-columns:150px 1fr}.r>:first-child{font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100.0 100.0" width="56" height="56" style="display:block;margin-bottom:16px" role="img" aria-label="Premier Pas"><defs><clipPath id="ca"><circle cx="50" cy="50" r="44"/></clipPath></defs>
+<circle cx="50" cy="50" r="44" fill="#fff4c9"/>
+<g clip-path="url(#ca)" stroke="#17171a" stroke-width="4.5">
+<rect x="14" y="62" width="25" height="50" rx="5" fill="#ff7a59"/>
+<rect x="39" y="45" width="25" height="67" rx="5" fill="#ffd447"/>
+<rect x="64" y="28" width="25" height="84" rx="5" fill="#2f8f5b"/></g>
+<circle cx="26.5" cy="49" r="7" fill="#5b8def" stroke="#17171a" stroke-width="4"/>
+<circle cx="50" cy="50" r="44" fill="none" stroke="#17171a" stroke-width="5"/></svg>
+<h1>La boutique peut tourner seule début mars</h1>
+<p>Si le statut est créé en janvier et si Brahim valide en février, on ouvre la semaine du 1er mars 2027. Ces dates sont une proposition : si une étape bloque, tout ce qui suit se décale.</p>
+<ul class="next">
+<li><b>Yassine, cette semaine</b>Prendre rendez-vous avec le comptable, et choisir le prix du pack (39 € ou 29 €).</li>
+<li><b>Claude, en janvier</b>Revérifier le SMIC, poser le logo, refaire les PDF corrigés.</li>
+<li><b>Brahim, en février</b>Relire et donner le feu vert. Sans ce feu vert, rien n'est vendu.</li>
+</ul>
+</header>
+<section>
+<h2>Qui fait quoi, semaine par semaine</h2>
+<div class="filters" id="filters" role="group" aria-label="Filtrer par personne"></div>
+<div class="scroll" tabindex="0" aria-label="Planning sur douze semaines"><div class="g" id="g"></div></div>
+<p class="soft">À partir du 28 décembre, un trait orange montre le jour où tu regardes. Les durées sont des estimations, pas des délais officiels.</p>
+</section>
+<section class="auto">
+<h2>Une vente, sans toi</h2>
+<ol class="chain">
+<li><b>Le client arrive</b>Un post ou la check-list gratuite l'amène sur la page de vente.</li>
+<li><b>Il paie</b>Carte ou PayPal, sur Systeme.io. Il coche la case « accès immédiat ».</li>
+<li><b>Il reçoit tout</b>Les 3 PDF et les 8 Excel partent par email, avec la confirmation de son accord.</li>
+<li><b>La facture part</b>À vérifier : les factures de Systeme.io suffisent-elles ? Sinon, on les fait avec Orion.</li>
+<li><b>Les emails suivent</b>Pour ceux qui prennent la check-list et acceptent les emails : la série du jour 0 au jour 10.</li>
+<li><b>L'argent arrive</b>Stripe et PayPal versent sur ton compte, moins leurs frais.</li>
+</ol>
+</section>
+<section>
+<h2>Ce qui restera à la main</h2>
+<div class="hand">
+<div><h3>Toi, régulièrement</h3><ul><li>Déclarer ton chiffre d'affaires. C'est toi le responsable, même avec un comptable.</li><li>Répondre aux clients : fichier perdu, remboursement, réclamation.</li><li>Regarder les chiffres le lundi.</li></ul></div>
+<div><h3>Claude, quand tu le lances</h3><ul><li>Revérifier les règles et les montants, surtout à chaque hausse du SMIC.</li><li>Corriger les ebooks et refaire les PDF.</li><li>Préparer les posts et les emails.</li></ul></div>
+<div><h3>Toi, une seule fois</h3><ul><li>Créer le statut, le compte bancaire, Stripe, PayPal et Systeme.io. Il faut ton identité : personne ne peut le faire à ta place.</li><li>Choisir le médiateur de la consommation.</li></ul></div>
+</div>
+</section>
+<script>
+{
+const START=new Date(2026,11,28),N=12,DAY=864e5;
+const WHO={claude:'Claude',yassine:'Yassine',brahim:'Brahim',duo:'Yassine + Claude'};
+// [tâche, qui, semaine de début (0 = 28/12), durée en semaines, texte de la barre]
+const G=[
+['Le pack Snack',[
+ ['SMIC et montants 2027','claude',1,1,'SMIC'],
+ ['Logo posé, PDF refaits','claude',1,2,'PDF corrigés'],
+ ['Relire les 3 ebooks','yassine',3,2,'Relecture'],
+ ['Relire et valider le pack','brahim',5,2,'Validation'],
+ ['Dernières corrections, version 1.0','claude',7,1,'v1.0']]],
+['Le droit de vendre',[
+ ['Rendez-vous comptable : statut, TVA','yassine',0,2,'Comptable'],
+ ['Créer le statut (SIRET)','yassine',2,3,'Statut'],
+ ['Compte bancaire, Stripe, PayPal','yassine',5,1,'Comptes'],
+ ['Choisir le médiateur','yassine',5,1,'Choix'],
+ ['CGV et mentions légales finies','duo',6,1,'CGV']]],
+['La machine de vente',[
+ ['Choisir le prix du pack','yassine',0,1,'Prix'],
+ ['Ouvrir le compte Systeme.io','yassine',1,1,'Compte'],
+ ['Page de vente et check-list','duo',2,2,'Pages'],
+ ['Livraison et emails automatiques','duo',4,2,'Automatismes'],
+ ['Paiement, case à cocher, facture','duo',6,1,'Paiement'],
+ ['Achat test de bout en bout','duo',7,1,'Test']]],
+['Le lancement',[
+ ['Feu vert final','brahim',8,1,'Feu vert'],
+ ['Ouverture de la boutique','go',9,1,'Jour J'],
+ ['Suivi du lundi','yassine',10,2,'Suivi']]],
+['Les packs suivants',[
+ ['Restaurant : ebooks 2 et 3','claude',3,5,'Rédaction'],
+ ['Coiffeur : relecture','yassine',8,2,'Relecture'],
+ ['Coiffeur : validation','brahim',10,2,'Validation']]]];
+const g=document.getElementById('g'),f=document.getElementById('filters');
+const d=i=>new Date(2026,11,28+7*i).toLocaleDateString('fr-FR',{day:'numeric',month:'short'});
+const pos=(Date.now()-START)/(7*DAY)/N*100,now=pos>=0&&pos<=100?`<span class="now" style="left:${pos}%"></span>`:'';
+g.innerHTML=`<div class="r"><span class="soft">Semaine du</span><div class="w">${Array.from({length:N},(_,i)=>`<span>${d(i)}</span>`).join('')}</div></div>`+
+G.map(([n,ts])=>`<div class="r grp"><span>${n}</span><span></span></div>`+ts.map(([t,w,s,l,b])=>
+`<div class="r task" data-w="${w}"><span>${t}</span><div class="t">${now}<span class="b ${w}" style="left:${s/N*100}%;width:${l/N*100}%" title="${t} : ${WHO[w]||'Tout le monde'}, à partir du ${d(s)}, ${l} semaine${l>1?'s':''}">${b}</span></div></div>`).join('')).join('');
+f.innerHTML=`<button aria-pressed="true" data-f="">Tout</button>`+Object.entries(WHO).map(([k,v])=>`<button aria-pressed="false" data-f="${k}"><i class="${k}"></i>${v}</button>`).join('');
+f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ for(const x of f.children)x.setAttribute('aria-pressed',x===b);
+ const k=b.dataset.f;
+ for(const r of g.querySelectorAll('.task')){const w=r.dataset.w;r.hidden=!!k&&w!==k&&w!=='go'&&!(w==='duo'&&(k==='claude'||k==='yassine'))}
+});
+}
+</script>
+</body>
+</html>

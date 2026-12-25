@@ -1,6 +1,6 @@
 <!-- Ebook 1 — Contrôle d'hygiène sans stress — Chapitre 1
      Règles utilisées (✅ dans 01-sources/sources-officielles.md) : H1, H2, H3, H4, H5, H9.
-     Montant d'amende : H21 🟡 → [À VÉRIFIER], a-verifier.md n°26. À régler avant la vente.
+     Montant d'amende : H33 ✅ (R237-2 code rural, 131-13 code pénal, lus le 25/12/2026).
      Version 0.2 — 11/12/2026 — en attente de validation. -->
 
 # Chapitre 1 — Qui contrôle et comment ça se passe
@@ -19,7 +19,7 @@ Ensuite, ton snack apparaît sur Alim'confiance avec la mention **« à amélior
 
 - un **avertissement** ;
 - un résultat **« à améliorer »** affiché en ligne pendant 1 an, avec mise en demeure et nouveau contrôle ;
-- un **procès-verbal** <span class="a-verifier">[À VÉRIFIER : amende jusqu'à 1 500 € par infraction]</span> ;
+- un **procès-verbal** : plusieurs manquements (locaux impossibles à nettoyer correctement, matériel sale ou mal entretenu, équipe qui ne connaît pas l'hygiène de base…) sont punis d'une amende de 5e classe, **jusqu'à 1 500 €** pour une personne physique ;
 - la **fermeture** de ton snack. Pendant une fermeture, tu ne vends rien.
 
 ![Les 4 niveaux d'hygiène publiés après un contrôle](../../images/jauge-niveaux-hygiene.svg)
@@ -65,7 +65,7 @@ Le contrôleur regarde les frigos, la cuisine, la tenue de l'équipe et le class
 
 ## Le fichier qui t'aide
 
-<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, onglet « À remplir ». En un coup d'œil, tu vois ce qui est à jour et ce qui manque : relevés, nettoyage, réceptions, actions en retard.</div>
+<div class="fichier">📂 <strong>08-tableau-de-bord.xlsx</strong>, onglet « Résumé ». En un coup d'œil, tu vois ce qui est à jour et ce qui manque : relevés, nettoyage, réceptions, actions en retard.</div>
 
 ## Les erreurs fréquentes
 
@@ -99,4 +99,5 @@ Prends un classeur vide. Écris dessus « Hygiène ». Mets dedans les fiches qu
 - Réglementation d'un bar ou restaurant — entreprendre.service-public.gouv.fr (page vérifiée le 18/02/2025) : https://entreprendre.service-public.gouv.fr/vosdroits/F22387
 - Résultats des contrôles sanitaires (Alim'confiance) — service-public.gouv.fr (page vérifiée le 22/08/2025) : https://www.service-public.gouv.fr/particuliers/vosdroits/F34201
 - Alim'confiance — ministère de l'Agriculture (page du 27/03/2026) : https://agriculture.gouv.fr/alimconfiance-les-resultats-des-controles-sanitaires-accessibles-tous/
+- Amendes : article R237-2 du code rural (lu le 25/12/2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044909692 et article 131-13 du code pénal : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417259
 :::

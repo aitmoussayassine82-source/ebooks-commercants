@@ -78,7 +78,7 @@ Pour un employé, elle **ne peut pas être renouvelée**.
 
 **Le salaire.** Au moins le **SMIC** pour un employé : 12,51 € brut de l'heure au 01/12/2026, soit 1 897,35 € brut par mois pour 35 h. Certains niveaux de la convention ont un minimum un peu plus haut.
 
-**Exemple.** Karim prend le modèle de CDI du site officiel. Il ajoute : « équipier polyvalent, niveau I échelon A », 24 h par semaine du lundi au samedi de 11 h à 15 h, période d'essai de 2 mois, convention Restauration rapide. Il imprime 2 exemplaires, signés par les deux.
+**Exemple.** Karim prend le modèle de CDI du site officiel. Il ajoute : « équipier polyvalent, niveau I échelon A », 25 h par semaine du lundi au vendredi de 10 h 30 à 15 h 30, période d'essai de 2 mois, convention Restauration rapide. Il imprime 2 exemplaires, signés par les deux.
 
 > *Karim est un exemple inventé pour illustrer ce guide.*
 

@@ -70,7 +70,7 @@ Ce sont les **[À VÉRIFIER]** encore présents dans les ebooks. Chacun est surl
 | **CGV** : rétractation pour un téléchargement (case à cocher), garantie, tribunal compétent | Yassine + juriste ou comptable | Brouillon, n° 50 à 55 |
 | **Médiateur de la consommation** à choisir (obligatoire) | Yassine | n° 53 |
 | **Date de fin** de l'offre de lancement | Yassine + Brahim | À décider |
-| **Logo final** | Yassine | En cours de retouche |
+| **Logo final** | Yassine | Terminé (25/12/2026), à poser sur le site et les couvertures |
 | **SMIC** à revérifier juste avant la publication (revalorisation possible au 1er janvier) | Yassine | n° 13 |
 
 ## 6. Ce qu'on a décidé de ne jamais faire

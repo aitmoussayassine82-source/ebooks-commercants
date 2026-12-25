@@ -41,7 +41,7 @@ Ces affichages servent à **ton salarié** : savoir qui appeler en cas d'acciden
 - **Service contre les discriminations** : 09 69 39 00 00.
 - **Consignes de sécurité** : consignes incendie, responsables du matériel de secours et de l'évacuation, premiers soins.
 - **Horaires collectifs** : début et fin du travail, durée du repos.
-- **Interdiction de fumer** et **interdiction de vapoter**.
+- Panneau **« espace sans tabac »** (c'est son nom aujourd'hui) et **interdiction de vapoter**.
 - **Document unique (DUERP)** : comment le consulter (ebook 3).
 :::
 
@@ -57,9 +57,9 @@ Ces affichages servent à **ton salarié** : savoir qui appeler en cas d'acciden
 
 **Où trouver les textes ?** Les articles cités sont sur Légifrance et sur code.travail.gouv.fr. Les coordonnées de ton inspection du travail et de ton service de santé au travail sont sur les sites officiels de ta région.
 
-<span class="a-verifier">[À VÉRIFIER : obligation exacte d'affichage des consignes incendie dans un très petit commerce (a-verifier n° 24)]</span>
+**Les consignes incendie, même dans un tout petit snack ?** Oui. Un snack reçoit du public. Dans ces établissements, même les plus petits (« 5e catégorie »), la fiche officielle demande d'**afficher les consignes de sécurité bien en vue** : numéro des **pompiers**, adresse du **centre de secours** le plus proche, et **quoi faire tout de suite** en cas de feu.
 
-**Exemple.** Karim a mis un panneau en liège dans l'arrière-boutique, à côté du vestiaire. Il y a punaisé une feuille « Numéros utiles », ses horaires, les consignes incendie et l'affiche « Interdiction de fumer et de vapoter ». Les textes de loi sont dans une pochette plastique accrochée juste en dessous.
+**Exemple.** Karim a mis un panneau en liège dans l'arrière-boutique, à côté du vestiaire. Il y a punaisé une feuille « Numéros utiles », ses horaires, les consignes incendie et le panneau « espace sans tabac » avec l'interdiction de vapoter. Les textes de loi sont dans une pochette plastique accrochée juste en dessous.
 
 > *Karim est un exemple inventé pour illustrer ce guide.*
 
@@ -69,7 +69,7 @@ Ces affichages servent à **ton salarié** : savoir qui appeler en cas d'acciden
 - Choisir **un endroit** où ton salarié passe tous les jours.
 - Imprimer la feuille **« Numéros utiles »** (inspection, médecin du travail, secours, discriminations).
 - Afficher les **horaires collectifs** et les **consignes incendie**.
-- Afficher **« Interdiction de fumer et de vapoter »**.
+- Afficher le panneau **« espace sans tabac »** et l'**interdiction de vapoter**.
 - Mettre les **textes de loi** (égalité, harcèlement, discriminations) dans une pochette.
 - Ajouter le nom de ta **convention collective**.
 - Mettre à jour à chaque **changement** (nouveaux horaires, nouveau médecin).
@@ -103,4 +103,6 @@ Cherche sur Internet « inspection du travail » + le nom de ton département. N
 
 - Quelles sont les obligations d'affichage dans une entreprise ? (liste jusqu'à 10 salariés) — code.travail.gouv.fr (fiche service-public, vérifiée le 14/12/2026) : https://code.travail.gouv.fr/fiche-service-public/quelles-sont-les-obligations-daffichage-dans-une-entreprise
 - Sanction (article R4741-3 du Code du travail) : https://code.travail.gouv.fr/code-du-travail/r4741-3
+- Sécurité incendie d'un établissement recevant du public (fiche vérifiée le 30/04/2025, lue le 25/12/2026) — entreprendre.service-public.gouv.fr : https://entreprendre.service-public.gouv.fr/vosdroits/F31684
+- Réglementation d'un bar ou restaurant (panneau « espace sans tabac ») — entreprendre.service-public.gouv.fr : https://entreprendre.service-public.gouv.fr/vosdroits/F22387
 :::
