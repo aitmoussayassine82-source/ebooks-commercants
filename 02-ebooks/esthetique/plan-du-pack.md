@@ -1,4 +1,4 @@
-# Pack Esthétique — plan des 3 ebooks (à valider par Yassine)
+# Pack Esthétique — plan des 3 ebooks (validé par Yassine le 25/12/2026)
 
 > Rédigé le 25/12/2026. Persona : **Inès**, esthéticienne à son compte, sans salarié (voir `00-strategie/personas.md`).
 > Prix : **pack 29 €**, ebook seul 14 €. Style Premier Pas, format A5, tutoiement.

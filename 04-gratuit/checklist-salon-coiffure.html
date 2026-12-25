@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!-- Généré par 04-gratuit/scripts/generer_checklists.py : ne pas modifier à la main. -->
+<html lang="fr"><head><meta charset="utf-8"><title>Ton salon est-il en règle ? — Premier Pas</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Instrument Sans", Arial, sans-serif; color: #17171a; background: #fff; }
+.page { width: 210mm; height: 297mm; padding: 13mm 14mm 9mm; display: flex; flex-direction: column; page-break-after: always; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+header { display: flex; align-items: center; gap: 6mm; margin-bottom: 5mm; }
+.rond { width: 24mm; height: 24mm; flex: none; }
+.gratuit { display: inline-block; background: #17171a; color: #fff; font-size: 8pt; font-weight: 700; letter-spacing: .8pt;
+           text-transform: uppercase; padding: 1mm 2.5mm; border-radius: 3mm; margin-bottom: 2mm; }
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 28pt; line-height: 1.02; letter-spacing: -.4pt; }
+.sous { font-size: 12pt; color: #5d5f66; margin-top: 2mm; line-height: 1.3; }
+.sous b { color: #17171a; }
+.semaine { margin-left: auto; align-self: flex-start; font-size: 9.5pt; color: #5d5f66; border: .4mm solid #17171a; border-radius: 3mm; padding: 2.5mm 3.5mm; line-height: 1.7; white-space: nowrap; }
+.suite { display: flex; justify-content: space-between; align-items: baseline; font-size: 10pt; color: #5d5f66; margin-bottom: 5mm; }
+.suite b { font-family: "Fraunces", Georgia, serif; font-size: 15pt; color: #17171a; }
+.bloc { margin-bottom: 3.6mm; break-inside: avoid; }
+h2 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 15pt; display: flex; align-items: center; gap: 2.5mm; margin-bottom: 2mm; }
+h2 .n { width: 7.5mm; height: 7.5mm; border-radius: 50%; background: #ffd447; font-family: "Instrument Sans", Arial, sans-serif;
+        font-size: 10.5pt; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+ul { list-style: none; background: #f4f2ec; border-radius: 3.5mm; padding: 2mm 4mm; }
+li { display: flex; gap: 3mm; align-items: flex-start; font-size: 10.8pt; line-height: 1.3; padding: 1.1mm 0; border-bottom: .25mm solid #e2ded3; }
+li:last-child { border-bottom: 0; }
+.case { flex: none; width: 4.4mm; height: 4.4mm; border: .45mm solid #17171a; border-radius: 1mm; margin-top: .4mm; background: #fff; }
+.doc { flex: 1; }
+.duree { flex: none; width: 46mm; text-align: right; font-weight: 700; }
+.duree.classeur { font-weight: 400; color: #5d5f66; font-style: italic; }
+.entete { display: flex; font-size: 8.5pt; color: #5d5f66; text-transform: uppercase; letter-spacing: .6pt; padding: 0 4mm 1mm 11.4mm; }
+.entete span:first-child { flex: 1; }
+.encadre { border-radius: 3.5mm; padding: 3.5mm 4.5mm; font-size: 10.5pt; line-height: 1.35; margin-bottom: 4mm; }
+.encadre.jaune { background: #fff4c9; }
+.encadre.vert { background: #dcf2e3; }
+.encadre.trait { border: .5mm solid #17171a; }
+.encadre h3 { font-family: "Fraunces", Georgia, serif; font-size: 13pt; margin-bottom: 1.5mm; }
+.jour { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 5mm; }
+.fin + footer { margin-top: 0; }
+.fin { display: grid; grid-template-columns: 1.25fr 1fr; gap: 4mm; margin-top: auto; margin-bottom: 4mm; }
+.fin .pack { background: #17171a; color: #fff; border-radius: 3.5mm; padding: 4mm 5mm; font-size: 10pt; line-height: 1.38; }
+.fin .pack h3 { font-family: "Fraunces", Georgia, serif; font-size: 14pt; color: #ffd447; margin-bottom: 1.5mm; }
+.fin .orion { background: #ffe5db; border-radius: 3.5mm; padding: 4mm 5mm; font-size: 10pt; line-height: 1.38; }
+.fin .orion h3 { font-family: "Fraunces", Georgia, serif; font-size: 13pt; margin-bottom: 1.5mm; }
+.fin .orion a { color: #17171a; font-weight: 700; }
+footer { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 8mm; font-size: 7.6pt; color: #5d5f66; line-height: 1.38; border-top: .3mm solid #e2ded3; padding-top: 2.5mm; }
+.marque { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 12pt; color: #17171a; display: flex; align-items: center; gap: 2mm; white-space: nowrap; }
+.pastille { width: 4.5mm; height: 4.5mm; border-radius: 50%; background: #ffd447; display: inline-block; }
+.pied { margin-top: auto; display: flex; justify-content: space-between; font-size: 8pt; color: #5d5f66; }
+</style></head><body>
+<div class="page">
+<header><svg class="rond" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ffd447"/>
+<rect x="30" y="22" width="40" height="56" rx="4" fill="#fff" stroke="#17171a" stroke-width="4"/>
+<rect x="40" y="16" width="20" height="10" rx="3" fill="#17171a"/>
+<path d="M38 42l4 4 8-8M38 58l4 4 8-8" fill="none" stroke="#2f8f5b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 44h8M54 60h8" stroke="#17171a" stroke-width="4" stroke-linecap="round"/></svg><div><span class="gratuit">Check-list gratuite · Coiffeur</span><h1>Ton salon est-il en règle&nbsp;?</h1><p class="sous">Le tour complet, <b>une fois par an</b>. Range la feuille dans le classeur du salon.</p></div><div class="semaine">Fait le ___/___/______<br>Par&nbsp;: ____________</div></header>
+<div class="bloc"><h2><span class="n">1</span>Ma qualification</h2><ul><li><span class="case"></span><span class="doc">J'ai un <b>CAP</b>, un <b>BP</b>, un diplôme supérieur en coiffure, ou une <b>attestation</b> de la chambre de métiers (CMA).</span></li><li><span class="case"></span><span class="doc">Une <b>copie</b> est rangée au salon.</span></li><li><span class="case"></span><span class="doc">Je ne suis pas <b>interdite de gérer</b> une entreprise.</span></li></ul></div>
+<div class="bloc"><h2><span class="n">2</span>Mes prix</h2><ul><li><span class="case"></span><span class="doc">Affiche en <b>vitrine</b>, lisible depuis la rue.</span></li><li><span class="case"></span><span class="doc">Affiche près de la <b>caisse</b>, à hauteur des yeux.</span></li><li><span class="case"></span><span class="doc"><b>Carte des prestations</b> à disposition.</span></li><li><span class="case"></span><span class="doc">Au moins <b>10 prix</b> (<b>20</b> si le salon est mixte), <b>TTC</b>, forfaits détaillés.</span></li></ul></div>
+<div class="bloc"><h2><span class="n">3</span>Mes notes</h2><ul><li><span class="case"></span><span class="doc">Une note pour toute prestation de <b>plus de 25 € TTC</b>, ou si on me la demande.</span></li><li><span class="case"></span><span class="doc"><b>2 exemplaires</b>, avec toutes les mentions.</span></li><li><span class="case"></span><span class="doc">La phrase d'information est affichée à la caisse.</span></li><li><span class="case"></span><span class="doc">Mes copies sont gardées <b>2 ans</b>.</span></li></ul></div>
+<div class="bloc"><h2><span class="n">4</span>La musique</h2><ul><li><span class="case"></span><span class="doc">Déclaration <b>Sacem</b> faite (ou pas de musique du tout).</span></li><li><span class="case"></span><span class="doc">Factures Sacem et Spré payées.</span></li></ul></div>
+<footer><div>Check-list d'information générale, <b>à jour au 25/12/2026</b> · v0.9 · page 1/2. Elle ne remplace pas l'avis d'un professionnel et ne garantit pas le résultat d'un contrôle.<br>
+Sources&nbsp;: Coiffeur en salon, entreprendre.service-public.gouv.fr (F39127)&nbsp;; Code du travail (R4227-29, R4321-4, R4412-38). Document indépendant de l'administration.</div>
+<div class="marque"><span class="pastille"></span>Premier Pas</div></footer>
+</div>
+<div class="page">
+<div class="suite"><b>Ton salon est-il en règle&nbsp;?</b><span>suite</span></div>
+<div class="bloc"><h2><span class="n">5</span>Mon local</h2><ul><li><span class="case"></span><span class="doc"><b>Extincteur</b> visible ou signalé, un par niveau, vérifié.</span></li><li><span class="case"></span><span class="doc"><b>Alarme</b> qui fonctionne, <b>consignes</b> affichées, équipe formée.</span></li><li><span class="case"></span><span class="doc"><b>Registre de sécurité</b> ouvert.</span></li><li><span class="case"></span><span class="doc"><b>Registre public d'accessibilité</b> à l'accueil.</span></li><li><span class="case"></span><span class="doc"><b>Attestation d'accessibilité</b> faite.</span></li></ul></div>
+<div class="bloc"><h2><span class="n">6</span>Hygiène, produits, assurances</h2><ul><li><span class="case"></span><span class="doc"><b>Fiches de données de sécurité</b> des produits disponibles.</span></li><li><span class="case"></span><span class="doc"><b>Gants</b> adaptés fournis (obligatoire si tu as des salariés).</span></li><li><span class="case"></span><span class="doc">Coin aéré pour préparer les couleurs.</span></li><li><span class="case"></span><span class="doc"><b>Conseil</b>&nbsp;: routine de nettoyage affichée.</span></li><li><span class="case"></span><span class="doc"><b>Conseil</b>&nbsp;: responsabilité civile pro et multirisque, attestation rangée.</span></li></ul></div>
+<div class="encadre trait"><b>Ce qui n'est pas coché&nbsp;?</b> Entoure-le&nbsp;: c'est ta liste de tâches du mois.</div>
+<div class="fin"><div class="pack"><h3>Le pack Coiffeur de Premier Pas</h3>3 guides courts&nbsp;: ton salon en règle, ta première apprentie, document unique et santé. Chaque règle avec sa source officielle.</div>
+<div class="orion"><h3>Et pour la paperasse&nbsp;?</h3>Le jour où tu embauches, la paperasse change&nbsp;: contrat, paie, déclarations (DSN, Urssaf). <b>Orion</b> t'aide à les faire. 7 jours d'essai gratuit.<br><a href="https://orionfrance.eu/offre?utm_source=gratuit&utm_medium=pdf&utm_campaign=coiffeur&utm_content=checklist-salon">orionfrance.eu/offre</a></div></div>
+<footer><div>Check-list d'information générale, <b>à jour au 25/12/2026</b> · v0.9 · page 2/2. Elle ne remplace pas l'avis d'un professionnel et ne garantit pas le résultat d'un contrôle.<br>
+Sources&nbsp;: Coiffeur en salon, entreprendre.service-public.gouv.fr (F39127)&nbsp;; Code du travail (R4227-29, R4321-4, R4412-38). Document indépendant de l'administration.</div>
+<div class="marque"><span class="pastille"></span>Premier Pas</div></footer>
+</div>
+</body></html>

@@ -69,7 +69,8 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 16/12/2026 — Logo : piste B « en rond » choisie par Yassine (`00-strategie/logo/final/`). Yassine la retouche et renvoie la version finale avant de la poser partout. 3 posts de lancement et 3 posts conseils faits pour visualiser (`08-lancement/`), rien de publié.
 - 25/12/2026 — **Logo terminé** (confirmé par Yassine). Objectif : boutique automatique, plan dans `00-strategie/gantt/index.html`. Règles Snack revérifiées sur Légifrance (H33-H36, S42-S48, D22-D24, L12) ; PDF Snack à refaire.
 - 25/12/2026 — **Prix bas** : ebook 14 €, **tous les packs métier à 29 €**, pas de promo de lancement.
-- 25/12/2026 — **Pack Esthétique lancé** (indépendante, institut, à domicile) : sources ES1-ES16, plan **en attente de validation** dans `02-ebooks/esthetique/plan-du-pack.md`, chapitre 1 écrit comme exemple.
+- 25/12/2026 — **Pack Esthétique lancé** (indépendante, institut, à domicile) : sources ES1-ES16, plan **validé** (25/12/2026) dans `02-ebooks/esthetique/plan-du-pack.md`, chapitre 1 écrit comme exemple, à relire par Yassine et par l'esthéticienne que Yassine connaît, avant le chapitre 2.
+- 25/12/2026 — **Site de démo par métier** : entrée « Quel est ton métier ? », packs Snack et Coiffeur en avant, une check-list gratuite par métier (Snack, Coiffeur, Esthétique, création). Nouveau logo posé sur le site et les couvertures. L'admin n'a plus de lien : taper `#admin`.
 
 ## Questions ouvertes (Partie J)
 

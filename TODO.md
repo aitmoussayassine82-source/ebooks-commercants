@@ -143,7 +143,8 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 
 ## Pack Esthétique (lancé le 25/12/2026)
 - [x] Sources de départ ES1-ES16
-- [ ] 🔴 Yassine valide le plan (`02-ebooks/esthetique/plan-du-pack.md`) et le chapitre 1
+- [x] Plan du pack validé par Yassine (25/12/2026)
+- [ ] 🔴 Yassine valide le chapitre 1 (`02-ebooks/esthetique/ebook-1-en-regle/chapitres/`)
 - [ ] 🔴 a-verifier n° 93 à 99 avant les chapitres concernés
 - [ ] 🟠 Faire relire le chapitre 1 par l'esthéticienne que Yassine connaît
 - [ ] Ebook 1, puis ebooks 2 et 3, Excel, check-list
@@ -151,7 +152,11 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 ## Marque Premier Pas et réseaux (16/12/2026)
 - [x] Logo : 4 pistes, choix de la piste B « en rond » (pastille + badge) → `00-strategie/logo/final/`, envoyé au Drive
 - [x] Logo final : terminé, confirmé par Yassine (25/12/2026)
-- [ ] 🔴 Poser le logo sur le site, les couvertures (Snack + Coiffeur) et l'icône du site, puis refaire les PDF
+- [x] Logo posé sur le site, son icône et les couvertures (25/12/2026)
+- [ ] 🔴 Refaire les PDF et les PowerPoint avec le nouveau logo (WeasyPrint en panne sur ce PC)
+- [x] Site de démo : choix du métier, packs Snack et Coiffeur, admin caché, check-list par métier (25/12/2026)
+- [ ] 🔴 Brahim valide les 2 nouvelles check-lists gratuites : Coiffeur et Esthétique (`04-gratuit/`)
+- [ ] 🟠 Choisir l'adresse email de contact à afficher sur le site
 - [ ] 🔴 Refaire les 3 PDF Snack avec les règles corrigées le 25/12/2026 (WeasyPrint en panne sur ce PC) : ceux envoyés par mail sont les anciens
 - [ ] 🔴 Points Snack encore ouverts : a-verifier n° 13 (SMIC, 1er janvier), 14 (Orion), 23, 24, 32, 51, 52, 53, 55, 92
 - [x] 3 posts de lancement (bienvenue, services, comment ça marche) → `08-lancement/posts-lancement/` (visuels d'essai)

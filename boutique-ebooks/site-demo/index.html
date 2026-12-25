@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Premier Pas — démo</title>
-<meta name="claude:search" content="Site de démonstration d'une boutique d'ebooks en français appelée Premier Pas : fond blanc, illustrations dessinées d'une boutique et d'une maison reliées par un chemin, livres en 3D, titres en serif, cartes à bord noir, offres de prix, quiz, checklist gratuite et achat simulé en mode test sans carte bancaire. Comprend un espace admin qui liste les commandes et inscriptions de test.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta name="claude:search" content="Site de démonstration d'une boutique d'ebooks en français appelée Premier Pas : choix du métier (snack, coiffeur, esthétique), packs à 29 €, fond blanc, illustrations dessinées d'une boutique et d'une maison reliées par un chemin, livres en 3D, titres en serif, cartes à bord noir, offres de prix, quiz, checklist gratuite par métier et achat simulé en mode test sans carte bancaire. Comprend un espace admin qui liste les commandes et inscriptions de test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -115,6 +116,21 @@ nav .cta:hover{background:var(--leaf)}
 .b3 .p{position:absolute;top:4px;bottom:4px;right:2px;width:20px;background:repeating-linear-gradient(90deg,#fbfbf7 0 2px,#dcdad2 2px 3px);transform-origin:right;transform:rotateY(90deg)}
 .b3 .bk{position:absolute;inset:0;background:#142a45;border-radius:2px 6px 6px 2px;transform:translateZ(-22px);box-shadow:16px 22px 30px rgba(23,23,26,.28)}
 
+/* carte large des packs métier + choix du métier */
+.inc{list-style:none;padding:0;margin:0 0 20px;font-size:16px}
+.inc li{padding:5px 0 5px 28px;position:relative}
+.inc li::before{content:"";position:absolute;left:3px;top:12px;width:12px;height:6px;border-left:2.5px solid var(--leaf);border-bottom:2.5px solid var(--leaf);transform:rotate(-45deg)}
+@media(min-width:900px){.pc.wide{grid-column:1/-1;flex-direction:row}.pc.wide .vis{flex:0 0 46%;height:auto;min-height:360px;border-bottom:0;border-right:2px solid var(--ink)}.pc.wide .trio .b3{width:150px!important}.pc.wide .bd{padding:34px 38px}.pc.wide h3{font-size:32px}.pc.wide .bd p{flex:none}.pc.wide .foot{margin-top:auto}}
+.mets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.met{display:flex;align-items:center;gap:18px;border:2px solid var(--ink);border-radius:var(--r);padding:20px;background:#fff;color:inherit;text-decoration:none;transition:transform .2s,box-shadow .2s}
+a.met:hover{transform:translate(-4px,-4px);box-shadow:7px 7px 0 var(--ink)}
+.met svg{flex:none;width:72px;height:72px}
+.met b{display:block;font:600 21px/1.15 Fraunces,Georgia,serif}
+.met span{display:block;color:var(--mute);font-size:15px;line-height:1.35;margin-top:4px}
+.met.off{border-style:dashed}
+@media(max-width:900px){.mets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.mets{grid-template-columns:1fr;gap:12px}.met{padding:14px 16px}.met svg{width:56px;height:56px}}
+.picks{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
 /* bento */
 .bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:44px}
 .bx{border:2px solid var(--ink);border-radius:var(--r);padding:26px;overflow:hidden;position:relative;display:flex;flex-direction:column;background:#fff}
@@ -283,10 +299,10 @@ footer .copy{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18p
 <div class="test">Démo en mode test : aucun vrai paiement, aucune carte bancaire demandée.</div>
 <header>
  <div class="wrap">
-  <a class="logo" href="#accueil"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#ffd447" stroke="#17171a" stroke-width="2"/><path d="M8 24h6v-5h5v-5h7" fill="none" stroke="#17171a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Premier Pas</a>
+  <a class="logo" href="#accueil"><img src="img/logo.svg" width="40" height="40" alt="">Premier Pas</a>
   <button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav">
-   <a href="#accueil">Accueil</a><a href="#catalogue">Guides</a><a href="#quiz">Quel guide ?</a><a href="#checklist">Checklist gratuite</a><a href="#admin">Admin</a><a class="cta" href="#guide-pack-premier-pas">Le pack à 29 €</a>
+   <a href="#accueil">Accueil</a><a href="#catalogue">Guides</a><a href="#quiz">Quel guide ?</a><a href="#checklist">Check-lists gratuites</a><a class="cta" href="#metiers">Choisir mon métier</a>
   </nav>
  </div>
 </header>
@@ -296,10 +312,10 @@ footer .copy{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18p
 <section class="view" id="view-accueil">
  <div class="hero"><div class="wrap">
   <div>
-   <span class="tag y">2 guides à jour au 16/12/2026</span>
+   <span class="tag y">Pour les petits commerçants</span>
    <h1>Fais le premier pas, sans te perdre dans la paperasse.</h1>
-   <p class="lead">Créer ton entreprise ou lancer tes travaux : des guides clairs, illustrés et vérifiés sur les sites officiels. Tu sais quoi faire, dans quel ordre, et pourquoi.</p>
-   <div class="btns"><a class="btn buy" href="#catalogue">Découvrir les guides →</a><a class="btn sec" href="#quiz">Quel guide pour moi ?</a></div>
+   <p class="lead">Snack, salon de coiffure, création d'entreprise : des guides clairs, illustrés, avec les sources officielles. Tu sais quoi faire, dans quel ordre, et pourquoi.</p>
+   <div class="btns"><a class="btn buy" href="#metiers">Choisir mon métier →</a><a class="btn sec" href="#quiz">Quel guide pour moi ?</a></div>
    <div class="trust">
     <span><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#dcf2e3" stroke="#17171a" stroke-width="1.5"/><path d="M6 10.5l2.5 2.5L14 7.5" fill="none" stroke="#17171a" stroke-width="2" stroke-linecap="round"/></svg>Sources officielles citées</span>
     <span><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#dcf2e3" stroke="#17171a" stroke-width="1.5"/><path d="M6 10.5l2.5 2.5L14 7.5" fill="none" stroke="#17171a" stroke-width="2" stroke-linecap="round"/></svg>PDF reçu par email</span>
@@ -356,21 +372,26 @@ footer .copy{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18p
  </div></div>
  <div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
 
+ <div class="band" id="metiers" style="padding-bottom:0"><div class="wrap">
+  <div class="center"><span class="tag c">Ton métier</span><h2>Quel est ton métier ?</h2><p class="lead">Choisis, et va droit à ce qui te concerne.</p></div>
+  <div class="mets"><a class="met" href="#guide-pack-snack"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#ffe5db" stroke="#17171a" stroke-width="2.5"/><g fill="none" stroke="#17171a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 33a18 13 0 0 1 36 0z" fill="#ffd447"/><path d="M16 39h40" stroke="#2f8f5b" stroke-width="5"/><rect x="18" y="44" width="36" height="9" rx="4.5" fill="#ff7a59"/><path d="M29 27h.1M37 25h.1M44 28h.1"/></g></svg><div><b>Snack</b><span>3 guides + 8 fichiers Excel, 29 €</span></div></a><a class="met" href="#guide-pack-coiffeur"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#e2ecfd" stroke="#17171a" stroke-width="2.5"/><g fill="none" stroke="#17171a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M27 18l17 27M45 18L28 45" stroke-width="3.5"/><circle cx="24" cy="50" r="6" fill="#ff7a59"/><circle cx="48" cy="50" r="6" fill="#ff7a59"/></g></svg><div><b>Coiffeur</b><span>3 guides pour ton salon, 29 €</span></div></a><a class="met" href="#checklist-esthetique"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#dcf2e3" stroke="#17171a" stroke-width="2.5"/><g fill="none" stroke="#17171a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M36 50c-14-4-18-14-18-20c8 0 14 4 18 12c4-8 10-12 18-12c0 6-4 16-18 20z" fill="#fff"/><path d="M36 42c-6-8-6-18 0-24c6 6 6 16 0 24z" fill="#ff7a59"/></g></svg><div><b>Esthétique</b><span>Check-list gratuite. Le pack arrive bientôt.</span></div></a><div class="met off"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#fff4c9" stroke="#17171a" stroke-width="2.5"/><g fill="none" stroke="#17171a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="36" cy="36" r="12" fill="#fff"/><path d="M18 22v9M14 22v6a4 4 0 0 0 8 0v-6M18 32v18M54 50V22c-5 3-6 12-4 16h4"/></g></svg><div><b>Restaurant</b><span>Bientôt disponible</span></div></div><a class="met" href="#guide-creer-son-entreprise"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#fff4c9" stroke="#17171a" stroke-width="2.5"/><g fill="none" stroke="#17171a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="32" width="32" height="20" fill="#fff"/><path d="M17 32l4-12h30l4 12z" fill="#ff7a59"/><path d="M32 52V41h8v11"/></g></svg><div><b>Je crée mon entreprise</b><span>Statut, aides, impôts : 19 €</span></div></a><a class="met" href="#guide-urbanisme-projet-travaux"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="#e2ecfd" stroke="#17171a" stroke-width="2.5"/><g fill="none" stroke="#17171a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 34v18h28V34" fill="#fff"/><path d="M17 36l19-16l19 16z" fill="#ffd447"/><path d="M32 52V42h8v10"/></g></svg><div><b>Je fais des travaux</b><span>Permis, déclaration, délais : 19 €</span></div></a></div>
+ </div></div>
+
  <div class="wrap"><div class="stats">
-  <div><b>2</b><span>guides complets</span></div>
-  <div><b>79</b><span>pages au total</span></div>
-  <div><b>33</b><span>fiches officielles citées</span></div>
-  <div><b>0 €</b><span>pour la checklist</span></div>
+  <div><b id="st-guides"></b><span id="st-guides-l"></span></div>
+  <div><b id="st-pages"></b><span>pages au total</span></div>
+  <div><b>8</b><span>fichiers Excel dans le pack Snack</span></div>
+  <div><b id="st-check"></b><span>check-lists gratuites</span></div>
  </div></div>
 
  <div class="band"><div class="wrap">
-  <div class="center"><span class="tag g">Les guides</span><h2>Choisis ton prochain pas.</h2><p class="lead">Chaque guide se lit en une soirée et se garde sous la main pendant tout ton projet.</p></div>
-  <div class="prods" id="home-cards"></div>
+  <div class="center"><span class="tag y">Les packs métier</span><h2>Tout pour ton commerce, dans un seul pack.</h2><p class="lead">3 guides par métier, en version 0.9 : ils sont en cours de vérification par un professionnel.</p></div>
+  <div class="prods" id="home-packs"></div>
  </div></div>
 
  <div class="band" style="padding-top:0"><div class="wrap">
-  <div class="center"><span class="tag y">Nouveau</span><h2>Le pack Snack.</h2><p class="lead">Pour les snacks : burgers, sandwichs, tacos, kebabs, pizzas, sur place ou à emporter. Hygiène, premier salarié, document unique : 3 guides en version 0.9, en cours de vérification par un professionnel.</p></div>
-  <div class="prods" id="home-snack"></div>
+  <div class="center"><span class="tag g">Pour tous</span><h2>Créer ton entreprise, faire tes travaux.</h2><p class="lead">Deux guides utiles quel que soit ton métier.</p></div>
+  <div class="prods" id="home-cards"></div>
  </div></div>
 
  <div class="band" style="padding-top:0"><div class="wrap">
@@ -378,9 +399,9 @@ footer .copy{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18p
   <div class="bento">
    <div class="bx w4 b"><h3>Des schémas qui répondent à ta question</h3><p>Micro-entreprise ou société ? Déclaration préalable ou permis ? Un coup d'œil suffit.</p><div class="art"><div class="diag"><img src="img/ce-statuts.svg" alt="Schéma : quel statut choisir"></div><div class="diag"><img src="img/ur-decision.svg" alt="Schéma : quelle autorisation d'urbanisme"></div></div></div>
    <div class="bx w2 y"><h3>Une check-list par chapitre</h3><p>Tu coches, tu avances.</p><div class="art"><ul class="ticks"><li class="on"><i><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></i><span>Tester mon idée</span></li><li class="on"><i><svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></i><span>Choisir mon statut</span></li><li><i></i><span>Demander l'Acre</span></li><li><i></i><span>Ouvrir un compte pro</span></li></ul></div></div>
-   <div class="bx w2"><h3>Chaque règle a sa source</h3><p>Avec la date de vérification.</p><div class="art"><div class="src"><div><b>Permis de construire</b><em>F1986 ✓</em></div><div><b>Déclaration préalable</b><em>F17578 ✓</em></div><div><b>Acre</b><em>F11677 ✓</em></div><div><b>Franchise de TVA</b><em>F21746 ✓</em></div></div></div></div>
-   <div class="bx w2 c"><h3>Des exemples de vraie vie</h3><p>On suit des personnages du début à la fin.</p><div class="art"><div class="ex"><b>Karim et Léa</b> veulent 25 m² de plus. Déclaration préalable ou permis ? Le guide fait le calcul avec eux.</div></div></div>
-   <div class="bx w2 g"><h3>Lisible sur ton téléphone</h3><p>Un PDF clair, en grand format.</p><div class="art"><div class="phone"><img src="img/urbanisme-apercu-p9.jpg" alt="Page du guide affichée sur un téléphone"></div></div></div>
+   <div class="bx w2"><h3>Chaque règle a sa source</h3><p>Avec la date de vérification.</p><div class="art"><div class="src"><div><b>Hygiène en restauration</b><em>F32189 ✓</em></div><div><b>Coiffeur en salon</b><em>F39127 ✓</em></div><div><b>Document unique</b><em>F35360 ✓</em></div><div><b>Acre</b><em>F11677 ✓</em></div></div></div></div>
+   <div class="bx w2 c"><h3>Des exemples de vraie vie</h3><p>On suit des personnages du début à la fin.</p><div class="art"><div class="ex"><b>Karim</b> tient un snack. Mardi, 12 h 15, en plein rush, un contrôleur se présente au comptoir. Le guide montre ce qui l'aide ce jour-là.</div></div></div>
+   <div class="bx w2 g"><h3>Lisible sur ton téléphone</h3><p>Un PDF clair, en grand format.</p><div class="art"><div class="phone"><img src="img/snack-hygiene-apercu-p8.jpg" alt="Page du guide Contrôle d'hygiène affichée sur un téléphone"></div></div></div>
   </div>
  </div></div>
 
@@ -399,20 +420,20 @@ footer .copy{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18p
  </div></div>
 
  <div class="band"><div class="wrap">
-  <div class="center"><span class="tag y">Prix</span><h2>Simple et sans abonnement.</h2><p class="lead">Tu paies une fois, le PDF est à toi.</p></div>
+  <div class="center"><span class="tag y">Prix</span><h2>Simple et sans abonnement.</h2><p class="lead">Tu paies une fois, c'est à toi. Un guide seul : 14 € (snack, coiffeur) ou 19 € (création, travaux).</p></div>
   <div class="plans" id="plans"></div>
  </div></div>
 
  <div class="band" id="free-home" style="padding-top:0"><div class="wrap free">
-  <div class="paper"><div class="bgt"></div><img src="img/checklist-apercu.jpg" alt="Aperçu de la checklist gratuite : les étapes pour créer son entreprise"></div>
-  <div><span class="tag c">Gratuit</span><h2>La checklist : les étapes pour créer ton entreprise.</h2><p class="lead">2 pages à imprimer ou à garder sur ton téléphone. Utile même sans acheter le guide.</p><div class="formcard" data-form></div></div>
+  <div class="paper"><div class="bgt"></div><img data-ci src="img/checklist-controle-hygiene-apercu.jpg" alt=""></div>
+  <div><span class="tag c">Gratuit</span><h2>La check-list de ton métier.</h2><div class="picks" data-picks role="group" aria-label="Choisis ton métier"></div><p class="lead" data-cd aria-live="polite"></p><div class="formcard" data-form></div></div>
  </div></div>
 
  <div class="band" style="padding-top:0"><div class="wrap">
   <div class="center"><span class="tag b">Questions</span><h2>Tu te demandes peut-être…</h2></div>
   <div class="faq">
    <details><summary>Comment je reçois mon guide ?</summary><p>Par email, juste après la confirmation du paiement, avec un lien de téléchargement valable 7 jours (5 téléchargements).</p></details>
-   <details><summary>Sous quel format ?</summary><p>En PDF, lisible sur téléphone, tablette et ordinateur.</p></details>
+   <details><summary>Sous quel format ?</summary><p>En PDF, lisible sur téléphone, tablette et ordinateur. Le pack Snack contient aussi 8 fichiers Excel à remplir.</p></details>
    <details><summary>Le guide remplace-t-il un professionnel ?</summary><p>Non. Il t'informe et t'aide à préparer tes démarches, mais il ne remplace pas un avocat, un expert-comptable, un architecte ou un notaire.</p></details>
    <details><summary>Le paiement est-il sécurisé ?</summary><p>Sur le vrai site, oui : il passe par Stripe et nous ne voyons jamais ta carte. Sur cette démo, aucun paiement n'est fait.</p></details>
    <details><summary>Je n'ai rien reçu, que faire ?</summary><p>Vérifie tes spams, puis écris-nous à l'adresse de contact avec ton numéro de commande.</p></details>
@@ -420,7 +441,7 @@ footer .copy{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18p
  </div></div>
 
  <div class="band final" style="padding-top:0"><div class="wrap"><div class="box">
-  <div><h2>Ton projet mérite un bon départ.</h2><p class="lead">Les 2 guides pour 29 € au lieu de 38 €.</p><div class="btns"><a class="btn buy" href="#guide-pack-premier-pas">Voir le pack →</a><a class="btn sec" href="#checklist">Commencer par la checklist gratuite</a></div></div>
+  <div><h2>Ton commerce mérite un bon départ.</h2><p class="lead">Un pack complet pour ton métier : 29 €, une seule fois.</p><div class="btns"><a class="btn buy" href="#metiers">Choisir mon métier →</a><a class="btn sec" href="#checklist">Commencer par une check-list gratuite</a></div></div>
   <svg class="ill" viewBox="0 0 300 220" aria-hidden="true"><g fill="none" stroke="#17171a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M20 190q60-10 90-50t80-60" stroke-dasharray="4 9"/><path d="M190 64l92-40l-36 96l-22-30z" fill="#fff"/><path d="M224 90l58-66M224 90l-6 34l18-16" fill="#ffd447"/><circle cx="60" cy="60" r="22" fill="#ffd447"/><path d="M30 200h60" /><path d="M150 180l4 10l10 4l-10 4l-4 10l-4-10l-10-4l10-4z" fill="#ff7a59" stroke-width="2"/></g></svg>
  </div></div></div>
 </section>
@@ -438,8 +459,8 @@ footer .copy{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18p
 
 <!-- ======== CHECKLIST ======== -->
 <section class="view band" id="view-checklist"><div class="wrap free">
- <div class="paper"><div class="bgt"></div><img src="img/checklist-apercu.jpg" alt="Aperçu de la checklist gratuite"></div>
- <div><span class="tag c">Gratuit</span><h1>La checklist gratuite</h1><p class="lead">Les étapes pour créer ton entreprise, de l'idée aux premiers mois. 2 pages à cocher.</p><div class="formcard" data-form></div></div>
+ <div class="paper"><div class="bgt"></div><img data-ci src="img/checklist-controle-hygiene-apercu.jpg" alt=""></div>
+ <div><span class="tag c">Gratuit</span><h1>La check-list de ton métier</h1><div class="picks" data-picks role="group" aria-label="Choisis ton métier"></div><p class="lead" data-cd aria-live="polite"></p><div class="formcard" data-form></div></div>
 </div></section>
 
 <!-- ======== PRODUIT ======== -->
@@ -462,14 +483,14 @@ footer .copy{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18p
 
 <!-- ======== PAGES LÉGALES ======== -->
 <section class="view band" id="view-mentions"><div class="wrap legal"><div class="todo">Page à compléter et à faire relire avant toute vente réelle.</div><h1>Mentions légales</h1><h3>Éditeur du site</h3><p>Nom ou raison sociale, statut, adresse, SIRET, email de contact : à compléter.</p><h3>Hébergeur</h3><p>Nom, adresse, téléphone : à compléter.</p><h3>Propriété intellectuelle</h3><p>Les guides et les textes du site sont protégés. Toute copie ou revente est interdite.</p></div></section>
-<section class="view band" id="view-cgv"><div class="wrap legal"><div class="todo">Page à compléter et à faire relire avant toute vente réelle.</div><h1>Conditions générales de vente</h1><h3>Produits</h3><p>Guides numériques au format PDF.</p><h3>Prix</h3><p>En euros. Mention TVA : à compléter.</p><h3>Livraison</h3><p>Par email, avec un lien de téléchargement valable 7 jours et 5 téléchargements.</p><h3>Droit de rétractation</h3><p>Pour un contenu numérique fourni immédiatement, le client demande l'exécution immédiate et reconnaît perdre son droit de rétractation. À faire valider.</p><h3>Médiation de la consommation</h3><p>Médiateur : à compléter.</p></div></section>
+<section class="view band" id="view-cgv"><div class="wrap legal"><div class="todo">Page à compléter et à faire relire avant toute vente réelle.</div><h1>Conditions générales de vente</h1><h3>Produits</h3><p>Guides numériques au format PDF et, pour le pack Snack, fichiers Excel.</p><h3>Prix</h3><p>En euros. Mention TVA : à compléter.</p><h3>Livraison</h3><p>Par email, avec un lien de téléchargement valable 7 jours et 5 téléchargements.</p><h3>Droit de rétractation</h3><p>Pour un contenu numérique fourni immédiatement, le client demande l'exécution immédiate et reconnaît perdre son droit de rétractation. À faire valider.</p><h3>Médiation de la consommation</h3><p>Médiateur : à compléter.</p></div></section>
 <section class="view band" id="view-confidentialite"><div class="wrap legal"><div class="todo">Page à compléter et à faire relire avant toute vente réelle.</div><h1>Confidentialité</h1><p>Données collectées : email, prénom facultatif, données de commande. Les données de carte sont traitées par Stripe, jamais par nous.</p><p>Usage : livrer les guides, envoyer la checklist, et emails commerciaux seulement avec ton accord.</p><p>Tes droits : accès, rectification, effacement, opposition, retrait du consentement, réclamation auprès de la CNIL.</p><p>Durée de conservation, sous-traitants, transferts hors UE : à compléter.</p></div></section>
 </main>
 
 <footer><div class="wrap">
- <div><a class="logo" href="#accueil" style="display:flex;margin-bottom:12px"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#ffd447" stroke="#17171a" stroke-width="2"/><path d="M8 24h6v-5h5v-5h7" fill="none" stroke="#17171a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Premier Pas</a><p>Nos guides informent, ils ne remplacent pas un professionnel (avocat, expert-comptable, architecte, notaire).</p><p>Contact : [TON-EMAIL]</p></div>
- <div><h4>Guides</h4><a href="#guide-creer-son-entreprise">Créer son entreprise</a><a href="#guide-urbanisme-projet-travaux">Urbanisme et travaux</a><a href="#guide-pack-premier-pas">Le pack</a><a href="#checklist">Checklist gratuite</a></div>
- <div><h4>Infos</h4><a href="#mentions">Mentions légales</a><a href="#cgv">CGV</a><a href="#confidentialite">Confidentialité</a><a href="#admin">Admin (démo)</a></div>
+ <div><a class="logo" href="#accueil" style="display:flex;margin-bottom:12px"><img src="img/logo.svg" width="36" height="36" alt="">Premier Pas</a><p>Nos guides informent, ils ne remplacent pas un professionnel (avocat, expert-comptable, architecte, notaire).</p><p>Contact : adresse à venir (voir les <a href="#mentions" style="display:inline">mentions légales</a>).</p></div>
+ <div><h4>Guides</h4><a href="#guide-pack-snack">Pack Snack</a><a href="#guide-pack-coiffeur">Pack Coiffeur</a><a href="#guide-creer-son-entreprise">Créer son entreprise</a><a href="#guide-urbanisme-projet-travaux">Urbanisme et travaux</a><a href="#checklist">Check-lists gratuites</a></div>
+ <div><h4>Infos</h4><a href="#mentions">Mentions légales</a><a href="#cgv">CGV</a><a href="#confidentialite">Confidentialité</a></div>
  <div class="copy">© Premier Pas <span id="year"></span> · Site de démonstration</div>
 </div></footer>
 
@@ -486,6 +507,43 @@ const now=()=>{const d=new Date();return today()+' '+p2(d.getHours())+':'+p2(d.g
 const ARROW='<svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 const BOOKS=[
+ {id:'pack-snack',theme:'Pack Snack',beta:1,titre:'Le pack Snack',sous:"Les 3 guides et les fichiers prêts à remplir pour tenir un snack sereinement : l'hygiène, ton premier salarié et ton document unique.",court:"Burgers, sandwichs, tacos, kebabs, pizzas, sur place ou à emporter : l'essentiel pour ton snack.",prix:2900,avant:4200,pages:222,img:['snack-hygiene','snack-salarie','snack-duerp'],c:'c3',pack:['snack-hygiene','snack-premier-salarie','snack-document-unique'],
+  plus:"Les 8 fichiers Excel et l'affiche",resume:["3 guides : hygiène, premier salarié, document unique","8 fichiers Excel prêts à remplir","L'affiche « Quand se laver les mains ? »"],
+  contenu:['Relevés de températures','Plan de nettoyage','Traçabilité et réception','Tableau des allergènes','Planning et heures','Suivi des congés','Document unique du snack','Tableau de bord',"Affiche A4 « Quand se laver les mains ? »"],
+  apercu:[],pour:["Tu tiens un snack et tu veux avancer sur l'hygiène, l'embauche et la sécurité","Tu veux des fichiers prêts à remplir, pas une page blanche","Tu veux les 3 guides au meilleur prix"],toc:[],extrait:''},
+ {id:'snack-hygiene',theme:'Pack Snack',beta:1,titre:"Contrôle d'hygiène sans stress",sous:"Tout ce que le contrôleur va regarder dans ton snack, et comment être prêt.",court:"Contrôle, PMS, chaîne du froid, traçabilité, nettoyage, allergènes : prêt le jour où le contrôleur entre.",prix:1400,pages:90,img:['snack-hygiene'],c:'c2',
+  apercu:['p3','p8','p25','p40','p87'],
+  pour:["Tu tiens un snack, seul ou avec une petite équipe","Tu veux savoir ce que l'hygiène te demande vraiment","Tu veux être prêt le jour d'un contrôle sans prévenir"],
+  toc:['Avant de commencer','Qui contrôle et comment ça se passe',"Les niveaux de résultat et ce qu'ils signifient",'La formation hygiène obligatoire','Le plan de maîtrise sanitaire expliqué simplement',"Les bonnes pratiques d'hygiène au quotidien",'La chaîne du froid et les relevés de températures','La traçabilité des produits','Le nettoyage et la désinfection','Les allergènes : affichage et information du client','Les nuisibles','La check-list de la veille du contrôle','Que faire après un contrôle défavorable',"Récap en une page et plan d'action sur 7 jours"],
+  extrait:"Un contrôleur de la DDPP peut entrer sans prévenir. Ce qu'il demande, ce sont des preuves écrites : ce que tu fais d'habitude doit se voir sur tes fiches."},
+ {id:'snack-premier-salarie',theme:'Pack Snack',beta:1,titre:'Ton premier salarié sans galère',sous:"Tout ce qu'il faut faire pour embaucher dans ton snack, dans le bon ordre, sans rien oublier.",court:"Contrat, convention collective, DPAE, registre, visite médicale, mutuelle, planning, congés, paie.",prix:1400,pages:74,img:['snack-salarie'],c:'c1',
+  apercu:['p3','p7','p18','p60','p71'],
+  pour:["Tu vas embaucher pour la première fois dans ton snack","Tu ne sais pas quel contrat choisir","Tu veux faire les démarches dans le bon ordre"],
+  toc:['Avant de commencer',"Avant d'embaucher : quel contrat choisir ?",'La convention collective : ton deuxième code du travail','Les démarches avant le premier jour',"Le contrat de travail : ce qu'il doit contenir",'Le registre unique du personnel','Les affichages obligatoires','La visite médicale (VIP)',"La mutuelle d'entreprise",'Planning, heures sup et repos','Les congés payés','La fiche de paie et la DSN','Les erreurs qui coûtent cher',"Récap en une page et plan d'action sur 7 jours"],
+  extrait:"Embaucher, ce n'est pas seulement trouver la bonne personne : il y a des démarches à faire avant le premier jour. Ce guide te les donne dans l'ordre, une par une."},
+ {id:'snack-document-unique',theme:'Pack Snack',beta:1,titre:'Document unique et ergonomie',sous:"Repérer les risques de ton snack, protéger ton équipe, et faire ton document unique sans y passer tes nuits.",court:"Les risques d'un snack, la méthode en 5 étapes, l'ergonomie, les protections et un exemple ligne par ligne.",prix:1400,pages:58,img:['snack-duerp'],c:'c3',
+  apercu:['p3','p6','p15','p17','p54'],
+  pour:["Tu as (ou vas avoir) au moins un salarié","Tu veux faire ton document unique toi-même","Tu veux protéger ton équipe des brûlures, coupures et douleurs"],
+  toc:['Avant de commencer',"Le document unique, c'est quoi ?",'Ce que tu risques sans document unique','La méthode en 5 étapes',"Les risques d'un snack","L'ergonomie, concrètement",'Les équipements de protection','Trousse de secours, incendie, extincteurs','Un document unique de snack, ligne par ligne',"Le plan d'action et le suivi","Récap en une page et plan d'action sur 7 jours"],
+  extrait:"Le document unique, c'est la liste des risques de ton snack et de ce que tu fais pour les réduire. La méthode en 5 étapes du guide t'aide à le remplir toi-même."},
+ {id:'pack-coiffeur',theme:'Pack Coiffeur',beta:1,titre:'Le pack Coiffeur',sous:"Les 3 guides de ton salon : les règles à respecter, ta première apprentie et ton document unique.",court:"Salon femme, homme, mixte ou barbier : les règles, l'embauche et la santé au travail, expliquées simplement.",prix:2900,avant:4200,pages:161,img:['coiffeur-regle','coiffeur-apprentie','coiffeur-duerp'],c:'c1',pack:['coiffeur-salon-en-regle','coiffeur-premiere-apprentie','coiffeur-document-unique'],
+  resume:["Ton salon en règle : diplôme, prix, notes, musique, local","Ta première apprentie sans galère","Document unique et santé au salon"],
+  apercu:[],pour:["Tu tiens un salon de coiffure, ou tu vas en ouvrir un","Tu veux prendre une apprentie ou une salariée","Tu veux les 3 guides au meilleur prix"],toc:[],extrait:''},
+ {id:'coiffeur-salon-en-regle',theme:'Pack Coiffeur',beta:1,titre:'Ton salon en règle',sous:"Diplôme, prix, notes, musique, local, assurances : ce que ton salon doit respecter, expliqué simplement.",court:"Diplôme, affichage des prix, notes, Sacem, sécurité du local, assurances : le tour complet de ton salon.",prix:1400,pages:59,img:['coiffeur-regle'],c:'c1',
+  apercu:['p7','p14','p17','p56'],
+  pour:["Tu tiens un salon, ou tu vas en ouvrir un","Tu veux savoir ce que tu dois afficher et remettre à tes clientes","Tu veux une check-list à ranger dans ton classeur"],
+  toc:['Avant de commencer','Qui a le droit de coiffer ?','Les 3 affichages de prix obligatoires','La note à remettre à ta cliente','La musique dans ton salon : Sacem et Spré','Ton local : un ERP',"L'hygiène du salon : les bonnes pratiques",'Les assurances : ce qui est conseillé','La check-list « Mon salon est en règle »',"Récap en une page et plan d'action sur 7 jours"],
+  extrait:"Afficher seulement à l'intérieur ne suffit pas. La vitrine compte aussi : la cliente doit voir tes prix avant d'entrer."},
+ {id:'coiffeur-premiere-apprentie',theme:'Pack Coiffeur',beta:1,titre:'Ta première apprentie sans galère',sous:"Contrat, aides, salaire, horaires, démarches : embaucher une apprentie (ou une salariée) pas à pas.",court:"Apprentie ou salariée, convention collective, aides, contrat, salaire, horaires, paie.",prix:1400,pages:58,img:['coiffeur-apprentie'],c:'c3',
+  apercu:['p6','p17','p27','p55'],
+  pour:["Tu veux prendre ta première apprentie","Tu hésites entre une apprentie et une salariée","Tu veux faire les démarches dans le bon ordre"],
+  toc:['Avant de commencer','Apprentie ou salariée : que choisir ?','La convention collective de la coiffure','Les aides pour embaucher une apprentie',"Le contrat d'apprentissage pas à pas",'Le salaire de ton apprentie','Une apprentie mineure : horaires et repos','Les démarches avant le 1er jour','Planning, heures sup et congés','La fiche de paie et la DSN','Les erreurs qui coûtent cher',"Récap en une page et plan d'action sur 7 jours"],
+  extrait:"L'aide réduit fortement le coût de la 1re année. Mais dès la 2e année, tu paies tout le salaire seule, et ce salaire augmente. Il faut le prévoir dès le départ."},
+ {id:'coiffeur-document-unique',theme:'Pack Coiffeur',beta:1,titre:'Document unique et santé au salon',sous:"Produits, dos, chutes, stress : protéger ton équipe et faire ton document unique avec l'outil gratuit OiRA.",court:"Les risques d'un salon, les produits, le dos, les chutes, et ton document unique avec OiRA Coiffure.",prix:1400,pages:44,img:['coiffeur-duerp'],c:'c2',
+  apercu:['p6','p16','p21','p41'],
+  pour:["Tu as (ou vas avoir) au moins une salariée ou une apprentie","Tu veux faire ton document unique toi-même","Tu veux éviter les allergies et le mal de dos"],
+  toc:['Avant de commencer',"Le document unique : c'est quoi, pourquoi ?","Les risques d'un salon de coiffure",'Produits chimiques et allergies','Le dos, les épaules, les poignets','Les chutes et les sols mouillés',"Le stress et l'organisation des journées",'Faire ton document unique avec OiRA Coiffure','Un document unique de salon, ligne par ligne',"Récap en une page et plan d'action sur 7 jours"],
+  extrait:"Le document unique, c'est réfléchir avant l'accident. Il t'oblige à regarder ton salon avec les yeux d'une salariée : le dos penché au bac, les mains dans les produits, le sol mouillé."},
  {id:'creer-son-entreprise',theme:'Créer son entreprise',titre:'Créer son entreprise en France, pas à pas',sous:"De l'idée au premier client : choisir ton statut, faire tes démarches, comprendre tes impôts et éviter les erreurs du débutant.",court:"Statut, aides, immatriculation, impôts, premiers clients : toutes les étapes, expliquées simplement.",prix:1900,pages:40,img:['creation'],c:'c1',
   apercu:['p3','p6','p11','p15','p24'],
   pour:["Tu as une idée d'activité et tu ne sais pas par où commencer","Tu hésites entre micro-entreprise et société","Tu veux comprendre ce que tu vas vraiment payer"],
@@ -497,24 +555,7 @@ const BOOKS=[
   toc:['Avant de commencer','Comprendre le PLU','Quelle autorisation pour tes travaux ?',"Le certificat d'urbanisme",'La déclaration préalable (DP)','Le permis de construire (PC)','Monter un dossier solide','Tous les délais sur une page',"Après l'accord : du panneau à la fin des travaux",'Recours, contrôles et sanctions','Les 10 erreurs à éviter','Récapitulatif, glossaire et sources'],
   extrait:"Le délai de recours de tes voisins ne commence qu'au premier jour d'affichage sur ton terrain. Un panneau conforme, posé dès l'accord et photographié régulièrement, est ton meilleur bouclier."},
  {id:'pack-premier-pas',theme:'Pack',titre:'Le pack Premier Pas',sous:"Les deux guides ensemble : créer ton entreprise et réussir ton projet de travaux.",court:"Les 2 guides réunis : 79 pages pour avancer sur tes deux projets.",prix:2900,avant:3800,pages:79,img:['creation','urbanisme'],c:'c3',pack:['creer-son-entreprise','urbanisme-projet-travaux'],
-  apercu:[],pour:["Tu lances une activité et tu as aussi un projet de travaux","Tu veux les deux guides au meilleur prix"],toc:[],extrait:''},
- {id:'snack-hygiene',theme:'Pack Snack',beta:1,titre:"Contrôle d'hygiène sans stress",sous:"Tout ce que le contrôleur va regarder dans ton snack, et comment être prêt.",court:"Contrôle, PMS, chaîne du froid, traçabilité, nettoyage, allergènes : prêt le jour où le contrôleur entre.",prix:1400,pages:90,img:['snack-hygiene'],c:'c2',
-  apercu:['p3','p8','p25','p40','p87'],
-  pour:["Tu tiens un snack, seul ou avec une petite équipe","Tu veux savoir ce que l'hygiène te demande vraiment","Tu veux être prêt le jour d'un contrôle sans prévenir"],
-  toc:['Avant de commencer','Qui contrôle et comment ça se passe',"Les niveaux de résultat et ce qu'ils signifient",'La formation hygiène obligatoire','Le plan de maîtrise sanitaire expliqué simplement',"Les bonnes pratiques d'hygiène au quotidien",'La chaîne du froid et les relevés de températures','La traçabilité des produits','Le nettoyage et la désinfection','Les allergènes : affichage et information du client','Les nuisibles','La check-list de la veille du contrôle','Que faire après un contrôle défavorable',"Récap en une page et plan d'action sur 7 jours"],
-  extrait:"Un contrôleur de la DDPP peut entrer sans prévenir. Ce qu'il demande, ce sont des preuves écrites : ce que tu fais d'habitude doit se voir sur tes fiches."},
- {id:'snack-premier-salarie',theme:'Pack Snack',beta:1,titre:'Ton premier salarié sans galère',sous:"Tout ce qu'il faut faire pour embaucher dans ton snack, dans le bon ordre, sans rien oublier.",court:"Contrat, convention collective, DPAE, registre, visite médicale, mutuelle, planning, congés, paie.",prix:1400,pages:74,img:['snack-salarie'],c:'c1',
-  apercu:['p3','p7','p18','p60','p71'],
-  pour:["Tu vas embaucher pour la première fois dans ton snack","Tu ne sais pas quel contrat choisir","Tu veux faire les démarches dans le bon ordre"],
-  toc:['Avant de commencer',"Avant d'embaucher : quel contrat choisir ?",'La convention collective : ton deuxième code du travail','Les démarches avant le premier jour',"Le contrat de travail : ce qu'il doit contenir",'Le registre unique du personnel','Les affichages obligatoires','La visite médicale (VIP)',"La mutuelle d'entreprise",'Planning, heures sup et repos','Les congés payés','La fiche de paie et la DSN','Les erreurs qui coûtent cher',"Récap en une page et plan d'action sur 7 jours"],
-  extrait:"Embaucher, ce n'est pas seulement trouver la bonne personne : il y a des démarches à faire avant le premier jour. Ce guide te les donne dans l'ordre, une par une."},
- {id:'snack-document-unique',theme:'Pack Snack',beta:1,titre:'Document unique et ergonomie',sous:"Repérer les risques de ton snack, protéger ton équipe, et faire ton document unique sans y passer tes nuits.",court:"Les risques d'un snack, la méthode en 5 étapes, l'ergonomie, les protections et un exemple ligne par ligne.",prix:1400,pages:57,img:['snack-duerp'],c:'c3',
-  apercu:['p3','p6','p15','p17','p54'],
-  pour:["Tu as (ou vas avoir) au moins un salarié","Tu veux faire ton document unique toi-même","Tu veux protéger ton équipe des brûlures, coupures et douleurs"],
-  toc:['Avant de commencer',"Le document unique, c'est quoi ?",'Ce que tu risques sans document unique','La méthode en 5 étapes',"Les risques d'un snack","L'ergonomie, concrètement",'Les équipements de protection','Trousse de secours, incendie, extincteurs','Un document unique de snack, ligne par ligne',"Le plan d'action et le suivi","Récap en une page et plan d'action sur 7 jours"],
-  extrait:"Le document unique, c'est la liste des risques de ton snack et de ce que tu fais pour les réduire. La méthode en 5 étapes du guide t'aide à le remplir toi-même."},
- {id:'pack-snack',theme:'Pack Snack',beta:1,titre:'Le pack Snack',sous:"Les 3 guides pour tenir un snack sereinement : l'hygiène, ton premier salarié et ton document unique.",court:"Les 3 guides du snack réunis : hygiène, premier salarié, document unique.",prix:2900,avant:4200,pages:221,img:['snack-hygiene','snack-salarie','snack-duerp'],c:'c3',pack:['snack-hygiene','snack-premier-salarie','snack-document-unique'],
-  apercu:[],pour:["Tu tiens un snack et tu veux être en règle sur tout","Tu veux les 3 guides au meilleur prix"],toc:[],extrait:''}
+  apercu:[],pour:["Tu lances une activité et tu as aussi un projet de travaux","Tu veux les deux guides au meilleur prix"],toc:[],extrait:''}
 ];
 const B=id=>BOOKS.find(b=>b.id===id);
 const book3=(i,alt)=>`<div class="b3"><div class="bk"></div><div class="s"></div><div class="p"></div><div class="f"><img src="img/${i}-couverture.jpg" alt="${esc(alt||'')}" loading="lazy"></div></div>`;
@@ -522,19 +563,22 @@ const vis=b=>b.img.length>2?`<div class="trio">${b.img.map(i=>book3(i)).join('')
 const SOON='<span class="soon">Bientôt</span>';
 const priceHTML=b=>`${eur(b.prix)}${b.avant?`<s>${eur(b.avant)}</s>`:''}`;
 const DECO=`<svg class="deco" viewBox="0 0 300 290" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#17171a" stroke-width="2" stroke-linecap="round"><circle cx="40" cy="240" r="16" fill="#ff7a59"/><path d="M256 50l4 9l9 4l-9 4l-4 9l-4-9l-9-4l9-4z" fill="#ffd447"/><path d="M30 70q14-12 28 0t28 0" /><circle cx="262" cy="236" r="7" fill="#fff"/></g></svg>`;
-const cardHTML=b=>`<a class="pc" href="#guide-${b.id}"><div class="vis ${b.c}">${DECO}${b.beta&&!b.pack?'<span class="badge hot">Nouveau · Pack Snack</span>':b.pack?`<span class="badge hot">Économise ${eur(b.avant-b.prix).replace(',00','')}</span>`:`<span class="badge">${esc(b.theme)}</span>`}${vis(b)}</div><div class="bd"><div class="meta"><span>${b.pages} pages</span><span>PDF</span><span>${b.beta?'Version 0.9':'À jour au 16/12/2026'}</span></div><h3>${esc(b.titre)}</h3><p>${esc(b.court)}</p><div class="foot"><span class="price">${priceHTML(b)}</span><span class="go">Découvrir ${ARROW}</span></div></div></a>`;
+const cardHTML=b=>`<a class="pc${b.resume?' wide':''}" href="#guide-${b.id}"><div class="vis ${b.c}">${DECO}${b.beta&&!b.pack?`<span class="badge hot">${esc(b.theme)}</span>`:b.pack?`<span class="badge hot">Économise ${eur(b.avant-b.prix).replace(',00','')}</span>`:`<span class="badge">${esc(b.theme)}</span>`}${vis(b)}</div><div class="bd"><div class="meta"><span>${b.pages} pages</span><span>${b.contenu?'PDF + Excel':'PDF'}</span><span>${b.beta?'Version 0.9':'À jour au 16/12/2026'}</span></div><h3>${esc(b.titre)}</h3><p>${esc(b.court)}</p>${b.resume?`<ul class="inc">${b.resume.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="foot"><span class="price">${priceHTML(b)}</span><span class="go">Découvrir ${ARROW}</span></div></div></a>`;
 $('#home-cards').innerHTML=BOOKS.filter(b=>!b.beta).map(cardHTML).join('');
-$('#home-snack').innerHTML=BOOKS.filter(b=>b.beta).map(cardHTML).join('');
+$('#home-packs').innerHTML=BOOKS.filter(b=>b.resume).map(cardHTML).join('');
+const SOLO=BOOKS.filter(b=>!b.pack);
+$('#st-guides').textContent=SOLO.length;$('#st-guides-l').textContent=`guides, dont ${SOLO.filter(b=>b.beta).length} en version 0.9`;
+$('#st-pages').textContent=SOLO.reduce((n,b)=>n+b.pages,0);
 $('#year').textContent=new Date().getFullYear();
 
-const TOPICS=['Micro-entreprise','Acre','Statut juridique','TVA','Cotisations','Immatriculation','Premiers clients','Factures','PLU','Déclaration préalable','Permis de construire','Certificat d\'urbanisme','Affichage du permis','Taxe d\'aménagement','Recours des voisins','Hygiène du snack','Chaîne du froid','Premier salarié','DPAE','Document unique'];
+const TOPICS=['Hygiène du snack','Affichage des prix','Première apprentie','Allergènes','Musique au salon','Micro-entreprise','Acre','Statut juridique','TVA','Cotisations','Immatriculation','Premiers clients','Factures','PLU','Déclaration préalable','Permis de construire','Certificat d\'urbanisme','Affichage du permis','Taxe d\'aménagement','Recours des voisins','Chaîne du froid','Premier salarié','DPAE','Document unique'];
 $('#mq').innerHTML=[...TOPICS,...TOPICS].map(t=>`<span>${esc(t)}</span>`).join('');
 
 const PLANS=[
- {b:BOOKS[0],li:['40 pages illustrées','Statut, aides, impôts, premiers clients','Check-lists et sources officielles']},
- {b:BOOKS[2],best:true,li:['Les 2 guides (79 pages)','9 € d\'économie','Tout pour lancer ton activité et tes travaux']},
- {b:BOOKS[1],li:['39 pages illustrées','PLU, DP, permis, délais, recours','Check-lists et sources officielles']}];
-$('#plans').innerHTML=PLANS.map(p=>`<div class="plan ${p.best?'best':''}">${p.best?'<span class="tagp">Le plus complet</span>':''}<h3>${esc(p.b.pack?'Le pack (2 guides)':p.b.theme)}</h3><div class="price">${priceHTML(p.b)}</div><p class="small">paiement unique</p><ul>${p.li.map(l=>`<li>${esc(l)}</li>`).join('')}</ul><a class="btn ${p.best?'buy':'sec'}" href="#guide-${p.b.id}">Choisir</a></div>`).join('');
+ {b:B('pack-coiffeur'),li:['3 guides (161 pages)','Règles du salon, apprentie, document unique',"13 € d'économie par rapport aux 3 guides séparés"]},
+ {b:B('pack-snack'),best:true,li:['3 guides (222 pages)',"8 fichiers Excel et l'affiche « lavage des mains »","13 € d'économie par rapport aux 3 guides séparés"]},
+ {b:B('pack-premier-pas'),li:['2 guides (79 pages)','Créer ton entreprise et réussir tes travaux',"9 € d'économie par rapport aux 2 guides séparés"]}];
+$('#plans').innerHTML=PLANS.map(p=>`<div class="plan ${p.best?'best':''}">${p.best?'<span class="tagp">Le plus complet</span>':''}<h3>${esc(p.b.titre)}</h3><div class="price">${priceHTML(p.b)}</div><p class="small">paiement unique</p><ul>${p.li.map(l=>`<li>${esc(l)}</li>`).join('')}</ul><a class="btn ${p.best?'buy':'sec'}" href="#guide-${p.b.id}">Choisir</a></div>`).join('');
 
 /* livres qui suivent la souris */
 const shelf=$('#shelf');
@@ -553,6 +597,7 @@ const views=['accueil','catalogue','quiz','checklist','produit','merci','admin',
 function route(){
  const h=location.hash.slice(1)||'accueil';
  let v=h,book=null;
+ if(h.startsWith('checklist-')&&CHECKS[h.slice(10)]){v='checklist';pickCheck(h.slice(10))}
  if(h.startsWith('guide-')){book=B(h.slice(6));v='produit'}
  if(!views.includes(v))v='accueil';
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='view-'+v));
@@ -562,21 +607,22 @@ function route(){
  if(v==='catalogue')renderCat();
  if(v==='admin')renderAdmin();
  if(v==='merci')renderMerci();
- window.scrollTo(0,0);
+ if(h==='metiers')$('#metiers').scrollIntoView({behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});
 }
 addEventListener('hashchange',route);
+document.addEventListener('click',e=>{if(e.target.closest('a[href="#metiers"]')&&location.hash==='#metiers'){e.preventDefault();route()}});
 $('#burger').onclick=()=>{const o=$('#nav').classList.toggle('open');$('#burger').setAttribute('aria-expanded',o)};
 
 /* catalogue */
 let theme='Tous';
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-$('#pills').innerHTML=['Tous','Créer son entreprise','Urbanisme et travaux','Pack','Pack Snack'].map(t=>`<button class="pill" data-t="${esc(t)}" aria-pressed="${t==='Tous'}">${esc(t)}</button>`).join('');
+$('#pills').innerHTML=['Tous',...new Set(BOOKS.map(b=>b.theme))].map(t=>`<button class="pill" data-t="${esc(t)}" aria-pressed="${t==='Tous'}">${esc(t)}</button>`).join('');
 $('#pills').onclick=e=>{const b=e.target.closest('.pill');if(!b)return;theme=b.dataset.t;$$('.pill').forEach(p=>p.setAttribute('aria-pressed',p===b));renderCat()};
 $('#q').oninput=renderCat;
 $('#cat-all').onclick=()=>{$('#q').value='';theme='Tous';$$('.pill').forEach(p=>p.setAttribute('aria-pressed',p.dataset.t==='Tous'));renderCat()};
 function renderCat(){
  const q=norm($('#q').value.trim());
- const list=BOOKS.filter(b=>(theme==='Tous'||b.theme===theme)&&(!q||norm([b.titre,b.sous,b.court,...b.toc].join(' ')).includes(q)));
+ const list=BOOKS.filter(b=>(theme==='Tous'||b.theme===theme)&&(!q||norm([b.titre,b.sous,b.court,...b.toc,...(b.contenu||[]),...(b.resume||[])].join(' ')).includes(q)));
  $('#cat-cards').innerHTML=list.map(cardHTML).join('');$('#cat-empty').hidden=list.length>0;
 }
 
@@ -587,9 +633,9 @@ function renderProduct(b){
  curBook=b;
  if(!b){$('#p-hero').innerHTML='';$('#p-main').innerHTML='<h1>Ce guide n\'existe pas (ou plus).</h1><a class="btn sec" href="#catalogue">Voir le catalogue</a>';$('#p-side').innerHTML='';$('.mbar').hidden=true;return}
  $('.mbar').hidden=!!b.soon;$('.mbar').style.display=b.soon?'none':'';$('#m-price').innerHTML=priceHTML(b);
- const BUYROW=b.soon?`<div class="buyrow"><span class="price">${priceHTML(b)}</span><span class="soonbox">Bientôt disponible</span></div><p class="small" style="margin-top:14px">Guide en cours de vérification par un professionnel. Il sera en vente une fois validé.</p>`:`<div class="buyrow"><span class="price">${priceHTML(b)}</span><button class="buy" data-buy>Acheter maintenant ${ARROW}</button></div><p class="small" style="margin-top:14px">PDF envoyé par email · Paiement simulé dans cette démo${b.beta?'<br>Version 0.9 : en cours de vérification par un professionnel.':''}</p>`;
- $('#p-hero').innerHTML=`<div class="phero ${b.c}"><div class="stage">${DECO}${vis(b)}</div><div><span class="tag">${esc(b.theme)}</span><h1>${esc(b.titre)}</h1><p class="lead">${esc(b.sous)}</p><div class="chips"><span>${b.pages} pages</span><span>PDF</span><span>${b.beta?'Version 0.9':'À jour au 16/12/2026'}</span><span>Sources officielles</span></div>${BUYROW}</div></div>`;
- const inc=b.pack?`<h2>Les ${b.pack.length} guides inclus</h2><div class="prods" style="margin-top:20px">${b.pack.map(id=>cardHTML(B(id))).join('')}</div>`:'';
+ const BUYROW=b.soon?`<div class="buyrow"><span class="price">${priceHTML(b)}</span><span class="soonbox">Bientôt disponible</span></div><p class="small" style="margin-top:14px">Guide en cours de vérification par un professionnel. Il sera en vente une fois validé.</p>`:`<div class="buyrow"><span class="price">${priceHTML(b)}</span><button class="buy" data-buy>Acheter maintenant ${ARROW}</button></div><p class="small" style="margin-top:14px">${b.contenu?'PDF et fichiers Excel envoyés':'PDF envoyé'} par email · Paiement simulé dans cette démo${b.beta?'<br>Version 0.9 : en cours de vérification par un professionnel.':''}</p>`;
+ $('#p-hero').innerHTML=`<div class="phero ${b.c}"><div class="stage">${DECO}${vis(b)}</div><div><span class="tag">${esc(b.theme)}</span><h1>${esc(b.titre)}</h1><p class="lead">${esc(b.sous)}</p><div class="chips"><span>${b.pages} pages</span><span>${b.contenu?'PDF + Excel':'PDF'}</span><span>${b.beta?'Version 0.9':'À jour au 16/12/2026'}</span><span>Sources officielles</span></div>${BUYROW}</div></div>`;
+ const inc=(b.contenu?`<h2>Les fichiers prêts à l'emploi</h2><p>8 fichiers Excel, chacun avec un mode d'emploi et un exemple rempli, et une affiche à imprimer.</p><ol class="toc" style="margin-bottom:48px">${b.contenu.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>`:'')+(b.pack?`<h2>Les ${b.pack.length} guides inclus</h2><div class="prods" style="margin-top:20px">${b.pack.map(id=>cardHTML(B(id))).join('')}</div>`:'');
  const prev=b.apercu.length?`<h2>Feuillette un aperçu</h2><div class="book" id="book" tabindex="0" aria-label="Aperçu du guide, fais défiler">${b.apercu.map((p,i)=>`<img src="img/${b.img[0]}-apercu-${p}.jpg" alt="Page d'aperçu ${i+1}" loading="lazy">`).join('')}</div><div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 48px;flex-wrap:wrap"><button class="sec" id="bk-p">← Précédente</button><span class="small" id="bk-n">Page 1 / ${b.apercu.length}</span><button class="sec" id="bk-n2">Suivante →</button></div>`:'';
  $('#p-main').innerHTML=`${prev}${b.toc.length?`<h2>Au sommaire</h2><ol class="toc">${b.toc.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>`:''}${b.extrait?`<h2 style="margin-top:48px">Un extrait</h2><blockquote>${esc(b.extrait)}</blockquote>`:''}${inc}<p class="small" style="margin-top:36px">Ce guide informe, il ne remplace pas un professionnel.</p>`;
  $('#p-side').innerHTML=`<div class="sidecard"><h3>Pour qui ?</h3><ul class="for">${b.pour.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div><div class="sidecard y"><div class="price">${priceHTML(b)}</div><p class="small">Paiement unique · PDF à vie</p>${b.soon?'<span class="soonbox" style="display:block;text-align:center">Bientôt disponible</span>':`<button class="buy" data-buy style="width:100%">Acheter ${ARROW}</button>`}<div class="lock"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="6" width="10" height="7" rx="2" fill="currentColor"/><path d="M4.5 6V4.5a2.5 2.5 0 015 0V6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Paiement Stripe sur le vrai site</div></div>`;
@@ -603,13 +649,14 @@ function renderProduct(b){
 }
 
 /* quiz */
-const QS=[{q:'Quel est ton projet ?',o:['Lancer une activité','Faire des travaux chez moi','Les deux']},{q:'Où en es-tu ?',o:['Juste une idée','Je prépare','Je me lance très bientôt']},{q:"Qu'est-ce qui te bloque le plus ?",o:['Les démarches','Les règles et les délais','Ne pas savoir par où commencer']}];
-const ENC=[["Juste une idée ? Commence par les premiers chapitres.","Tu prépares ? Les tableaux et les check-lists vont te faire gagner du temps.","Tu te lances bientôt ? Va droit aux check-lists et aux délais."],["Les démarches sont expliquées étape par étape.","Tous les délais sont réunis sur une page.","Le récapitulatif final te donne l'ordre des étapes."]];
+const QS=[{q:'Quel est ton projet ?',o:['Tenir un snack','Tenir un salon de coiffure','Créer mon entreprise','Faire des travaux chez moi','Créer mon entreprise et faire des travaux']},{q:'Où en es-tu ?',o:['Juste une idée','Je prépare','Je me lance très bientôt']},{q:"Qu'est-ce qui te bloque le plus ?",o:['Les démarches','Les règles et les délais','Ne pas savoir par où commencer']}];
+const QBOOK=['pack-snack','pack-coiffeur','creer-son-entreprise','urbanisme-projet-travaux','pack-premier-pas'];
+const ENC=[["Juste une idée ? Commence par les premiers chapitres.","Tu prépares ? Les tableaux et les check-lists vont te faire gagner du temps.","Tu te lances bientôt ? Va droit aux check-lists."],["Les démarches sont expliquées étape par étape.","Chaque règle est expliquée simplement, avec sa source officielle.","Le récapitulatif à la fin te donne l'ordre des étapes."]];
 $$('[data-quiz]').forEach(el=>{
  let step=0,ans=[];
  const draw=()=>{
   if(step<3){el.innerHTML=`<div class="bar"><i style="width:${(step/3)*100}%"></i></div><p class="small">Question ${step+1} sur 3</p><h3 style="font-size:24px">${QS[step].q}</h3><div class="opts">${QS[step].o.map((o,i)=>`<button data-i="${i}">${o}</button>`).join('')}</div>`;return}
-  const b=BOOKS[ans[0]];
+  const b=B(QBOOK[ans[0]]);
   el.innerHTML=`<div class="bar"><i style="width:100%"></i></div><div class="res"><div class="rw">${book3(b.img[0])}</div><div style="flex:1 1 220px"><p class="small" style="margin:0">Le guide fait pour toi</p><h3 style="font-size:22px">${esc(b.titre)}</h3><p>${ENC[0][ans[1]]} ${ENC[1][ans[2]]}</p><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><a class="btn buy" href="#guide-${b.id}">Voir ce guide ${ARROW}</a><button class="ghost" data-r>Recommencer</button></div></div></div>`;
  };
  el.onclick=e=>{const t=e.target.closest('button');if(!t)return;if(t.hasAttribute('data-r')){step=0;ans=[];draw();return}if(t.dataset.i!=null){ans[step]=+t.dataset.i;step++;draw()}};
@@ -630,7 +677,7 @@ async function sendReal(btn,msg,to,subject,inner,withPdf){
  if(!m){msg.textContent="L'envoi réel marche seulement quand la page est ouverte dans claude.ai.";btn.disabled=false;return}
  try{
   const input={to:[to],subject,htmlBody:mailWrap(inner)};
-  if(withPdf){const r=await fetch('checklist-gratuite.pdf');input.attachments=[{filename:'checklist-premier-pas.pdf',mimeType:'application/pdf',content:await b64(await r.blob())}]}
+  if(withPdf){const r=await fetch(withPdf.file);if(!r.ok)throw new Error('pdf');input.attachments=[{filename:withPdf.file,mimeType:'application/pdf',content:await b64(await r.blob())}]}
   await m.callTool('Gmail','send_message',input);
   msg.textContent='Email envoyé à '+to+' : regarde ta boîte de réception (et tes spams).';if(btn.textContent!==undefined)btn.textContent='Email envoyé ✓';
  }catch(e){
@@ -640,7 +687,22 @@ async function sendReal(btn,msg,to,subject,inner,withPdf){
  }
 }
 
-/* checklist gratuite */
+/* check-lists gratuites, une par métier */
+const CHECKS={
+ snack:{label:'Snack',file:'checklist-controle-hygiene.pdf',img:'checklist-controle-hygiene-apercu',titre:"Prêt pour le contrôle d'hygiène ?",desc:'28 points à cocher chaque semaine dans ton snack. 2 pages.',suite:"Le pack Snack t'explique chaque point, avec 8 fichiers Excel prêts à remplir."},
+ coiffeur:{label:'Coiffeur',file:'checklist-salon-coiffure.pdf',img:'checklist-salon-coiffure-apercu',titre:'Ton salon est-il en règle ?',desc:'Diplôme, prix, notes, musique, local : le tour de ton salon une fois par an. 2 pages.',suite:"Le pack Coiffeur t'explique chaque point, simplement."},
+ esthetique:{label:'Esthétique',file:'checklist-soins-esthetique.pdf',img:'checklist-soins-esthetique-apercu',titre:'Tes soins : permis ou interdits ?',desc:'Ce que tu peux faire avec ton CAP, ce qui demande une formation, ce qui est interdit. 1 page.',suite:'Le pack Esthétique est en préparation.'},
+ creation:{label:'Je crée mon entreprise',file:'checklist-gratuite.pdf',img:'checklist-apercu',titre:'Les étapes pour créer ton entreprise',desc:"De l'idée aux premiers mois. 2 pages à cocher.",suite:"Le guide « Créer son entreprise en France, pas à pas » t'explique chaque étape."}};
+let check='snack';
+$('#st-check').textContent=Object.keys(CHECKS).length;
+$$('[data-picks]').forEach(el=>{el.innerHTML=Object.entries(CHECKS).map(([k,c])=>`<button type="button" class="pill" data-m="${k}">${esc(c.label)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('[data-m]');if(b)pickCheck(b.dataset.m)}});
+function pickCheck(k){
+ check=k;const c=CHECKS[k];
+ $$('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===k));
+ $$('[data-ci]').forEach(i=>{i.src=`img/${c.img}.jpg`;i.alt='Aperçu de la check-list : '+c.titre});
+ $$('[data-cd]').forEach(p=>{p.innerHTML=`<b style="color:var(--ink)">${esc(c.titre)}</b><br>${esc(c.desc)}`});
+ $$('[id^="cf-out"]').forEach(o=>{o.innerHTML=''});
+}
 let dl=null;
 const okEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 $$('[data-form]').forEach((el,k)=>{
@@ -648,7 +710,7 @@ $$('[data-form]').forEach((el,k)=>{
  el.innerHTML=`<form novalidate><label for="cf-p${k}" style="margin-top:0">Ton prénom (facultatif)</label><input id="cf-p${k}" type="text" autocomplete="given-name">
  <label for="cf-e${k}">Ton email</label><input id="cf-e${k}" type="email" autocomplete="email" placeholder="prenom@exemple.fr"><div class="err" id="cf-err${k}"></div>
  <label class="check"><input type="checkbox" id="cf-c${k}"><span>J'accepte de recevoir de temps en temps des emails de Premier Pas (conseils, nouveaux guides). Je peux me désinscrire à tout moment.</span></label>
- <button class="buy" type="submit" style="width:100%">Recevoir ma checklist ${ARROW}</button><p class="small" style="margin:10px 0 0">Ton email sert à t'envoyer la checklist. Détails dans notre <a href="#confidentialite">politique de confidentialité</a>.</p></form><div id="cf-out${k}"></div>`;
+ <button class="buy" type="submit" style="width:100%">Recevoir ma check-list ${ARROW}</button><p class="small" style="margin:10px 0 0">Ton email sert à t'envoyer la checklist. Détails dans notre <a href="#confidentialite">politique de confidentialité</a>.</p></form><div id="cf-out${k}"></div>`;
  el.querySelector('form').onsubmit=e=>{
   e.preventDefault();
   const email=$('#cf-e'+k).value.trim().toLowerCase(),pr=$('#cf-p'+k).value.trim(),acc=$('#cf-c'+k).checked;
@@ -660,17 +722,17 @@ $$('[data-form]').forEach((el,k)=>{
   const ins=get('inscrits');let p=ins.find(x=>x.email===email);
   if(!p){p={email,prenom:pr,date:now(),accord:false,accordDate:'',desinscrit:false};ins.push(p)}
   if(acc&&!p.accord){p.accord=true;p.accordDate=now();p.desinscrit=false}
-  if(pr)p.prenom=pr;save('inscrits');
-  get('emails').unshift({date:now(),dest:email,type:'checklist',statut:'envoyé (simulé)'});save('emails');cur={email,pr};
+  if(pr)p.prenom=pr;const c=CHECKS[check];p.metier=c.label;save('inscrits');
+  get('emails').unshift({date:now(),dest:email,type:'checklist · '+c.label,statut:'envoyé (simulé)'});save('emails');cur=c;
   $('#cf-out'+k).innerHTML=`<div class="ok"><strong>C'est parti !</strong> <span id="cf-st${k}" aria-live="polite"></span><br><span class="small">L'email part de ton propre compte Gmail (c'est une démo). Voici son contenu :</span></div>
-  <div class="mail"><div class="mh"><b>Objet :</b> Ta checklist Premier Pas est là<br><b>À :</b> ${esc(email)}</div><div class="mb"><p>Bonjour${pr?' '+esc(pr):''},</p><p>Voici ta checklist « Les étapes pour créer ton entreprise ».</p><button class="btn" data-dl>Télécharger la checklist</button><p style="margin-top:12px">Tu veux aller plus loin ? Le guide complet « Créer son entreprise en France, pas à pas » t'explique chaque étape.</p><p style="margin:0">À bientôt, Premier Pas.</p></div></div><p class="small" data-dlmsg></p>`;
-  sendReal(null,$('#cf-st'+k),email,'Ta checklist Premier Pas est là',`<p>Bonjour${pr?' '+esc(pr):''},</p><p>Voici ta checklist « Les étapes pour créer ton entreprise », en pièce jointe (PDF de 2 pages).</p><p>Tu veux aller plus loin ? Le guide complet « Créer son entreprise en France, pas à pas » t'explique chaque étape.</p><p>À bientôt,<br>Premier Pas</p>`,true);
+  <div class="mail"><div class="mh"><b>Objet :</b> Ta checklist Premier Pas est là<br><b>À :</b> ${esc(email)}</div><div class="mb"><p>Bonjour${pr?' '+esc(pr):''},</p><p>Voici ta check-list « ${esc(c.titre)} ».</p><button class="btn" data-dl>Télécharger la checklist</button><p style="margin-top:12px">Tu veux aller plus loin ? ${esc(c.suite)}</p><p style="margin:0">À bientôt, Premier Pas.</p></div></div><p class="small" data-dlmsg></p>`;
+  sendReal(null,$('#cf-st'+k),email,'Ta checklist Premier Pas est là',`<p>Bonjour${pr?' '+esc(pr):''},</p><p>Voici ta check-list « ${esc(c.titre)} », en pièce jointe (PDF).</p><p>Tu veux aller plus loin ? ${esc(c.suite)}</p><p>À bientôt,<br>Premier Pas</p>`,c);
  };
  el.onclick=async e=>{
   if(!e.target.closest('[data-dl]'))return;
   const msg=el.querySelector('[data-dlmsg]');
   if(!dl){msg.textContent="Le téléchargement n'est pas disponible dans cette vue. Ouvre la page dans claude.ai sur un ordinateur.";return}
-  try{const r=await fetch('checklist-gratuite.pdf');const blob=await r.blob();await dl.save({filename:'checklist-premier-pas.pdf',data:blob});msg.textContent='Checklist téléchargée.'}
+  try{const r=await fetch(cur.file);if(!r.ok)throw new Error('pdf');const blob=await r.blob();await dl.save({filename:cur.file,data:blob});msg.textContent='Checklist téléchargée.'}
   catch(err){msg.textContent=err&&err.code==='declined'?'Téléchargement annulé.':"Le téléchargement n'a pas pu se faire."}
  };
 });
@@ -730,9 +792,9 @@ function renderMerci(){
  box.innerHTML=`<div class="center"><div class="tick"><svg width="40" height="40" viewBox="0 0 34 34" aria-hidden="true"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h1>Paiement confirmé !</h1><p class="lead" style="margin-inline:auto">Ton guide vient de partir à <b>${esc(mask(o.email))}</b>. Regarde ta boîte mail (et tes spams).</p><p class="small">Commande ${esc(o.numero)} · ${eur(o.montant)} · mode test</p></div>
  <p class="small" style="margin-top:28px">Démo : aucun email n'est envoyé. Voici l'email que ton client recevrait :</p>
  <div class="mail"><div class="mh"><b>Objet :</b> Ton guide Premier Pas : ${esc(o.titre)}<br><b>À :</b> ${esc(o.email)}</div><div class="mb"><p>Bonjour, merci pour ton achat !</p><p>Commande n° ${esc(o.numero)} — ${esc(o.titre)} — ${eur(o.montant)}.</p>
- ${books.map(b=>`<p><button class="btn" data-t="${b.id}">Télécharger : ${esc(b.titre)}</button></p>`).join('')}
+ ${books.map(b=>`<p><button class="btn" data-t="${b.id}">Télécharger : ${esc(b.titre)}</button></p>`).join('')}${B(o.ebook).plus?`<p><button class="btn" data-t="plus">Télécharger : ${esc(B(o.ebook).plus)}</button></p>`:''}
  <p>Ce lien est valable 7 jours (jusqu'au ${esc(o.lien.expire)}) et permet 5 téléchargements : enregistre le PDF sur ton téléphone ou ton ordinateur.</p><p style="margin:0">Un souci ? Réponds à cet email en indiquant ton numéro de commande. Premier Pas.</p></div></div>
- <div id="m-dl"></div>${REALBOX}<div class="btns" style="justify-content:center"><a class="btn sec" href="#catalogue">Retour aux guides</a><a class="btn sec" href="#admin">Voir la commande dans l'admin</a></div>`;
+ <div id="m-dl"></div>${REALBOX}<div class="btns" style="justify-content:center"><a class="btn sec" href="#catalogue">Retour aux guides</a></div>`;
  box.querySelector('[data-real]').onclick=e=>sendReal(e.currentTarget,box.querySelector('[data-realmsg]'),o.email,'Ton guide Premier Pas : '+o.titre,`<p>Bonjour, merci pour ton achat !</p><p>Commande n° ${esc(o.numero)} — ${esc(o.titre)} — ${eur(o.montant)} (mode test, aucun paiement réel).</p><p>Sur le vrai site, ton guide serait ici, avec un lien de téléchargement valable 7 jours (5 téléchargements). Dans cette démo, le guide payant n'est pas joint.</p><p>Un souci ? Réponds à cet email en indiquant ton numéro de commande.<br>Premier Pas</p>`,false);
  box.querySelector('.mail').onclick=e=>{if(!e.target.closest('[data-t]'))return;
   const x=get('commandes').find(c=>c.id===o.id);
@@ -752,7 +814,7 @@ function renderAdmin(){
  $('#atabs').innerHTML=Object.entries(T).map(([k,v])=>`<button class="pill" data-k="${k}" aria-pressed="${k===tab}">${v}</button>`).join('');
  let h='';
  if(tab==='ventes')h=c.length?`<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Numéro</th><th>Email</th><th>Guide</th><th>Montant</th><th>Statut</th><th>Action</th></tr></thead><tbody>${c.map(x=>`<tr><td>${esc(x.date)}</td><td>${esc(x.numero)}</td><td>${esc(x.email)}</td><td>${esc(x.titre)}</td><td>${eur(x.montant)}</td><td><span class="dot ${LBL[x.statut][1]}">${LBL[x.statut][0]}</span></td><td>${x.statut==='livree'?`<button class="sec" data-resend="${x.id}" style="min-height:40px;padding:6px 14px">Renvoyer</button>`:''}</td></tr>`).join('')}</tbody></table></div>`:'<p>Aucune vente pour l\'instant. Fais un achat test depuis la page d\'un guide.</p>';
- if(tab==='inscrits')h=ins.length?`<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Email</th><th>Prénom</th><th>Emails commerciaux</th><th>Action</th></tr></thead><tbody>${ins.map((x,i)=>`<tr><td>${esc(x.date)}</td><td>${esc(x.email)}</td><td>${esc(x.prenom||'')}</td><td>${x.desinscrit?'Désinscrit':x.accord?'Oui ('+esc(x.accordDate)+')':'Non'}</td><td>${x.accord&&!x.desinscrit?`<button class="sec" data-unsub="${i}" style="min-height:40px;padding:6px 14px">Désinscrire</button>`:''} <button class="ghost" data-del="${i}">Supprimer</button></td></tr>`).join('')}</tbody></table></div>`:'<p>Aucun inscrit. Teste le formulaire de la checklist gratuite.</p>';
+ if(tab==='inscrits')h=ins.length?`<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Email</th><th>Prénom</th><th>Métier</th><th>Emails commerciaux</th><th>Action</th></tr></thead><tbody>${ins.map((x,i)=>`<tr><td>${esc(x.date)}</td><td>${esc(x.email)}</td><td>${esc(x.prenom||'')}</td><td>${esc(x.metier||'')}</td><td>${x.desinscrit?'Désinscrit':x.accord?'Oui ('+esc(x.accordDate)+')':'Non'}</td><td>${x.accord&&!x.desinscrit?`<button class="sec" data-unsub="${i}" style="min-height:40px;padding:6px 14px">Désinscrire</button>`:''} <button class="ghost" data-del="${i}">Supprimer</button></td></tr>`).join('')}</tbody></table></div>`:'<p>Aucun inscrit. Teste le formulaire des check-lists gratuites.</p>';
  if(tab==='emails'){const e=get('emails');h=e.length?`<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Destinataire</th><th>Type</th><th>Statut</th></tr></thead><tbody>${e.map(x=>`<tr><td>${esc(x.date)}</td><td>${esc(x.dest)}</td><td>${esc(x.type)}${x.cmd?' · '+esc(x.cmd):''}</td><td>${esc(x.statut)}</td></tr>`).join('')}</tbody></table></div>`:'<p>Aucun email.</p>'}
  if(tab==='alertes'){const a=get('alertes');h=a.length?`<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Type</th><th>Message</th><th>Action</th></tr></thead><tbody>${a.map((x,i)=>`<tr><td>${esc(x.date)}</td><td>${esc(x.type)}</td><td>${esc(x.msg)}</td><td>${x.resolue?'Résolue':`<button class="sec" data-res="${i}" style="min-height:40px;padding:6px 14px">Marquer comme résolue</button>`}</td></tr>`).join('')}</tbody></table></div>`:'<p>Aucune alerte. Teste une « carte refusée » pour en voir une.</p>'}
  $('#apanel').innerHTML=h;
@@ -768,6 +830,7 @@ $('#apanel').onclick=e=>{
 };
 $('#reset').onclick=()=>{if($('#reset').dataset.c){['commandes','inscrits','emails','alertes','demandes'].forEach(k=>{mem[k]=[];save(k)});$('#reset').textContent='Effacer toutes les données de test';delete $('#reset').dataset.c;$('#reset-msg').textContent='Données effacées.';renderAdmin()}else{$('#reset').dataset.c=1;$('#reset').textContent='Confirmer : tout effacer';$('#reset-msg').textContent='Clique encore pour confirmer.'}};
 
+pickCheck(check);
 route();
 if(window.claude&&window.claude.use){window.claude.use('downloads').then(d=>{dl=d}).catch(()=>{})}
 }

@@ -1,6 +1,8 @@
-"""Génère les 2 check-lists gratuites du pack Snack (Premier Pas) :
+"""Génère les check-lists gratuites (Premier Pas) :
 - 04-gratuit/checklist-controle-hygiene.md + .html
 - 04-gratuit/checklist-papiers.md + .html
+- 04-gratuit/checklist-salon-coiffure.md + .html
+- 04-gratuit/checklist-soins-esthetique.md + .html
 Le PDF se fait ensuite avec rendu_pdf.js (Playwright, A4).
 Règles utilisées : voir 01-sources/sources-officielles.md (H, S, D, P1).
 """
@@ -10,7 +12,7 @@ import html
 ICI = Path(__file__).resolve().parent.parent
 DATE = "18/12/2026"
 VERSION = "v0.9"
-ORION = "https://orionfrance.eu/offre?utm_source=gratuit&utm_medium=pdf&utm_campaign=snack&utm_content="
+ORION = "https://orionfrance.eu/offre?utm_source=gratuit&utm_medium=pdf&utm_campaign="
 
 PACK = ("Le pack Snack de Premier Pas",
         "3 guides courts (contrôle d'hygiène, premier salarié, document unique) "
@@ -19,6 +21,10 @@ PACK = ("Le pack Snack de Premier Pas",
 
 # ---------------------------------------------------------------- HYGIÈNE
 HYG = {
+    "regles": "H1-H5, H9, H11, H14, H15, H19, H24-H31",
+    "coin": "Semaine du ___/___/______<br>Fait par : ____________",
+    "encadre": "<b>Ce qui n'est pas coché ?</b> Note-le sur un post-it et règle-le dans la semaine. "
+               "Refais cette check-list <b>chaque semaine</b>, à jour fixe.",
     "titre": "Prêt pour le contrôle d'hygiène ?",
     "sous": "28 points à cocher <b>chaque semaine</b>, en 30 minutes. Le contrôle arrive <b>sans prévenir</b>.",
     "pages": [
@@ -143,6 +149,99 @@ PAP = {
               "officielles citées : si ta situation est particulière, vérifie avec ton comptable.",
 }
 
+# ---------------------------------------------------------------- COIFFEUR (ebook 1, chapitre 8)
+SAL = {
+    "metier": "Coiffeur", "campagne": "coiffeur", "date": "25/12/2026", "regles": "C1-C8, C19-C25, D10, D17, D18",
+    "titre": "Ton salon est-il en règle ?",
+    "sous": "Le tour complet, <b>une fois par an</b>. Range la feuille dans le classeur du salon.",
+    "coin": "Fait le ___/___/______<br>Par : ____________",
+    "pages": [
+        [
+            ("1", "Ma qualification", [
+                "J'ai un <b>CAP</b>, un <b>BP</b>, un diplôme supérieur en coiffure, ou une <b>attestation</b> de la chambre de métiers (CMA).",
+                "Une <b>copie</b> est rangée au salon.",
+                "Je ne suis pas <b>interdite de gérer</b> une entreprise.",
+            ]),
+            ("2", "Mes prix", [
+                "Affiche en <b>vitrine</b>, lisible depuis la rue.",
+                "Affiche près de la <b>caisse</b>, à hauteur des yeux.",
+                "<b>Carte des prestations</b> à disposition.",
+                "Au moins <b>10 prix</b> (<b>20</b> si le salon est mixte), <b>TTC</b>, forfaits détaillés.",
+            ]),
+            ("3", "Mes notes", [
+                "Une note pour toute prestation de <b>plus de 25 € TTC</b>, ou si on me la demande.",
+                "<b>2 exemplaires</b>, avec toutes les mentions.",
+                "La phrase d'information est affichée à la caisse.",
+                "Mes copies sont gardées <b>2 ans</b>.",
+            ]),
+            ("4", "La musique", [
+                "Déclaration <b>Sacem</b> faite (ou pas de musique du tout).",
+                "Factures Sacem et Spré payées.",
+            ]),
+        ],
+        [
+            ("5", "Mon local", [
+                "<b>Extincteur</b> visible ou signalé, un par niveau, vérifié.",
+                "<b>Alarme</b> qui fonctionne, <b>consignes</b> affichées, équipe formée.",
+                "<b>Registre de sécurité</b> ouvert.",
+                "<b>Registre public d'accessibilité</b> à l'accueil.",
+                "<b>Attestation d'accessibilité</b> faite.",
+            ]),
+            ("6", "Hygiène, produits, assurances", [
+                "<b>Fiches de données de sécurité</b> des produits disponibles.",
+                "<b>Gants</b> adaptés fournis (obligatoire si tu as des salariés).",
+                "Coin aéré pour préparer les couleurs.",
+                "<b>Conseil</b> : routine de nettoyage affichée.",
+                "<b>Conseil</b> : responsabilité civile pro et multirisque, attestation rangée.",
+            ]),
+        ],
+    ],
+    "encadre": "<b>Ce qui n'est pas coché ?</b> Entoure-le : c'est ta liste de tâches du mois.",
+    "pack": ("Le pack Coiffeur de Premier Pas",
+             "3 guides courts : ton salon en règle, ta première apprentie, document unique et santé. "
+             "Chaque règle avec sa source officielle."),
+    "orion_txt": "Le jour où tu embauches, la paperasse change : contrat, paie, déclarations (DSN, Urssaf). "
+                 "<b>Orion</b> t'aide à les faire. 7 jours d'essai gratuit.",
+    "utm": "checklist-salon",
+    "sources": "Coiffeur en salon, entreprendre.service-public.gouv.fr (F39127) ; Code du travail (R4227-29, R4321-4, R4412-38).",
+    "limite": "Elle ne remplace pas l'avis d'un professionnel et ne garantit pas le résultat d'un contrôle.",
+}
+
+# ---------------------------------------------------------------- ESTHÉTIQUE (ebook 1, chapitre 1)
+SOI = {
+    "metier": "Esthétique", "campagne": "esthetique", "date": "25/12/2026", "regles": "ES1-ES9",
+    "titre": "Tes soins : permis ou interdits ?",
+    "sous": "Coche les soins de <b>ta carte</b>, puis regarde ce que dit la règle.",
+    "pages": [
+        [
+            ("1", "Permis avec ton CAP esthétique", [
+                "Nettoyage de peau, épilation à la <b>cire</b>, <b>manucure</b>",
+                "Modelage, palper-rouler, madérothérapie",
+                "Faux ongles, faux cils, teinture des sourcils <b>(permis même sans CAP)</b>",
+            ]),
+            ("2", "Permis avec une formation en plus", [
+                "Épilation à la <b>lumière pulsée</b> : 2 jours et demi de formation, plus une journée de premiers secours",
+                "Épilation au <b>laser</b> : 4 jours, plus une journée de premiers secours",
+                "<b>Maquillage permanent</b> : déclaration à l'agence régionale de santé et formation d'hygiène",
+            ]),
+            ("3", "Interdit, même avec ton CAP", [
+                "<b>Injections</b> (botox, acide hyaluronique) : médecin seulement",
+                "<b>Microneedling</b> pour la peau",
+                "Épilation par <b>électrolyse</b>, <b>détatouage</b> : médecin",
+                "<b>Lipocavitation</b> par ultrasons : médecin ou kiné",
+            ]),
+        ],
+    ],
+    "encadre": "<b>Une case cochée dans la partie 3 ?</b> Retire ce soin de ta carte et de tes réseaux. "
+               "<b>Lumière pulsée ou laser ?</b> Tu dois être formée avant le <b>1er septembre 2027</b>.",
+    "pack": ("Premier Pas prépare le pack Esthétique",
+             "Des guides courts pour les esthéticiennes à leur compte. Chaque règle avec sa source officielle."),
+    "orion_txt": "Tu lances ton activité ? <b>Orion</b> t'aide pour les factures et les déclarations. 7 jours d'essai gratuit.",
+    "utm": "checklist-soins",
+    "sources": "Encadrement des soins esthétiques, DGCCRF (20/11/2026) ; Code de l'artisanat (L121-1, R121-1) ; décret n° 2024-470.",
+    "limite": "Elle ne remplace pas l'avis d'un professionnel. « CAP » : ou un diplôme équivalent, ou 3 ans d'expérience réelle.",
+}
+
 CSS = """
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -206,15 +305,19 @@ def texte(s):  # HTML -> markdown
     return s.replace("<b>", "**").replace("</b>", "**")
 
 
+def lien(d):
+    return f"{ORION}{d.get('campagne', 'snack')}&utm_content={d['utm']}"
+
+
 def pied(d, num, total):
-    return f"""<footer><div>Check-list d'information générale, <b>à jour au {DATE}</b> · {VERSION} · page {num}/{total}. {d['limite']}<br>
+    return f"""<footer><div>Check-list d'information générale, <b>à jour au {d.get('date', DATE)}</b> · {VERSION} · page {num}/{total}. {d['limite']}<br>
 Sources : {d['sources']} Document indépendant de l'administration.</div>
 <div class="marque"><span class="pastille"></span>Premier Pas</div></footer>"""
 
 
 def fin(d):
-    url = ORION + d["utm"]
-    return f"""<div class="fin"><div class="pack"><h3>{PACK[0]}</h3>{PACK[1]}</div>
+    url, pack = lien(d), d.get("pack", PACK)
+    return f"""<div class="fin"><div class="pack"><h3>{pack[0]}</h3>{pack[1]}</div>
 <div class="orion"><h3>Et pour la paperasse ?</h3>{d['orion_txt']}<br><a href="{url}">orionfrance.eu/offre</a></div></div>"""
 
 
@@ -224,18 +327,18 @@ def html_hyg(d):
     for i, blocs in enumerate(d["pages"], 1):
         h = ['<div class="page">']
         if i == 1:
-            h.append(f'<header>{SVG_HYG}<div><span class="gratuit">Check-list gratuite · Snack</span><h1>{d["titre"]}</h1>'
-                     f'<p class="sous">{d["sous"]}</p></div><div class="semaine">Semaine du ___/___/______<br>Fait par : ____________</div></header>')
+            h.append(f'<header>{SVG_HYG}<div><span class="gratuit">Check-list gratuite · {d.get("metier", "Snack")}</span><h1>{d["titre"]}</h1>'
+                     f'<p class="sous">{d["sous"]}</p></div>' + (f'<div class="semaine">{d["coin"]}</div>' if d.get("coin") else "") + '</header>')
         else:
             h.append(f'<div class="suite"><b>{d["titre"]}</b><span>suite</span></div>')
         for n, t, items in blocs:
             lis = "".join(f'<li><span class="case"></span><span class="doc">{x}</span></li>' for x in items)
             h.append(f'<div class="bloc"><h2><span class="n">{n}</span>{t}</h2><ul>{lis}</ul></div>')
         if i == total:
-            jour = "".join(f"<div>• {x}</div>" for x in d["jour"])
-            h.append(f'<div class="encadre jaune"><h3>Le jour du contrôle</h3><div class="jour">{jour}</div></div>')
-            h.append('<div class="encadre trait"><b>Ce qui n\'est pas coché ?</b> Note-le sur un post-it et règle-le dans la semaine. '
-                     'Refais cette check-list <b>chaque semaine</b>, à jour fixe.</div>')
+            if d.get("jour"):
+                jour = "".join(f"<div>• {x}</div>" for x in d["jour"])
+                h.append(f'<div class="encadre jaune"><h3>Le jour du contrôle</h3><div class="jour">{jour}</div></div>')
+            h.append(f'<div class="encadre trait">{d["encadre"]}</div>')
             h.append(fin(d))
         h.append(pied(d, i, total))
         h.append("</div>")
@@ -290,25 +393,28 @@ def page_html(titre, pages):
 
 
 def md_fin(d):
-    return (f"\n## {PACK[0]}\n\n{PACK[1]}\n\n## Et pour la paperasse ?\n\n{texte(d['orion_txt'])}\n"
-            f"Lien : {ORION + d['utm']}\n\n---\n\nCheck-list d'information générale, à jour au {DATE} ({VERSION}). "
+    pack = d.get("pack", PACK)
+    return (f"\n## {pack[0]}\n\n{pack[1]}\n\n## Et pour la paperasse ?\n\n{texte(d['orion_txt'])}\n"
+            f"Lien : {lien(d)}\n\n---\n\nCheck-list d'information générale, à jour au {d.get('date', DATE)} ({VERSION}). "
             f"{d['limite']}\n\nSources : {d['sources']} Document indépendant de l'administration. © Premier Pas.\n")
 
 
 def md_hyg(d):
-    out = [f"<!-- Généré par scripts/generer_checklists.py. Règles : H1-H5, H9, H11, H14, H15, H19, H24-H31 "
-           f"(01-sources/sources-officielles.md). {VERSION} — {DATE}. -->\n",
-           f"# {d['titre']}\n", texte(d["sous"].replace("<b>", "").replace("</b>", "")) + "\n",
-           "Semaine du ___/___/______ · Fait par : ____________\n"]
+    out = [f"<!-- Généré par scripts/generer_checklists.py. Règles : {d['regles']} "
+           f"(01-sources/sources-officielles.md). {VERSION} — {d.get('date', DATE)}. -->\n",
+           f"# {d['titre']}\n", texte(d["sous"].replace("<b>", "").replace("</b>", "")) + "\n"]
+    if d.get("coin"):
+        out.append(d["coin"].replace("<br>", " · ") + "\n")
     for blocs in d["pages"]:
         for n, t, items in blocs:
             out.append(f"## {n}. {t}\n")
             out += [f"- [ ] {texte(x)}" for x in items]
             out.append("")
-    out.append("## Le jour du contrôle\n")
-    out += [f"- {texte(x)}" for x in d["jour"]]
-    out.append("\n**Ce qui n'est pas coché ?** Note-le sur un post-it et règle-le dans la semaine. "
-               "Refais cette check-list **chaque semaine**, à jour fixe.")
+    if d.get("jour"):
+        out.append("## Le jour du contrôle\n")
+        out += [f"- {texte(x)}" for x in d["jour"]]
+        out.append("")
+    out.append(texte(d["encadre"]))
     return "\n".join(out) + md_fin(d)
 
 
@@ -329,7 +435,9 @@ def md_pap(d):
 
 if __name__ == "__main__":
     for nom, d, fh, fm in [("checklist-controle-hygiene", HYG, html_hyg, md_hyg),
-                           ("checklist-papiers", PAP, html_pap, md_pap)]:
+                           ("checklist-papiers", PAP, html_pap, md_pap),
+                           ("checklist-salon-coiffure", SAL, html_hyg, md_hyg),
+                           ("checklist-soins-esthetique", SOI, html_hyg, md_hyg)]:
         (ICI / f"{nom}.html").write_text(page_html(d["titre"], fh(d)), encoding="utf-8")
         (ICI / f"{nom}.md").write_text(fm(d), encoding="utf-8")
         print("ok", nom)

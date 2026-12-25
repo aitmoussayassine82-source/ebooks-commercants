@@ -2,6 +2,18 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.30.0] — 25/12/2026 — Site de démo par métier + nouveau logo
+
+### Ajouté
+- Site : « Quel est ton métier ? », pack Coiffeur (3 guides), contenu détaillé du pack Snack (8 fichiers Excel, affiche), icône du site.
+- `04-gratuit/` : check-lists « Ton salon est-il en règle ? » (Coiffeur) et « Tes soins : permis ou interdits ? » (Esthétique), v0.9, à valider par Brahim.
+- Une check-list au choix par métier sur le site ; le métier est noté avec chaque inscription.
+
+### Modifié
+- Nouveau logo sur le site et les couvertures (sources HTML et images). Les PDF et PowerPoint gardent l'ancien logo jusqu'à leur prochaine fabrication.
+- Site : liens « Admin » et « [TON-EMAIL] » retirés. Document unique Snack : 58 pages (et non 57).
+- Plan du pack Esthétique validé.
+
 ## [0.29.0] — 25/12/2026 — Prix à 29 € + pack Esthétique
 
 ### Ajouté

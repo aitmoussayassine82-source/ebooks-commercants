@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Généré par 04-gratuit/scripts/generer_checklists.py : ne pas modifier à la main. -->
+<html lang="fr"><head><meta charset="utf-8"><title>Tes soins : permis ou interdits ? — Premier Pas</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Instrument Sans", Arial, sans-serif; color: #17171a; background: #fff; }
+.page { width: 210mm; height: 297mm; padding: 13mm 14mm 9mm; display: flex; flex-direction: column; page-break-after: always; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+header { display: flex; align-items: center; gap: 6mm; margin-bottom: 5mm; }
+.rond { width: 24mm; height: 24mm; flex: none; }
+.gratuit { display: inline-block; background: #17171a; color: #fff; font-size: 8pt; font-weight: 700; letter-spacing: .8pt;
+           text-transform: uppercase; padding: 1mm 2.5mm; border-radius: 3mm; margin-bottom: 2mm; }
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 28pt; line-height: 1.02; letter-spacing: -.4pt; }
+.sous { font-size: 12pt; color: #5d5f66; margin-top: 2mm; line-height: 1.3; }
+.sous b { color: #17171a; }
+.semaine { margin-left: auto; align-self: flex-start; font-size: 9.5pt; color: #5d5f66; border: .4mm solid #17171a; border-radius: 3mm; padding: 2.5mm 3.5mm; line-height: 1.7; white-space: nowrap; }
+.suite { display: flex; justify-content: space-between; align-items: baseline; font-size: 10pt; color: #5d5f66; margin-bottom: 5mm; }
+.suite b { font-family: "Fraunces", Georgia, serif; font-size: 15pt; color: #17171a; }
+.bloc { margin-bottom: 3.6mm; break-inside: avoid; }
+h2 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 15pt; display: flex; align-items: center; gap: 2.5mm; margin-bottom: 2mm; }
+h2 .n { width: 7.5mm; height: 7.5mm; border-radius: 50%; background: #ffd447; font-family: "Instrument Sans", Arial, sans-serif;
+        font-size: 10.5pt; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+ul { list-style: none; background: #f4f2ec; border-radius: 3.5mm; padding: 2mm 4mm; }
+li { display: flex; gap: 3mm; align-items: flex-start; font-size: 10.8pt; line-height: 1.3; padding: 1.1mm 0; border-bottom: .25mm solid #e2ded3; }
+li:last-child { border-bottom: 0; }
+.case { flex: none; width: 4.4mm; height: 4.4mm; border: .45mm solid #17171a; border-radius: 1mm; margin-top: .4mm; background: #fff; }
+.doc { flex: 1; }
+.duree { flex: none; width: 46mm; text-align: right; font-weight: 700; }
+.duree.classeur { font-weight: 400; color: #5d5f66; font-style: italic; }
+.entete { display: flex; font-size: 8.5pt; color: #5d5f66; text-transform: uppercase; letter-spacing: .6pt; padding: 0 4mm 1mm 11.4mm; }
+.entete span:first-child { flex: 1; }
+.encadre { border-radius: 3.5mm; padding: 3.5mm 4.5mm; font-size: 10.5pt; line-height: 1.35; margin-bottom: 4mm; }
+.encadre.jaune { background: #fff4c9; }
+.encadre.vert { background: #dcf2e3; }
+.encadre.trait { border: .5mm solid #17171a; }
+.encadre h3 { font-family: "Fraunces", Georgia, serif; font-size: 13pt; margin-bottom: 1.5mm; }
+.jour { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 5mm; }
+.fin + footer { margin-top: 0; }
+.fin { display: grid; grid-template-columns: 1.25fr 1fr; gap: 4mm; margin-top: auto; margin-bottom: 4mm; }
+.fin .pack { background: #17171a; color: #fff; border-radius: 3.5mm; padding: 4mm 5mm; font-size: 10pt; line-height: 1.38; }
+.fin .pack h3 { font-family: "Fraunces", Georgia, serif; font-size: 14pt; color: #ffd447; margin-bottom: 1.5mm; }
+.fin .orion { background: #ffe5db; border-radius: 3.5mm; padding: 4mm 5mm; font-size: 10pt; line-height: 1.38; }
+.fin .orion h3 { font-family: "Fraunces", Georgia, serif; font-size: 13pt; margin-bottom: 1.5mm; }
+.fin .orion a { color: #17171a; font-weight: 700; }
+footer { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 8mm; font-size: 7.6pt; color: #5d5f66; line-height: 1.38; border-top: .3mm solid #e2ded3; padding-top: 2.5mm; }
+.marque { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 12pt; color: #17171a; display: flex; align-items: center; gap: 2mm; white-space: nowrap; }
+.pastille { width: 4.5mm; height: 4.5mm; border-radius: 50%; background: #ffd447; display: inline-block; }
+.pied { margin-top: auto; display: flex; justify-content: space-between; font-size: 8pt; color: #5d5f66; }
+</style></head><body>
+<div class="page">
+<header><svg class="rond" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ffd447"/>
+<rect x="30" y="22" width="40" height="56" rx="4" fill="#fff" stroke="#17171a" stroke-width="4"/>
+<rect x="40" y="16" width="20" height="10" rx="3" fill="#17171a"/>
+<path d="M38 42l4 4 8-8M38 58l4 4 8-8" fill="none" stroke="#2f8f5b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 44h8M54 60h8" stroke="#17171a" stroke-width="4" stroke-linecap="round"/></svg><div><span class="gratuit">Check-list gratuite · Esthétique</span><h1>Tes soins&nbsp;: permis ou interdits&nbsp;?</h1><p class="sous">Coche les soins de <b>ta carte</b>, puis regarde ce que dit la règle.</p></div></header>
+<div class="bloc"><h2><span class="n">1</span>Permis avec ton CAP esthétique</h2><ul><li><span class="case"></span><span class="doc">Nettoyage de peau, épilation à la <b>cire</b>, <b>manucure</b></span></li><li><span class="case"></span><span class="doc">Modelage, palper-rouler, madérothérapie</span></li><li><span class="case"></span><span class="doc">Faux ongles, faux cils, teinture des sourcils <b>(permis même sans CAP)</b></span></li></ul></div>
+<div class="bloc"><h2><span class="n">2</span>Permis avec une formation en plus</h2><ul><li><span class="case"></span><span class="doc">Épilation à la <b>lumière pulsée</b>&nbsp;: 2 jours et demi de formation, plus une journée de premiers secours</span></li><li><span class="case"></span><span class="doc">Épilation au <b>laser</b>&nbsp;: 4 jours, plus une journée de premiers secours</span></li><li><span class="case"></span><span class="doc"><b>Maquillage permanent</b>&nbsp;: déclaration à l'agence régionale de santé et formation d'hygiène</span></li></ul></div>
+<div class="bloc"><h2><span class="n">3</span>Interdit, même avec ton CAP</h2><ul><li><span class="case"></span><span class="doc"><b>Injections</b> (botox, acide hyaluronique)&nbsp;: médecin seulement</span></li><li><span class="case"></span><span class="doc"><b>Microneedling</b> pour la peau</span></li><li><span class="case"></span><span class="doc">Épilation par <b>électrolyse</b>, <b>détatouage</b>&nbsp;: médecin</span></li><li><span class="case"></span><span class="doc"><b>Lipocavitation</b> par ultrasons&nbsp;: médecin ou kiné</span></li></ul></div>
+<div class="encadre trait"><b>Une case cochée dans la partie 3&nbsp;?</b> Retire ce soin de ta carte et de tes réseaux. <b>Lumière pulsée ou laser&nbsp;?</b> Tu dois être formée avant le <b>1er septembre 2027</b>.</div>
+<div class="fin"><div class="pack"><h3>Premier Pas prépare le pack Esthétique</h3>Des guides courts pour les esthéticiennes à leur compte. Chaque règle avec sa source officielle.</div>
+<div class="orion"><h3>Et pour la paperasse&nbsp;?</h3>Tu lances ton activité&nbsp;? <b>Orion</b> t'aide pour les factures et les déclarations. 7 jours d'essai gratuit.<br><a href="https://orionfrance.eu/offre?utm_source=gratuit&utm_medium=pdf&utm_campaign=esthetique&utm_content=checklist-soins">orionfrance.eu/offre</a></div></div>
+<footer><div>Check-list d'information générale, <b>à jour au 25/12/2026</b> · v0.9 · page 1/1. Elle ne remplace pas l'avis d'un professionnel. « CAP »&nbsp;: ou un diplôme équivalent, ou 3 ans d'expérience réelle.<br>
+Sources&nbsp;: Encadrement des soins esthétiques, DGCCRF (20/11/2026)&nbsp;; Code de l'artisanat (L121-1, R121-1)&nbsp;; décret n° 2024-470. Document indépendant de l'administration.</div>
+<div class="marque"><span class="pastille"></span>Premier Pas</div></footer>
+</div>
+</body></html>
