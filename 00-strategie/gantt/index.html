@@ -56,7 +56,7 @@ button:focus-visible{outline:3px solid #3b5bdb;outline-offset:2px}
 <h1>La boutique peut tourner seule début mars</h1>
 <p>Si le statut est créé en janvier et si Brahim valide en février, on ouvre la semaine du 1er mars 2027. Ces dates sont une proposition : si une étape bloque, tout ce qui suit se décale.</p>
 <ul class="next">
-<li><b>Yassine, cette semaine</b>Prendre rendez-vous avec le comptable, et choisir le prix du pack (39 € ou 29 €).</li>
+<li><b>Yassine, cette semaine</b>Poser à Brahim les questions sur le statut et la TVA, et valider le plan du pack Esthétique.</li>
 <li><b>Claude, en janvier</b>Revérifier le SMIC, poser le logo, refaire les PDF corrigés.</li>
 <li><b>Brahim, en février</b>Relire et donner le feu vert. Sans ce feu vert, rien n'est vendu.</li>
 </ul>
@@ -99,13 +99,12 @@ const G=[
  ['Relire et valider le pack','brahim',5,2,'Validation'],
  ['Dernières corrections, version 1.0','claude',7,1,'v1.0']]],
 ['Le droit de vendre',[
- ['Rendez-vous comptable : statut, TVA','yassine',0,2,'Comptable'],
+ ['Statut et TVA : réponses de Brahim','brahim',0,2,'Statut, TVA'],
  ['Créer le statut (SIRET)','yassine',2,3,'Statut'],
  ['Compte bancaire, Stripe, PayPal','yassine',5,1,'Comptes'],
  ['Choisir le médiateur','yassine',5,1,'Choix'],
  ['CGV et mentions légales finies','duo',6,1,'CGV']]],
 ['La machine de vente',[
- ['Choisir le prix du pack','yassine',0,1,'Prix'],
  ['Ouvrir le compte Systeme.io','yassine',1,1,'Compte'],
  ['Page de vente et check-list','duo',2,2,'Pages'],
  ['Livraison et emails automatiques','duo',4,2,'Automatismes'],
@@ -117,6 +116,7 @@ const G=[
  ['Suivi du lundi','yassine',10,2,'Suivi']]],
 ['Les packs suivants',[
  ['Restaurant : ebooks 2 et 3','claude',3,5,'Rédaction'],
+ ['Esthétique : ebook 1','claude',8,4,'Rédaction'],
  ['Coiffeur : relecture','yassine',8,2,'Relecture'],
  ['Coiffeur : validation','brahim',10,2,'Validation']]]];
 const g=document.getElementById('g'),f=document.getElementById('filters');

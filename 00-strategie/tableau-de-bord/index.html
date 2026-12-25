@@ -74,7 +74,7 @@ ul.tasks{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .task.done .tick svg{opacity:1}
 .task.done .txt{color:var(--soft);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--soft) 60%,transparent)}
 .who{font-size:13px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap}
-.w-toi{background:var(--sunT)}.w-brahim{background:var(--skyT)}.w-compta{background:var(--lilaT)}.w-claude{background:var(--coralT)}.w-duo{background:var(--leafT)}
+.w-toi{background:var(--sunT)}.w-brahim{background:var(--skyT)}.w-claude{background:var(--coralT)}.w-duo{background:var(--leafT)}
 .copy{border:0;background:none;color:var(--coral);font-weight:700;cursor:pointer;padding:0 0 0 6px;font-size:14px;min-height:30px}
 .hidden{display:none}
 
@@ -128,7 +128,6 @@ footer{color:var(--soft);font-size:14px}
    <button class="chip" id="f-all" data-f="all" aria-pressed="true">Tout</button>
    <button class="chip" id="f-toi" data-f="toi" aria-pressed="false">Toi</button>
    <button class="chip" id="f-brahim" data-f="brahim" aria-pressed="false">Brahim</button>
-   <button class="chip" id="f-compta" data-f="compta" aria-pressed="false">Comptable</button>
    <button class="chip" id="f-claude" data-f="claude" aria-pressed="false">Claude</button>
    <label class="toggle"><input type="checkbox" id="hideDone"> Cacher ce qui est fait</label>
   </div>
@@ -152,7 +151,7 @@ footer{color:var(--soft);font-size:14px}
 
 <script>
 {
-const W={toi:'Toi',brahim:'Brahim',compta:'Comptable',claude:'Claude',duo:'Toi + Brahim'};
+const W={toi:'Toi',brahim:'Brahim',claude:'Claude',duo:'Toi + Brahim'};
 const ICON={
  sign:'<svg viewBox="0 0 80 80"><rect x="37" y="14" width="6" height="58" rx="2" fill="#17171a"/><path d="M14 20h40l9 8-9 8H14z" fill="#ffd447" stroke="#17171a" stroke-width="2.5"/><path d="M66 42H26l-9 8 9 8h40z" fill="#fff" stroke="#17171a" stroke-width="2.5"/><ellipse cx="40" cy="73" rx="18" ry="4" fill="#17171a" opacity=".15"/></svg>',
  doc:'<svg viewBox="0 0 80 80"><path d="M18 8h32l14 14v50H18z" fill="#fff" stroke="#17171a" stroke-width="2.5"/><path d="M50 8v14h14" fill="#ece8fb" stroke="#17171a" stroke-width="2.5"/><path d="M26 32h30M26 40h30M26 48h20" stroke="#5d5f66" stroke-width="3" stroke-linecap="round"/><circle cx="52" cy="60" r="10" fill="#6c4fd1"/><path d="M47 60l4 4 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>',
@@ -167,11 +166,9 @@ const ICON={
 const STEPS=[
  {id:'e1',t:'Les décisions',why:'Sans elles, rien ne peut avancer.',ic:'sign',bg:'var(--sunT)',tasks:[
   ['d1','Répondre aux questions de départ : statut pour encaisser, relecteur réglementaire, testeurs, date de lancement, temps par jour','toi'],
-  ['d2','Fixer le prix du pack (29 € sur le site de démo, ou 39 € et 27 € au lancement)','toi'],
-  ['d3','Retoucher le logo « en rond » et renvoyer la version finale','toi'],
   ['d4','Rendez-vous Orion : contrepartie, suivi des liens, double nom, droit de citer Orion (00-strategie/lien-orion.md)','duo']]},
- {id:'e2',t:'Le légal et le comptable',why:'Pour encaisser en toute tranquillité.',ic:'doc',bg:'var(--lilaT)',tasks:[
-  ['l1','Poser les questions prêtes : statut, TVA, droit de rétractation (06-legal/questions-comptable.md)','compta'],
+ {id:'e2',t:'Le légal et la compta',why:'Pour encaisser en toute tranquillité.',ic:'doc',bg:'var(--lilaT)',tasks:[
+  ['l1','Poser les questions prêtes : statut, TVA, droit de rétractation (06-legal/questions-comptable.md)','brahim'],
   ['l2','Donner identité, hébergeur et médiateur une fois le statut choisi','toi'],
   ['l3','Remplir les [À REMPLIR] des mentions légales et des CGV','claude'],
   ['l4','Ouvrir l\'article L221-28 du code de la consommation sur Légifrance (point n° 50)','toi'],

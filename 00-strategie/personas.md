@@ -49,3 +49,12 @@
 - On écrit **pour Karim d'abord** : des phrases courtes, sur téléphone, avec un exemple de snack partout.
 - Chaque chapitre doit répondre à **« Qu'est-ce que je dois avoir/faire, concrètement ? »**.
 - On garde un ton **rassurant** : Karim n'est pas un fraudeur, il manque juste de temps et d'infos.
+
+## 4. Inès — esthéticienne à son compte (pack Esthétique)
+
+> Persona inventée. À corriger après une discussion avec l'esthéticienne que Yassine connaît.
+
+- **Profil** : CAP esthétique, à son compte, sans salarié.
+- **Situation** : reçoit dans une petite cabine ou va chez ses clientes. Pense à la lumière pulsée et au maquillage permanent.
+- **Ses peurs** : proposer un soin interdit sans le savoir, investir dans un appareil sans avoir la bonne formation.
+- **Ce qui la décide** : une liste claire « permis / permis avec formation / interdit », et des fiches à faire signer.

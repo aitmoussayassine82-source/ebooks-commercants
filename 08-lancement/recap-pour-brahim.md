@@ -35,8 +35,9 @@
 | B2 | Quelle **mention de partenariat** écrire ? (« en partenariat avec Orion », « lien affilié », rien ?) | Obligatoire d'être transparent si on touche quelque chose (a-verifier n° 14). Elle est marquée [À VÉRIFIER] dans les 3 ebooks. |
 | B3 | Quelle **contrepartie** ? Commission par abonné, mois offert aux acheteurs, co-branding ? | Change le texte des encadrés et la page de vente. |
 | B4 | Peux-tu nous donner chaque mois le **nombre de visites et d'essais Orion** venant des liens `utm_source=ebook / email / site` ? | Pour notre tableau `09-suivi/indicateurs.md`. |
-| B5 | Le **prix** te va ? Pack 39 €, lancement 27 € (le site de démo affiche 29 € : à aligner). | Décision prix du 11/12/2026 à reconfirmer. |
-| B6 | Tu connais un **comptable**, un **formateur hygiène** ou un **préventeur** qui pourrait relire ? | Relecture par un professionnel prévue au cahier des charges. |
+| B5 | Le **prix** te va ? Pack **29 €**, ebook seul 14 €, sans promo de lancement. | Choix de Yassine du 25/12/2026. |
+| B7 | Comme tu es comptable : peux-tu répondre aux questions de `06-legal/questions-comptable.md` (statut, TVA, clients de l'UE) ? | Sans statut, on ne peut pas encaisser. |
+| B6 | Tu connais un **formateur hygiène** ou un **préventeur** qui pourrait relire ? | Relecture par un professionnel prévue au cahier des charges. |
 
 ## 4. Points encore ouverts dans le pack Snack
 
@@ -69,7 +70,6 @@ Ce sont les **[À VÉRIFIER]** encore présents dans les ebooks. Chacun est surl
 | **Mentions légales** à remplir (nom, SIRET, hébergeur) | Yassine | Après le statut |
 | **CGV** : rétractation pour un téléchargement (case à cocher), garantie, tribunal compétent | Yassine + juriste ou comptable | Brouillon, n° 50 à 55 |
 | **Médiateur de la consommation** à choisir (obligatoire) | Yassine | n° 53 |
-| **Date de fin** de l'offre de lancement | Yassine + Brahim | À décider |
 | **Logo final** | Yassine | Terminé (25/12/2026), à poser sur le site et les couvertures |
 | **SMIC** à revérifier juste avant la publication (revalorisation possible au 1er janvier) | Yassine | n° 13 |
 
@@ -95,7 +95,7 @@ Les 3 ebooks sont rédigés en v0.9 (`07-export/pdf/coiffeur-*`), mais **pas enc
 | Fichiers Excel | ☐ | |
 | Check-lists gratuites | ☐ | |
 | Encadrés Orion + mention partenariat | ☐ | |
-| Prix et offre de lancement | ☐ | |
+| Prix (29 €) | ☐ | |
 | Page de vente et emails | ☐ | |
 
 Signature / date : ____________________

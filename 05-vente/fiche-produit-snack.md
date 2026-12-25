@@ -21,7 +21,7 @@ Chaque règle est accompagnée de sa source officielle et de sa date de mise à 
 
 **Format :** PDF (A5), Excel (.xlsx, compatible LibreOffice), PowerPoint. Téléchargement immédiat.
 **Licence :** pour un seul établissement.
-**Prix :** 39 € TTC [à confirmer] — lancement 27 € jusqu'au [DATE].
+**Prix :** 29 € TTC.
 
 **À cocher avant le paiement (voir CGV, article 6) :**
 ☐ Je demande à recevoir mes fichiers tout de suite, et je reconnais que je perds mon droit de rétractation dès que le téléchargement est disponible. [texte exact à vérifier, a-verifier #50]

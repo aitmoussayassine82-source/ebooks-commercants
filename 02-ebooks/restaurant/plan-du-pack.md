@@ -2,7 +2,7 @@
 
 > Rédigé le 18/12/2026, **v2 sur le modèle Premier Pas de base** (même structure que le pack Snack, demande de Yassine).
 > Persona : **Patrick**, 50 ans, restaurant traditionnel de **40 couverts**, **5 salariés** (cuisine + salle), horaires coupés, heures sup qui s'accumulent (`00-strategie/personas.md`).
-> Prix : **pack 39 €**. Style Premier Pas, format A5, tutoiement. Mêmes encadrés, même structure de chapitre.
+> Prix : **pack 29 €** (décision du 25/12/2026). Style Premier Pas, format A5, tutoiement. Mêmes encadrés, même structure de chapitre.
 > Sources : `01-sources/sources-officielles.md`, partie « Pack Restaurant » (**R1-R17, RS1-RS22, RD1-RD18**) + règles générales du Snack valables pour le restaurant (H1-H24, S1-S13, D1-D21…).
 
 ## Ce qu'on adapte (sans changer la structure)

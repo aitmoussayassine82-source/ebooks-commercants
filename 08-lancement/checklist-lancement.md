@@ -38,7 +38,6 @@
 - [ ] Achat test réussi (mode test), fichiers reçus.
 - [ ] Formulaire check-list : case emails **non cochée** par défaut, check-list envoyée même si non cochée.
 - [ ] Séquence J0 → J10 programmée, lien de désinscription dans chaque email.
-- [ ] Date de fin de l'offre de lancement réglée **pour de vrai**.
 
 ## Le jour J
 

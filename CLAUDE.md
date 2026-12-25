@@ -7,8 +7,8 @@
 Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (hygiène, premier salarié, document unique/ergonomie) + fichiers Excel prêts à l'emploi + check-lists. Chaque pack renvoie vers **Orion** (orionfrance.eu/offre) pour la paperasse administrative.
 
 - Porteur : **Yassine**, sous le nom **Nova**. Débutant motivé → expliquer simplement, sans jargon.
-- Validateur : **Brahim** (Orion Stratégies). Rien n'est publié ni vendu sans sa validation.
-- Premier pack : **Snack** (39 €), puis Coiffeur, puis Restaurant.
+- Validateur : **Brahim** (Orion Stratégies), aussi **comptable** : les questions de statut et de TVA passent par Brahim. Rien n'est publié ni vendu sans sa validation.
+- Premier pack : **Snack** (29 €), puis Coiffeur, puis Restaurant, puis Esthétique.
 - Cahier des charges complet : `00-strategie/cahier-des-charges.md` (ne pas modifier).
 
 ## Règles non négociables
@@ -55,7 +55,7 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 - 11/12/2026 — Plateforme de vente : **Systeme.io (plan gratuit)** — validé.
 - 11/12/2026 — Pack Snack = convention collective **restauration rapide (IDCC 1501)**, pas HCR (à confirmer en Phase 2).
 - 11/12/2026 — Jamais de promesse « 100 % conforme » / « PMS clé en main ». On cite OiRA (INRS).
-- 11/12/2026 — Prix validés : ebook 14 €, pack 39 €, lancement 27 €.
+- 11/12/2026 — Prix validés : ebook 14 €, pack 39 €, lancement 27 € (remplacé le 25/12/2026).
 - 11/12/2026 — Dans les ebooks : uniquement les règles ✅ de `sources-officielles.md`.
 - 11/12/2026 — Chaque chapitre : partie « Pourquoi c'est important » + schéma SVG si utile (demande de Yassine).
 - 11/12/2026 — Livrables en plus : **version PowerPoint** de chaque ebook (proposé). DUERP Excel → lien vers l'outil officiel **OiRA** ; Excel paie/heures/congés → « sinon, Orion » (lien suivi).
@@ -68,6 +68,8 @@ Collection de **packs par métier** pour petits commerçants : 3 ebooks courts (
 
 - 16/12/2026 — Logo : piste B « en rond » choisie par Yassine (`00-strategie/logo/final/`). Yassine la retouche et renvoie la version finale avant de la poser partout. 3 posts de lancement et 3 posts conseils faits pour visualiser (`08-lancement/`), rien de publié.
 - 25/12/2026 — **Logo terminé** (confirmé par Yassine). Objectif : boutique automatique, plan dans `00-strategie/gantt/index.html`. Règles Snack revérifiées sur Légifrance (H33-H36, S42-S48, D22-D24, L12) ; PDF Snack à refaire.
+- 25/12/2026 — **Prix bas** : ebook 14 €, **tous les packs métier à 29 €**, pas de promo de lancement.
+- 25/12/2026 — **Pack Esthétique lancé** (indépendante, institut, à domicile) : sources ES1-ES16, plan **en attente de validation** dans `02-ebooks/esthetique/plan-du-pack.md`, chapitre 1 écrit comme exemple.
 
 ## Questions ouvertes (Partie J)
 

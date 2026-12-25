@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 372" font-family="Instrument Sans, Inter, DejaVu Sans, sans-serif">
+  <!-- Source : FAQ DGCCRF du 20/11/2026 — sources-officielles.md ES4 à ES9 -->
+  <rect width="440" height="372" fill="#ffffff"/>
+  <text x="10" y="24" font-size="17" font-weight="700" fill="#17171a">Tes soins : permis, sous conditions, interdits</text>
+  <g font-size="12.5" fill="#17171a">
+    <rect x="10" y="38" width="420" height="92" rx="10" fill="#dcf2e3"/>
+    <text x="24" y="60" font-size="14" font-weight="700" fill="#237047">✓ Permis avec ton CAP</text>
+    <text x="24" y="80">Nettoyage de peau · épilation à la cire · manucure</text>
+    <text x="24" y="98">Modelage · palper-rouler · madérothérapie</text>
+    <text x="24" y="116">Faux ongles, cils et sourcils (permis même sans CAP)</text>
+    <rect x="10" y="140" width="420" height="92" rx="10" fill="#fff4c9"/>
+    <text x="24" y="162" font-size="14" font-weight="700">! Permis avec une formation en plus</text>
+    <text x="24" y="182">Épilation à la lumière pulsée ou au laser</text>
+    <text x="24" y="200">Maquillage permanent (+ déclaration à l'ARS)</text>
+    <text x="24" y="218">Cabine UV (+ aucune promotion)</text>
+    <rect x="10" y="242" width="420" height="104" rx="10" fill="#ffe5db"/>
+    <text x="24" y="264" font-size="14" font-weight="700" fill="#b4461f">✗ Interdit</text>
+    <text x="24" y="284">Injections (botox, acide hyaluronique) · needleshaping</text>
+    <text x="24" y="302">Microneedling de soin · épilation par électrolyse</text>
+    <text x="24" y="320">Lipocavitation par ultrasons · détatouage</text>
+    <text x="24" y="338">Mettre un produit de blanchiment dans la bouche</text>
+    <text x="10" y="364" font-size="10" fill="#6b6964">Source : DGCCRF, questions-réponses du 20/11/2026</text>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 <!-- Page de vente — Pack Snack (Premier Pas). Structure : cahier des charges F1.
      Règles citées (toutes ✅) : H1 (contrôles sans prévenir), H3 (sanctions), H4 (Alim'confiance, 1 an), H5 (formation hygiène),
      S2 (DPAE avant l'embauche), D1 (DUERP dès le 1er salarié), D5 (amende DUERP).
-     Version 0.9 — 18/12/2026 — rien n'est publié sans Brahim. Prix : décision du 11/12/2026 (39 € / lancement 27 €), à reconfirmer. -->
+     Version 0.9 — 18/12/2026 — rien n'est publié sans Brahim. Prix : 29 € (décision du 25/12/2026). -->
 
 # Page de vente — Pack Snack
 
@@ -58,10 +58,9 @@ Il est **obligatoire dès ton premier salarié**. Le pack t'en donne un **déjà
 
 ## 7. Le prix
 
-**Pack Snack complet : 39 €** TTC [à confirmer]
-**Offre de lancement : 27 €** jusqu'au [DATE DE FIN RÉELLE À DÉCIDER]
+**Pack Snack complet : 29 €** TTC
 
-*Pas de faux compte à rebours : la date de fin est réelle et elle est respectée.*
+Les 3 guides achetés un par un coûtent 42 €. Avec le pack, tu gagnes 13 €, et tu as les fichiers Excel en plus.
 
 [Bouton] **Je prends le pack**
 

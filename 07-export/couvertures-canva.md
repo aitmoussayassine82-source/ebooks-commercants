@@ -55,7 +55,7 @@ Dans Canva : **Importer** → glisser l'image → la poser dans un **mockup** (l
 - **Sous-titre :** Hygiène, premier salarié, document unique : tout ce que ton snack doit faire, expliqué simplement.
 - **Contenu :** 3 guides courts · 8 fichiers Excel prêts à remplir · check-lists · affiche « lavage des mains »
 - **Preuve :** Chaque règle avec sa source officielle.
-- **Prix :** [À DÉCIDER : 39 € / lancement 27 € — à confirmer]
+- **Prix :** 29 €
 - **Bouton :** Je découvre le pack
 
 | Ebook | Titre | Sous-titre (déjà sur la couverture) |

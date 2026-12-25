@@ -2,6 +2,16 @@
 
 Toutes les évolutions du projet, de la plus récente à la plus ancienne.
 
+## [0.29.0] — 25/12/2026 — Prix à 29 € + pack Esthétique
+
+### Ajouté
+- `sources-officielles.md` : ES1-ES16. `a-verifier.md` : n° 93 à 99.
+- `02-ebooks/esthetique/` : plan du pack (à valider), chapitre 1 et son schéma.
+
+### Modifié
+- Pack métier à **29 €** partout (stratégie, textes de vente, site de démo, plans) ; promo de lancement et email « dernier jour » retirés.
+- Questions de statut et de TVA adressées à Brahim, comptable. Gantt et tableau de bord mis à jour.
+
 ## [0.28.0] — 25/12/2026 — Règles du pack Snack vérifiées sur Légifrance + Gantt
 
 ### Ajouté

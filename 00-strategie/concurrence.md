@@ -38,7 +38,7 @@
 ## 4. Ce qu'on retient
 
 1. **Personne ne fait les 3 sujets ensemble** (hygiène + embauche + DUERP) pour un snack. C'est notre angle.
-2. Les kits hygiène seuls coûtent **49 à 129 €**. Notre pack à 39 € est bien placé.
+2. Les kits hygiène seuls coûtent **49 à 129 €**. Notre pack à 29 € est bien placé.
 3. Les **outils officiels gratuits sont bons** : il faut les citer, pas les cacher. Notre valeur, c'est le **gain de temps** et les **exemples remplis**.
 4. Les concurrents promettent souvent « conforme » ou « accepté par la DDPP ». **On ne fait pas ça** (voir `positionnement.md`). C'est plus honnête et ça nous protège.
 5. **Avertissement fort trouvé** : un document unique copié d'un modèle standard ne suffit pas, il doit refléter les vrais postes de l'entreprise. L'ebook 3 doit donc **apprendre à adapter** l'exemple, pas juste le donner.

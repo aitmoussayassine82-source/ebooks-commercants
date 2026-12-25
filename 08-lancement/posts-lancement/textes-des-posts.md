@@ -2,7 +2,7 @@
 
 > Préparé le 16/12/2026. Format Instagram portrait 1080 × 1350. À publier **dans cet ordre**, avant les posts « conseils » (`08-lancement/posts-exemples/`).
 > ⚠️ Avant de publier : logo final, accord de **Brahim** (surtout pour la mention d'**Orion** dans le post 2), un vrai **lien en bio** (site ou checklist gratuite).
-> Aucun prix dans ces posts : les prix ne sont pas encore figés (site de démo à 29 € le pack, décision du 11/12/2026 à 39 €).
+> Aucun prix dans ces posts : ces posts ont été faits avant le choix du prix (pack à 29 €, décision du 25/12/2026).
 
 ## Post 1 — Bienvenue
 

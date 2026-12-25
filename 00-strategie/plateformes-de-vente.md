@@ -6,7 +6,7 @@
 
 ## Ce dont on a besoin
 
-1. Vendre un pack (PDF + Excel) à 29-39 € et **envoyer les fichiers automatiquement**.
+1. Vendre un pack (PDF + Excel) à 29 € et **envoyer les fichiers automatiquement**.
 2. **Collecter des emails** avec le gratuit (check-lists), puis envoyer la **séquence J0 → J10**.
 3. Une page de vente simple, en **français** (nos clients sont des commerçants français).
 4. Un **code promo** (offre de lancement -30 %) et, plus tard, peut-être un code pour les abonnés Orion.
@@ -28,18 +28,18 @@
 | Gestion de la TVA | ❌ C'est toi qui la gères | ✅ Payhip collecte et reverse la TVA européenne sur les produits numériques | ✅ Gumroad est le **vendeur officiel** et gère toutes les taxes | ❌ C'est toi | ✅ (vendeur officiel) | ❌ C'est toi |
 | **Statut** | ✅ Actif | ✅ Actif | ✅ Actif | ✅ Actif | ⛔ **Ferme le 31/03/2027, plus de nouvelles inscriptions** | — |
 
-## Combien il te reste sur une vente à 39 € (estimation)
+## Combien il te reste sur une vente à 29 € (estimation)
 
 Hypothèse : paiement avec une carte européenne standard via Stripe (1,5 % + 0,25 € d'après la grille Stripe en Europe ; une carte **professionnelle** coûte plus cher, autour de 2,8 % + 0,25 €). TVA mise de côté, voir plus bas.
 
 | Plateforme | Frais estimés | Il te reste environ |
 |---|---|---|
-| Systeme.io (gratuit) | ~0,84 € (Stripe seul) | **~38,15 €** |
-| Payhip (gratuit) | 5 % = 1,95 € + Stripe ~0,84 € = ~2,80 € | ~36,20 € |
-| Gumroad | 10 % + 0,50 $ + frais de carte ≈ 5 à 6 € | ~33 à 34 € |
+| Systeme.io (gratuit) | ~0,69 € (Stripe seul) | **~28,30 €** |
+| Payhip (gratuit) | 5 % = 1,45 € + Stripe ~0,69 € = ~2,15 € | ~26,85 € |
+| Gumroad | 10 % + 0,50 $ + frais de carte ≈ 4 à 5 € | ~24 à 25 € |
 | Stan Store | 29 $/mois fixes + Stripe | Rentable seulement avec beaucoup de ventes |
 
-👉 Avec 20 ventes par mois, Systeme.io te laisse environ **40 € de plus** que Payhip gratuit, et environ **100 € de plus** que Gumroad.
+👉 Avec 20 ventes par mois, Systeme.io te laisse environ **29 € de plus** que Payhip gratuit, et environ **70 € de plus** que Gumroad.
 
 ## La question piège : la TVA
 

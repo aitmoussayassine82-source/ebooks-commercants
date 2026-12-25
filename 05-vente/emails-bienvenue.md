@@ -104,14 +104,14 @@ Yassine — Premier Pas
 
 ---
 
-## J10 — Rappel de l'offre + Orion
+## J10 — Rappel du pack + Orion
 
 **Objet :** Dernier rappel (et une aide pour la paperasse)
-**Aperçu :** L'offre de lancement se termine le [DATE].
+**Aperçu :** Le pack Snack, et de l'aide pour les papiers.
 
 Salut {prenom},
 
-Petit rappel : le pack Snack est à **27 € au lieu de 39 €** jusqu'au **[DATE RÉELLE]**. [prix à confirmer]
+Petit rappel : le pack Snack est à **29 €**, avec les 3 guides et les 8 fichiers Excel.
 👉 {lien_pack}
 
 **Et pour la paperasse ?** Le pack t'explique quoi faire. Pour **faire** les contrats, la paie et les déclarations (DSN, Urssaf), il existe **Orion** : 7 jours d'essai gratuit.

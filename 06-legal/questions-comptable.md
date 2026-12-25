@@ -1,7 +1,7 @@
 <!-- Phase 7 — questions pour le comptable / Orion avant de vendre (cahier des charges E3).
      Sources : L9 (F21746), L10 (F32353), L11 (impots.gouv). Version 0.9 — 18/12/2026. -->
 
-# Avant de vendre : les questions pour ton comptable (ou Orion)
+# Avant de vendre : les questions pour Brahim (comptable)
 
 Je ne peux pas choisir ton statut ni ta TVA à ta place : ça dépend de ta situation (autres revenus, chômage, associés…). Voici ce qui est **sûr** (pages officielles) et ce qu'il faut **demander**.
 

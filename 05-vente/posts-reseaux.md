@@ -152,7 +152,7 @@ On a tout rassemblé pour les snacks :
 📊 8 fichiers Excel prêts à remplir
 ✅ check-lists + affiche à imprimer
 Chaque règle avec sa source officielle.
-Prix de lancement : 27 € jusqu'au [DATE RÉELLE]. [à confirmer]
+Prix : 29 €.
 
 **Visuel :** les 3 couvertures (`07-export/couvertures/`) en éventail + un écran Excel.
 **CTA :** « Voir le pack » (lien en bio).

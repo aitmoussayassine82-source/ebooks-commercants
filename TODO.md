@@ -141,6 +141,13 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] 🟠 Retirer de `02-ebooks/restaurant/images/` les copies Snack non utilisées avant publication
 - [ ] Ebooks 2 (équipe, HCR) et 3 (document unique), Excel Restaurant (sans « 10 °C » ni « 3 ans »), affiche lavage des mains Restaurant
 
+## Pack Esthétique (lancé le 25/12/2026)
+- [x] Sources de départ ES1-ES16
+- [ ] 🔴 Yassine valide le plan (`02-ebooks/esthetique/plan-du-pack.md`) et le chapitre 1
+- [ ] 🔴 a-verifier n° 93 à 99 avant les chapitres concernés
+- [ ] 🟠 Faire relire le chapitre 1 par l'esthéticienne que Yassine connaît
+- [ ] Ebook 1, puis ebooks 2 et 3, Excel, check-list
+
 ## Marque Premier Pas et réseaux (16/12/2026)
 - [x] Logo : 4 pistes, choix de la piste B « en rond » (pastille + badge) → `00-strategie/logo/final/`, envoyé au Drive
 - [x] Logo final : terminé, confirmé par Yassine (25/12/2026)
@@ -149,5 +156,6 @@ Légende : 🔴 priorité haute · 🟠 moyenne · 🟢 basse
 - [ ] 🔴 Points Snack encore ouverts : a-verifier n° 13 (SMIC, 1er janvier), 14 (Orion), 23, 24, 32, 51, 52, 53, 55, 92
 - [x] 3 posts de lancement (bienvenue, services, comment ça marche) → `08-lancement/posts-lancement/` (visuels d'essai)
 - [x] 3 posts conseils Coiffeur → `08-lancement/posts-exemples/` (visuels d'essai)
-- [ ] 🟠 Fixer le prix du pack (site de démo 29 € / décision du 11/12 à 39 €) avant tout post avec un prix
+- [x] Prix fixé : pack à 29 €, ebook à 14 €, pas de promo de lancement (Yassine, 25/12/2026)
+- [ ] 🔴 Voir avec Brahim (comptable) : statut, TVA, clients de l'UE (`06-legal/questions-comptable.md`)
 - [ ] 🟠 Demander à Brahim si on peut citer Orion comme partenaire dans les posts
